@@ -642,6 +642,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/adolphe-sax/> foaf:primaryTopic <https://culturalcartography.net/names/adolphe-sax/#person> .
 
+<https://culturalcartography.net/names/adrien-henri-de-jussieu/> foaf:primaryTopic <https://culturalcartography.net/names/adrien-henri-de-jussieu/#person> .
+
 <https://culturalcartography.net/names/adrien-marie-legendre/> foaf:primaryTopic <https://culturalcartography.net/names/adrien-marie-legendre/#person> .
 
 <https://culturalcartography.net/names/adrienne-rich/> foaf:primaryTopic <https://culturalcartography.net/names/adrienne-rich/#person> .
@@ -2280,7 +2282,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/elisabeth-hauptmann/> foaf:primaryTopic <https://culturalcartography.net/names/elisabeth-hauptmann/#person> .
 
-<https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/> foaf:primaryTopic <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person> .
+<https://culturalcartography.net/names/elisabeth-vigee-le-brun/> foaf:primaryTopic <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person> .
 
 <https://culturalcartography.net/names/elisha-gray/> foaf:primaryTopic <https://culturalcartography.net/names/elisha-gray/#person> .
 
@@ -5026,6 +5028,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/lucinda-childs/> foaf:primaryTopic <https://culturalcartography.net/names/lucinda-childs/#person> .
 
+<https://culturalcartography.net/names/lucio-fontana/> foaf:primaryTopic <https://culturalcartography.net/names/lucio-fontana/#person> .
+
 <https://culturalcartography.net/names/ludwig-berger/> foaf:primaryTopic <https://culturalcartography.net/names/ludwig-berger/#person> .
 
 <https://culturalcartography.net/names/ludwig-feuerbach/> foaf:primaryTopic <https://culturalcartography.net/names/ludwig-feuerbach/#person> .
@@ -6002,8 +6006,6 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/pierre-alechinsky/> foaf:primaryTopic <https://culturalcartography.net/names/pierre-alechinsky/#person> .
 
-<https://culturalcartography.net/names/pierre-andre-mechain/> foaf:primaryTopic <https://culturalcartography.net/names/pierre-andre-mechain/#person> .
-
 <https://culturalcartography.net/names/pierre-auguste-renoir/> foaf:primaryTopic <https://culturalcartography.net/names/pierre-auguste-renoir/#person> .
 
 <https://culturalcartography.net/names/pierre-augustin-caron-de-beaumarchais/> foaf:primaryTopic <https://culturalcartography.net/names/pierre-augustin-caron-de-beaumarchais/#person> .
@@ -6118,8 +6120,6 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/quincy-jones/> foaf:primaryTopic <https://culturalcartography.net/names/quincy-jones/#person> .
 
-<https://culturalcartography.net/names/r-buckminster-fuller/> foaf:primaryTopic <https://culturalcartography.net/names/r-buckminster-fuller/#person> .
-
 <https://culturalcartography.net/names/r-d-laing/> foaf:primaryTopic <https://culturalcartography.net/names/r-d-laing/#person> .
 
 <https://culturalcartography.net/names/r-k-narayan/> foaf:primaryTopic <https://culturalcartography.net/names/r-k-narayan/#person> .
@@ -6225,6 +6225,8 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/richard-bradley/> foaf:primaryTopic <https://culturalcartography.net/names/richard-bradley/#person> .
 
 <https://culturalcartography.net/names/richard-brinsley-sheridan/> foaf:primaryTopic <https://culturalcartography.net/names/richard-brinsley-sheridan/#person> .
+
+<https://culturalcartography.net/names/richard-buckminster-fuller/> foaf:primaryTopic <https://culturalcartography.net/names/richard-buckminster-fuller/#person> .
 
 <https://culturalcartography.net/names/richard-dedekind/> foaf:primaryTopic <https://culturalcartography.net/names/richard-dedekind/#person> .
 
@@ -6616,6 +6618,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/silvio-pellico/> foaf:primaryTopic <https://culturalcartography.net/names/silvio-pellico/#person> .
 
+<https://culturalcartography.net/names/silvius-leopold-weiss/> foaf:primaryTopic <https://culturalcartography.net/names/silvius-leopold-weiss/#person> .
+
 <https://culturalcartography.net/names/simeon-denis-poisson/> foaf:primaryTopic <https://culturalcartography.net/names/simeon-denis-poisson/#person> .
 
 <https://culturalcartography.net/names/simone-de-beauvoir/> foaf:primaryTopic <https://culturalcartography.net/names/simone-de-beauvoir/#person> .
@@ -6747,8 +6751,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/sydney-smith/> foaf:primaryTopic <https://culturalcartography.net/names/sydney-smith/#person> .
 
 <https://culturalcartography.net/names/sylvia-plath/> foaf:primaryTopic <https://culturalcartography.net/names/sylvia-plath/#person> .
-
-<https://culturalcartography.net/names/sylvius-leopold-weiss/> foaf:primaryTopic <https://culturalcartography.net/names/sylvius-leopold-weiss/#person> .
 
 <https://culturalcartography.net/names/t-e-lawrence/> foaf:primaryTopic <https://culturalcartography.net/names/t-e-lawrence/#person> .
 
@@ -7238,9 +7240,9 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/william-grey-walter/> foaf:primaryTopic <https://culturalcartography.net/names/william-grey-walter/#person> .
 
-<https://culturalcartography.net/names/william-harvey-engraver/> foaf:primaryTopic <https://culturalcartography.net/names/william-harvey-engraver/#person> .
+<https://culturalcartography.net/names/william-harvey-illustrator/> foaf:primaryTopic <https://culturalcartography.net/names/william-harvey-illustrator/#person> .
 
-<https://culturalcartography.net/names/william-harvey/> foaf:primaryTopic <https://culturalcartography.net/names/william-harvey/#person> .
+<https://culturalcartography.net/names/william-harvey-physician/> foaf:primaryTopic <https://culturalcartography.net/names/william-harvey-physician/#person> .
 
 <https://culturalcartography.net/names/william-hazlitt/> foaf:primaryTopic <https://culturalcartography.net/names/william-hazlitt/#person> .
 
@@ -7853,6 +7855,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://edruscha.com/about-ed-ruscha/> dcterms:title "Hyper-condensed bio, great image links" .
 
+<https://eehe.org.uk/25696/schonbein/> dcterms:title "Good detail from Epsom" .
+
 <https://egs.edu/faculty/paul-virilio> dcterms:title "Good detail from EGS" .
 
 <https://el.metapedia.org/wiki/Γεώργιος_Κατσίμπαλης> dcterms:title "Online biography in Greek (nothing found in English)" .
@@ -8295,6 +8299,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://en.wikipedia.org/wiki/Denis_Diderot> dcterms:title "Useful biography from Wikipedia" .
 
+<https://en.wikipedia.org/wiki/Denise_Levertov> dcterms:title "Longish Wikipedia biography" .
+
 <https://en.wikipedia.org/wiki/Dirichlet> dcterms:title "Wikipedia's biography" .
 
 <https://en.wikipedia.org/wiki/Dizzy_Gillespie> dcterms:title "More from Wikipedia" .
@@ -8534,6 +8540,8 @@ wkw:wordpressId a rdf:Property ;
 <https://en.wikipedia.org/wiki/George_Brecht> dcterms:title "Good Wikipedia biography" .
 
 <https://en.wikipedia.org/wiki/George_Crabbe> dcterms:title "Biography from Wikipedia" .
+
+<https://en.wikipedia.org/wiki/George_Cruikshank> dcterms:title "Wikipedia's biography" .
 
 <https://en.wikipedia.org/wiki/George_Eastman> dcterms:title "More from Wikipedia" .
 
@@ -9695,6 +9703,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://en.wikipedia.org/wiki/Roland_Barthes> dcterms:title "Good Wikipedia biography" .
 
+<https://en.wikipedia.org/wiki/Roland_Petit> dcterms:title "Little bit more from Wikipedia" .
+
 <https://en.wikipedia.org/wiki/Roman_Jakobson> dcterms:title "Biographical overview from Wikipedia" .
 
 <https://en.wikipedia.org/wiki/Romare_Bearden> dcterms:title "Wikipedia's Bearden biography" .
@@ -9985,7 +9995,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://en.wikipedia.org/wiki/Édouard_Manet> dcterms:title "Uneven Wikipedia entry" .
 
-<https://en.wikipedia.org/wiki/Élisabeth-Louise_Vigée-Le_Brun> dcterms:title "Wikipedia's biography" .
+<https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun> dcterms:title "Wikipedia's biography" .
 
 <https://en.wikipedia.org/wiki/Émile_Chartier> dcterms:title "Very brief Wikipedia bio" .
 
@@ -11711,6 +11721,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.britannica.com/biography/John-Field-Irish-composer> dcterms:title "Field in a nutshell, from Britannica" .
 
+<https://www.britannica.com/biography/John-Flamsteed> dcterms:title "Overview bio from Britannica" .
+
 <https://www.britannica.com/biography/John-Flaxman> dcterms:title "Concise outline from Britannica" .
 
 <https://www.britannica.com/biography/John-Gay-British-author> dcterms:title "Concise overview from Britannica" .
@@ -12505,8 +12517,6 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.eoht.info/page/Lazare+Carnot?t=anon> dcterms:title "His maths and science précis'd" .
 
-<https://www.epsomandewellhistoryexplorer.org.uk/Schonbein.html> dcterms:title "Good detail from Epsom" .
-
 <https://www.erratum.org/old/heidsieck/index.html> dcterms:title "Useful account from Erratum.org" .
 
 <https://www.exil-archiv.de/html/biografien/serner.htm> dcterms:title "Much more info in German" .
@@ -12797,7 +12807,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.henry-moore.org/about-henry-moore/biography> dcterms:title "Overview and extensive detail from the Moore Foundation" .
 
-<https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745> dcterms:title "Good detail from Swift's alma mater" .
+<https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745/> dcterms:title "Good detail from Swift's alma mater" .
 
 <https://www.historyguide.org/intellect/hegel.html> dcterms:title "Good concise introduction" .
 
@@ -13073,7 +13083,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.lensonleeuwenhoek.net/content/overview-lens-leeuwenhoek> dcterms:title "Dedicated Leeuwenhoek resource" .
 
-<https://www.lib.rochester.edu/index.cfm?PAGE=2486> dcterms:title "Wikipedia's biography" .
+<https://www.lib.rochester.edu/index.cfm?PAGE=2486> dcterms:title "Good account from Rochester" .
 
 <https://www.lib.utexas.edu/taro/uthrc/00294/hrc-00294.html> dcterms:title "Useful bio from the University of Texas" .
 
@@ -13863,6 +13873,10 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.tate.org.uk/art/artists/ben-nicholson-om-1702> dcterms:title "Concise Tate biography" .
 
+<https://www.tate.org.uk/art/artists/benjamin-robert-haydon-243> dcterms:title "Useful one from the Tate" .
+
+<https://www.tate.org.uk/art/artists/george-grosz-1223> dcterms:title "Bio from the Tate, with image link" .
+
 <https://www.tate.org.uk/art/artists/john-singer-sargent-475> dcterms:title "Brief facts from the Tate" .
 
 <https://www.tate.org.uk/art/artists/marc-chagall-881> dcterms:title "Brief intro from the Tate" .
@@ -13881,11 +13895,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1178&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> dcterms:title "Concise bio from the Tate" .
 
-<https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1223&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> dcterms:title "Bio from the Tate, with image link" .
-
 <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1580&tabview=bio> dcterms:title "Concise bio from the Tate" .
-
-<https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=243&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> dcterms:title "Useful one from the Tate" .
 
 <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=658&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> dcterms:title "Concise Tate bio" .
 
@@ -14509,6 +14519,23 @@ wkw:wordpressId a rdf:Property ;
     wkw:status "stub" ;
     wkw:wordpressId 5476 .
 
+<https://culturalcartography.net/names/adrien-henri-de-jussieu/#person> a foaf:Person ;
+    rdfs:label "Adrien-Henri de Jussieu" ;
+    owl:sameAs wd:Q377094 ;
+    foaf:familyName "Jussieu" ;
+    foaf:givenName "Adrien-Henri de" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/adrien-henri-de-jussieu/> ;
+    foaf:knows <https://culturalcartography.net/names/antoine-laurent-de-jussieu/#person> ;
+    foaf:name "Adrien-Henri de Jussieu" ;
+    wkw:birthPlaceText "Paris" ;
+    wkw:datesText "1797 (Paris) - 1853" ;
+    wkw:sortKey "Jussieu, Adrienhenride" ;
+    wkw:status "stub" ;
+    wkw:wordpressId 7659 ;
+    schema:birthDate "1797"^^xsd:gYear ;
+    schema:deathDate "1853"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/botanist/#concept> .
+
 <https://culturalcartography.net/names/agostino-steffani/#person> a foaf:Person ;
     rdfs:label "Agostino Steffani" ;
     owl:sameAs wd:Q395725 ;
@@ -14899,7 +14926,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://www.archivioalighieroboetti.it/english/biography-alighiero-boetti/> ;
     owl:sameAs wd:Q556337 ;
     skos:altLabel "Alighiero e Boetti" ;
-    skos:editorialNote "Dates were '1640 (Turin) – 1994 (Rome)': Born 1940 not 1640"@en ;
     foaf:familyName "Boetti" ;
     foaf:givenName "Alighiero" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/alighiero-boetti/>,
@@ -15302,15 +15328,6 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Antoine Arnauld" ;
     wkw:status "stub" ;
     wkw:wordpressId 6792 .
-
-<https://culturalcartography.net/names/antoine-de-jussieu/#person> a foaf:Person ;
-    rdfs:label "Antoine de Jussieu" ;
-    owl:sameAs wd:Q435674 ;
-    skos:editorialNote "Linked Pierre Magnol and Antoine de Jussieu: Magnol's bio: 'Magnol's best-known students were Tournefort and Jussieu'"@en ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/antoine-de-jussieu/> ;
-    foaf:knows <https://culturalcartography.net/names/pierre-magnol/#person> ;
-    foaf:name "Antoine de Jussieu" ;
-    wkw:status "stub" .
 
 <https://culturalcartography.net/names/antoine-de-saint-exupery/#person> a foaf:Person ;
     rdfs:label "Antoine de Saint-Exupéry" ;
@@ -18229,7 +18246,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/erich-fromm/#person> a foaf:Person ;
     rdfs:label "Erich Fromm" ;
-    skos:closeMatch wd:Q57085 ;
+    owl:sameAs wd:Q57085 ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/erich-fromm/> ;
     foaf:knows <https://culturalcartography.net/names/meyer-schapiro/#person> ;
     foaf:name "Erich Fromm" ;
@@ -20878,8 +20895,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "J. M. Barrie" ;
     wkw:sortKey "Barrie, Jm" ;
     wkw:status "stub" ;
-    wkw:wordpressId 7102,
-        7103 .
+    wkw:wordpressId 7103 .
 
 <https://culturalcartography.net/names/j-m-g-le-clezio/#person> a foaf:Person ;
     rdfs:label "J.-M. G. Le Clézio" ;
@@ -22254,9 +22270,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Jørn Utzon" ;
     wkw:sortKey "Utzon, Jorn" ;
     wkw:status "stub" ;
-    wkw:wordpressId 7261,
-        7262,
-        7265 .
+    wkw:wordpressId 7265 .
 
 <https://culturalcartography.net/names/josef-dobrovsky/#person> a foaf:Person ;
     rdfs:label "Josef Dobrovský" ;
@@ -22539,7 +22553,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/jules-massenet/#person> a foaf:Person ;
     rdfs:label "Jules Massenet" ;
     skos:closeMatch wd:Q194436 ;
-    skos:editorialNote "Removed the link between Fanny Mendelssohn and Jules Massenet: Fanny Mendelssohn's bio says she met Massenet in Italy (1839–40), but he was born in 1842"@en ;
     foaf:familyName "Massenet" ;
     foaf:givenName "Jules" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/jules-massenet/> ;
@@ -23370,6 +23383,17 @@ wkw:wordpressId a rdf:Property ;
     wkw:sortKey "Irigaray, Luce" ;
     wkw:status "stub" ;
     wkw:wordpressId 6028 .
+
+<https://culturalcartography.net/names/lucio-fontana/#person> a foaf:Person ;
+    rdfs:label "Lucio Fontana" ;
+    skos:closeMatch wd:Q312392 ;
+    foaf:familyName "Fontana" ;
+    foaf:givenName "Lucio" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/lucio-fontana/> ;
+    foaf:knows <https://culturalcartography.net/names/christo/#person> ;
+    foaf:name "Lucio Fontana" ;
+    wkw:status "stub" ;
+    wkw:wordpressId 7631 .
 
 <https://culturalcartography.net/names/ludwig-schlafli/#person> a foaf:Person ;
     rdfs:label "Ludwig Schläfli" ;
@@ -25092,7 +25116,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/paul-muldoon/#person> a foaf:Person ;
     rdfs:label "Paul Muldoon" ;
     owl:sameAs wd:Q2061388 ;
-    skos:editorialNote "Dates were '1952': Born 1951 not 1952"@en ;
     foaf:familyName "Muldoon" ;
     foaf:givenName "Paul" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/paul-muldoon/> ;
@@ -25422,17 +25445,6 @@ wkw:wordpressId a rdf:Property ;
     wkw:sortKey "Pasolini, Pier Paolo" ;
     wkw:status "stub" ;
     wkw:wordpressId 4576 .
-
-<https://culturalcartography.net/names/pierre-andre-mechain/#person> a foaf:Person ;
-    rdfs:label "Pierre-André Méchain" ;
-    foaf:familyName "Méchain" ;
-    foaf:givenName "Pierre-André" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/pierre-andre-mechain/> ;
-    foaf:knows <https://culturalcartography.net/names/roger-joseph-boscovich/#person> ;
-    foaf:name "Pierre-André Méchain" ;
-    wkw:sortKey "Méchain, Pierre-André" ;
-    wkw:status "stub" ;
-    wkw:wordpressId 4879 .
 
 <https://culturalcartography.net/names/pierre-augustin-caron-de-beaumarchais/#person> a foaf:Person ;
     rdfs:label "Pierre-Augustin Caron de Beaumarchais" ;
@@ -27949,27 +27961,17 @@ wkw:wordpressId a rdf:Property ;
     wkw:status "stub" ;
     wkw:wordpressId 6880 .
 
-<https://culturalcartography.net/names/william-harvey-engraver/#person> a foaf:Person ;
-    rdfs:label "William Harvey, engraver" ;
-    owl:sameAs wd:Q8010985 ;
-    skos:editorialNote "Linked Thomas Bewick and William Harvey, engraver: Bewick's bio: 'Harvey was his favourite pupil and assistant'"@en ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/william-harvey-engraver/> ;
-    foaf:knows <https://culturalcartography.net/names/thomas-bewick/#person> ;
-    foaf:name "William Harvey, engraver" ;
-    wkw:status "stub" .
-
-<https://culturalcartography.net/names/william-harvey/#person> a foaf:Person ;
-    rdfs:label "William Harvey" ;
-    skos:closeMatch wd:Q93128 ;
-    skos:editorialNote "Removed the link between Thomas Bewick and William Harvey: Harvey the physician died a century before Bewick was born; Bewick's bio means Harvey the engraver"@en ;
-    foaf:familyName "Harvey" ;
-    foaf:givenName "William" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/william-harvey/> ;
+<https://culturalcartography.net/names/william-harvey-physician/#person> a foaf:Person ;
+    rdfs:label "William Harvey, physician" ;
+    owl:sameAs wd:Q93128 ;
+    foaf:familyName "William" ;
+    foaf:givenName "Harvey" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/william-harvey-physician/> ;
     foaf:knows <https://culturalcartography.net/names/john-aubrey/#person> ;
-    foaf:name "William Harvey" ;
-    wkw:sortKey "Harvey, William" ;
+    foaf:name "William Harvey, physician" ;
+    wkw:sortKey "Harvey, Williamphysician" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5718 .
+    wkw:wordpressId 7646 .
 
 <https://culturalcartography.net/names/william-henry-perkin/#person> a foaf:Person ;
     rdfs:label "William Henry Perkin" ;
@@ -28517,8 +28519,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/albert-michelson/#person> a foaf:Person ;
     rdfs:label "Albert Michelson" ;
     owl:sameAs wd:Q127234 ;
-    skos:altLabel "Albert Abraham Michelson" ;
-    skos:editorialNote "Merged with Albert Abraham Michelson: Same person: Wikidata Q127234"@en ;
     foaf:familyName "Michelson" ;
     foaf:givenName "Albert" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/albert-michelson/> ;
@@ -28527,8 +28527,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Albert Michelson" ;
     wkw:sortKey "Michelson, Albert" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5024,
-        5175 .
+    wkw:wordpressId 5024 .
 
 <https://culturalcartography.net/names/albert-roussel/#person> a foaf:Person ;
     rdfs:label "Albert Roussel" ;
@@ -28581,8 +28580,7 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/aleksei-kruchenykh/#person> a foaf:Person ;
     rdfs:label "Aleksei Kruchenykh" ;
     owl:sameAs wd:Q721962 ;
-    skos:altLabel "Aleksei Yeliseyevich Kruchonykh;Alexei Kruchenykh" ;
-    skos:editorialNote "Merged with Alexei Kruchenykh: Same person: Wikidata Q721962"@en ;
+    skos:altLabel "Aleksei Yeliseyevich Kruchonykh" ;
     foaf:familyName "Kruchenykh" ;
     foaf:givenName "Aleksei" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/aleksei-kruchenykh/> ;
@@ -28594,8 +28592,7 @@ wkw:wordpressId a rdf:Property ;
     wkw:deathPlaceText "Moscow" ;
     wkw:sortKey "Kruchenykh, Aleksei" ;
     wkw:status "stub" ;
-    wkw:wordpressId 6093,
-        6356 ;
+    wkw:wordpressId 6356 ;
     schema:birthDate "1886"^^xsd:gYear ;
     schema:deathDate "1968"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/poet/#concept> .
@@ -28768,8 +28765,7 @@ wkw:wordpressId a rdf:Property ;
     dcterms:description "Lexell, who spent most of his career in Russia, is known for his work on cometary orbits and on spherical geometry. He arrived in St Petersburg when its eminence grise, Euler, was over 60 and practically blind. He helped Euler in his work as one of his disciples, became his friend and chosen successor, and was present when he died (Lexell himself however dying young, barely a year later). Linnaeus was one of his correspondents. Although Lexell wrote at least once to William Herschel, the discoverer of Uranus, confirming its status as a planet and calculating its orbit, the extent of any further contact is not clear."@en ;
     rdfs:seeAlso <https://www-history.mcs.st-andrews.ac.uk/Biographies/Lexell.html> ;
     owl:sameAs wd:Q447071 ;
-    skos:altLabel "Andrei Ivanovich Leksel;Anders Johan Leksel;Anders Lexell" ;
-    skos:editorialNote "Merged with Anders Lexell: Same person: Wikidata Q447071"@en ;
+    skos:altLabel "Andrei Ivanovich Leksel;Anders Johan Leksel" ;
     foaf:familyName "Lexell" ;
     foaf:givenName "Anders Johan" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/anders-johan-lexell/>,
@@ -28782,8 +28778,7 @@ wkw:wordpressId a rdf:Property ;
     wkw:deathPlaceText "St Petersburg" ;
     wkw:sortKey "Lexell, Andersjohan" ;
     wkw:status "bio" ;
-    wkw:wordpressId 3794,
-        4917 ;
+    wkw:wordpressId 3794 ;
     schema:birthDate "1740"^^xsd:gYear ;
     schema:deathDate "1784"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/astronomer/#concept>,
@@ -29380,8 +29375,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/carleton-watkins/#person> a foaf:Person ;
     rdfs:label "Carleton Watkins" ;
     owl:sameAs wd:Q2939083 ;
-    skos:altLabel "Carleton E. Watkins" ;
-    skos:editorialNote "Merged with Carleton E. Watkins: Same person: Wikidata Q2939083"@en ;
     foaf:familyName "Watkins" ;
     foaf:givenName "Carleton" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/carleton-watkins/> ;
@@ -29390,8 +29383,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Carleton Watkins" ;
     wkw:sortKey "Watkins, Carleton" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5298,
-        5326 .
+    wkw:wordpressId 5326 .
 
 <https://culturalcartography.net/names/carol-reed/#person> a foaf:Person ;
     rdfs:label "Carol Reed" ;
@@ -29944,8 +29936,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/dorothy-richardson/#person> a foaf:Person ;
     rdfs:label "Dorothy Richardson" ;
     owl:sameAs wd:Q447268 ;
-    skos:altLabel "Dorothy M. Richardson" ;
-    skos:editorialNote "Merged with Dorothy M. Richardson: Same person: Wikidata Q447268"@en ;
     foaf:familyName "Richardson" ;
     foaf:givenName "Dorothy" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/dorothy-richardson/> ;
@@ -29954,8 +29944,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Dorothy Richardson" ;
     wkw:sortKey "Richardson, Dorothy" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5992,
-        6041 .
+    wkw:wordpressId 6041 .
 
 <https://culturalcartography.net/names/eadweard-muybridge/#person> a foaf:Person ;
     rdfs:label "Eadweard Muybridge" ;
@@ -30372,8 +30361,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/ernst-wilhelm-von-brucke/#person> a foaf:Person ;
     rdfs:label "Ernst Wilhelm von Brücke" ;
     owl:sameAs wd:Q72374 ;
-    skos:altLabel "Ernst von Brücke" ;
-    skos:editorialNote "Merged with Ernst von Brücke: Same person: Wikidata Q72374"@en ;
     foaf:familyName "Brücke" ;
     foaf:givenName "Ernst Wilhelm von" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/ernst-wilhelm-von-brucke/> ;
@@ -30382,8 +30369,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Ernst Wilhelm von Brücke" ;
     wkw:sortKey "Brücke, Ernst Wilhelm von" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5177,
-        5735 .
+    wkw:wordpressId 5735 .
 
 <https://culturalcartography.net/names/ernst-wilhelm-wolf/#person> a foaf:Person ;
     rdfs:label "Ernst Wilhelm Wolf" ;
@@ -32592,7 +32578,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/kenneth-clark/#person> a foaf:Person ;
     rdfs:label "Kenneth Clark" ;
-    skos:closeMatch wd:Q371258 ;
+    owl:sameAs wd:Q371258 ;
     foaf:familyName "Clark" ;
     foaf:givenName "Kenneth" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/kenneth-clark/> ;
@@ -32658,8 +32644,7 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/konstantin-stanislavski/#person> a foaf:Person ;
     rdfs:label "Konstantin Stanislavski" ;
     owl:sameAs wd:Q49484 ;
-    skos:altLabel "Konstantin Sergeievich Stanislavski;Constantin Stanislavski" ;
-    skos:editorialNote "Merged with Constantin Stanislavski: Same person: Wikidata Q49484"@en ;
+    skos:altLabel "Konstantin Sergeievich Stanislavski" ;
     foaf:familyName "Stanislavski" ;
     foaf:givenName "Konstantin" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/konstantin-stanislavski/> ;
@@ -32671,8 +32656,7 @@ wkw:wordpressId a rdf:Property ;
     wkw:deathPlaceText "Moscow" ;
     wkw:sortKey "Stanislavski, KonstantinSergeievich" ;
     wkw:status "stub" ;
-    wkw:wordpressId 6346,
-        7013 ;
+    wkw:wordpressId 6346 ;
     schema:birthDate "1863"^^xsd:gYear ;
     schema:deathDate "1938"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/actor/#concept>,
@@ -32680,9 +32664,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/korney-chukovsky/#person> a foaf:Person ;
     rdfs:label "Korney Chukovsky" ;
-    skos:altLabel "Kornei Chukovsky" ;
     skos:closeMatch wd:Q347685 ;
-    skos:editorialNote "Merged with Kornei Chukovsky: Same person: Wikidata Q347685"@en ;
     foaf:familyName "Chukovsky" ;
     foaf:givenName "Korney" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/korney-chukovsky/> ;
@@ -32691,8 +32673,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Korney Chukovsky" ;
     wkw:sortKey "Chukovsky, Korney" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4464,
-        6552 .
+    wkw:wordpressId 4464 .
 
 <https://culturalcartography.net/names/kostis-palamas/#person> a foaf:Person ;
     rdfs:label "Kostis Palamas" ;
@@ -33006,6 +32987,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/marcelin-berthelot/#person> a foaf:Person ;
     rdfs:label "Marcelin Berthelot" ;
+    owl:sameAs wd:Q18425 ;
     foaf:familyName "Berthelot" ;
     foaf:givenName "Marcelin" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/marcelin-berthelot/> ;
@@ -33410,8 +33392,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/niccolo-jommelli/#person> a foaf:Person ;
     rdfs:label "Niccolò Jommelli" ;
     owl:sameAs wd:Q312891 ;
-    skos:altLabel "Niccolò Jomelli" ;
-    skos:editorialNote "Merged with Niccolò Jomelli: Same person: Wikidata Q312891"@en ;
     foaf:familyName "Jommelli" ;
     foaf:givenName "Niccolò" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/niccolo-jommelli/> ;
@@ -33420,8 +33400,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Niccolò Jommelli" ;
     wkw:sortKey "Jommelli, Niccolò" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5464,
-        5471 .
+    wkw:wordpressId 5464 .
 
 <https://culturalcartography.net/names/nicolas-malebranche/#person> a foaf:Person ;
     rdfs:label "Nicolas Malebranche" ;
@@ -33786,22 +33765,6 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1938"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/philosopher/#concept> .
 
-<https://culturalcartography.net/names/pierre-mechain/#person> a foaf:Person ;
-    rdfs:label "Pierre Méchain" ;
-    owl:sameAs wd:Q311022 ;
-    skos:altLabel "Pierre Francois-André Méchain" ;
-    skos:editorialNote "Merged with Pierre Francois-André Méchain: Same person: Wikidata Q311022"@en ;
-    foaf:familyName "Méchain" ;
-    foaf:givenName "Pierre" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/pierre-mechain/> ;
-    foaf:knows <https://culturalcartography.net/names/jean-baptiste-delambre/#person>,
-        <https://culturalcartography.net/names/jerome-lalande/#person> ;
-    foaf:name "Pierre Méchain" ;
-    wkw:sortKey "Méchain, Pierre" ;
-    wkw:status "stub" ;
-    wkw:wordpressId 4933,
-        5224 .
-
 <https://culturalcartography.net/names/pierre-narcisse-guerin/#person> a foaf:Person ;
     rdfs:label "Pierre-Narcisse Guérin" ;
     dcterms:description "As a painter, Guérin specialised in a kind of melodramatic neo-classicism, popular in his post-revolutionary times. What now seems more important about him is his teaching. Delacroix and Géricault were among his students, though Géricault is said to have driven him mad."@en ;
@@ -33849,8 +33812,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/pietro-locatelli/#person> a foaf:Person ;
     rdfs:label "Pietro Locatelli" ;
     owl:sameAs wd:Q124772 ;
-    skos:altLabel "Pietro Antonio Locatelli" ;
-    skos:editorialNote "Merged with Pietro Antonio Locatelli: Same person: Wikidata Q124772"@en ;
     foaf:familyName "Locatelli" ;
     foaf:givenName "Pietro" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/pietro-locatelli/> ;
@@ -33859,8 +33820,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Pietro Locatelli" ;
     wkw:sortKey "Locatelli, Pietro" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5448,
-        5472 .
+    wkw:wordpressId 5448 .
 
 <https://culturalcartography.net/names/rainer-werner-fassbinder/#person> a foaf:Person ;
     rdfs:label "Rainer Werner Fassbinder" ;
@@ -34815,6 +34775,19 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1666"^^xsd:gYear ;
     schema:deathDate "1709"^^xsd:gYear .
 
+<https://culturalcartography.net/names/william-harvey-illustrator/#person> a foaf:Person ;
+    rdfs:label "William Harvey, illustrator" ;
+    owl:sameAs wd:Q8010985 ;
+    foaf:familyName "William" ;
+    foaf:givenName "Harvey" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/william-harvey-illustrator/> ;
+    foaf:knows <https://culturalcartography.net/names/benjamin-haydon/#person>,
+        <https://culturalcartography.net/names/thomas-bewick/#person> ;
+    foaf:name "William Harvey, illustrator" ;
+    wkw:sortKey "Harvey, Williamillustrator" ;
+    wkw:status "stub" ;
+    wkw:wordpressId 7649 .
+
 <https://culturalcartography.net/names/william-jones-mathematician/#person> a foaf:Person ;
     rdfs:label "William Jones, mathematician" ;
     foaf:familyName "Jones" ;
@@ -34897,26 +34870,15 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/wislawa-szymborska/#person> a foaf:Person ;
     rdfs:label "Wisława Szymborska" ;
     owl:sameAs wd:Q42552 ;
-    skos:altLabel "Maria Wisława Anna Szymborska;Wysława Szymborska" ;
-    skos:editorialNote "Merged with Wysława Szymborska: Same person: Wikidata Q42552"@en ;
     foaf:familyName "Szymborska" ;
     foaf:givenName "Wisława" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/wislawa-szymborska/> ;
     foaf:knows <https://culturalcartography.net/names/czeslaw-milosz/#person>,
         <https://culturalcartography.net/names/seamus-heaney/#person> ;
     foaf:name "Wisława Szymborska" ;
-    wkw:birthPlaceText "Kórnik, Poland" ;
-    wkw:datesText "1923 (Kórnik, Poland) - 2012 (Kraków, Poland)" ;
-    wkw:deathPlaceText "Kraków, Poland" ;
     wkw:sortKey "Szymborska, Wisława" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5092,
-        6417 ;
-    schema:birthDate "1923"^^xsd:gYear ;
-    schema:deathDate "2012"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/essayist/#concept>,
-        <https://culturalcartography.net/professions/poet/#concept>,
-        <https://culturalcartography.net/professions/translator/#concept> .
+    wkw:wordpressId 5092 .
 
 <https://culturalcartography.net/names/wole-soyinka/#person> a foaf:Person ;
     rdfs:label "Wole Soyinka" ;
@@ -34995,6 +34957,9 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/professions/philanthropist/#concept> a skos:Concept ;
     skos:prefLabel "philanthropist"@en .
+
+<https://culturalcartography.net/professions/pianist/#concept> a skos:Concept ;
+    skos:prefLabel "pianist"@en .
 
 <https://culturalcartography.net/professions/polemicist/#concept> a skos:Concept ;
     skos:prefLabel "polemicist"@en .
@@ -35294,6 +35259,25 @@ wkw:wordpressId a rdf:Property ;
     wkw:sortKey "Bourdelle, Antoine" ;
     wkw:status "stub" ;
     wkw:wordpressId 5840 .
+
+<https://culturalcartography.net/names/antoine-de-jussieu/#person> a foaf:Person ;
+    rdfs:label "Antoine de Jussieu" ;
+    owl:sameAs wd:Q435674 ;
+    foaf:familyName "Jussieu" ;
+    foaf:givenName "Antoine de" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/antoine-de-jussieu/> ;
+    foaf:knows <https://culturalcartography.net/names/bernard-de-jussieu/#person>,
+        <https://culturalcartography.net/names/hans-sloane/#person>,
+        <https://culturalcartography.net/names/pierre-magnol/#person> ;
+    foaf:name "Antoine de Jussieu" ;
+    wkw:datesText "1686 - 1758" ;
+    wkw:sortKey "Jussieu, Antoinede" ;
+    wkw:status "stub" ;
+    wkw:wordpressId 7663 ;
+    schema:birthDate "1686"^^xsd:gYear ;
+    schema:deathDate "1758"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/botanist/#concept>,
+        <https://culturalcartography.net/professions/physician/#concept> .
 
 <https://culturalcartography.net/names/anton-raphael-mengs/#person> a foaf:Person ;
     rdfs:label "Anton Raphael Mengs" ;
@@ -36013,19 +35997,13 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/emil-cioran/#person> a foaf:Person ;
     rdfs:label "Emil Cioran" ;
     owl:sameAs wd:Q193405 ;
-    skos:altLabel "E. M. Cioran" ;
-    skos:editorialNote "Merged with E. M. Cioran: Same person: Wikidata Q193405"@en ;
-    foaf:familyName "Cioran" ;
-    foaf:givenName "E. M." ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/emil-cioran/> ;
     foaf:knows <https://culturalcartography.net/names/eugene-ionesco/#person>,
         <https://culturalcartography.net/names/octavio-paz/#person>,
         <https://culturalcartography.net/names/susan-sontag/#person> ;
     foaf:name "Emil Cioran" ;
-    wkw:sortKey "Cioran, E. M." ;
     wkw:status "stub" ;
-    wkw:wordpressId 5854,
-        6730 .
+    wkw:wordpressId 6730 .
 
 <https://culturalcartography.net/names/emil-du-bois-reymond/#person> a foaf:Person ;
     rdfs:label "Emil du Bois-Reymond" ;
@@ -36580,8 +36558,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/henri-becquerel/#person> a foaf:Person ;
     rdfs:label "Henri Becquerel" ;
     owl:sameAs wd:Q41269 ;
-    skos:altLabel "Antoine Henri Becquerel" ;
-    skos:editorialNote "Merged with Antoine Henri Becquerel: Same person: Wikidata Q41269"@en ;
     foaf:familyName "Becquerel" ;
     foaf:givenName "Henri" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/henri-becquerel/> ;
@@ -36591,8 +36567,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Henri Becquerel" ;
     wkw:sortKey "Becquerel, Henri" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4956,
-        6986 .
+    wkw:wordpressId 4956 .
 
 <https://culturalcartography.net/names/henri-de-toulouse-lautrec/#person> a foaf:Person ;
     rdfs:label "Henri de Toulouse-Lautrec" ;
@@ -36885,7 +36860,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/jean-baptiste-greuze/>,
         <https://en.wikipedia.org/wiki/Jean-Baptiste_Greuze> ;
     foaf:knows <https://culturalcartography.net/names/denis-diderot/#person>,
-        <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person>,
+        <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person>,
         <https://culturalcartography.net/names/jean-honore-fragonard/#person> ;
     foaf:name "Jean-Baptiste Greuze" ;
     wkw:birthPlaceText "Tournus, France" ;
@@ -37235,9 +37210,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/joseph-von-fraunhofer/#person> a foaf:Person ;
     rdfs:label "Joseph von Fraunhofer" ;
-    skos:altLabel "Joseph Fraunhofer" ;
     skos:closeMatch wd:Q43948 ;
-    skos:editorialNote "Merged with Joseph Fraunhofer: Same person: Wikidata Q43948"@en ;
     foaf:familyName "Fraunhofer" ;
     foaf:givenName "Joseph von" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/joseph-von-fraunhofer/> ;
@@ -37247,8 +37220,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Joseph von Fraunhofer" ;
     wkw:sortKey "Fraunhofer, Joseph von" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4969,
-        5121 .
+    wkw:wordpressId 4969 .
 
 <https://culturalcartography.net/names/julia-margaret-cameron/#person> a foaf:Person ;
     rdfs:label "Julia Margaret Cameron" ;
@@ -37469,14 +37441,13 @@ wkw:wordpressId a rdf:Property ;
         <https://www.fembio.org/biographie.php/frau/biographie/luise-adelgunde-victorie-gottsched/> ;
     owl:sameAs wd:Q65863 ;
     skos:altLabel "Luise Kulmus" ;
-    skos:editorialNote "Dates were '1713 (Danzig, now Gdańsk, Poland) – 1870 (Leipzig, Germany)': Died 1762 not 1870"@en ;
     foaf:familyName "Gottsched" ;
     foaf:givenName "Luise" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/luise-gottsched/>,
         <https://en.wikipedia.org/wiki/Luise_Gottsched> ;
     foaf:knows <https://culturalcartography.net/names/friedrich-melchior-grimm/#person>,
         <https://culturalcartography.net/names/johann-christoph-gottsched/#person>,
-        <https://culturalcartography.net/names/sylvius-leopold-weiss/#person> ;
+        <https://culturalcartography.net/names/silvius-leopold-weiss/#person> ;
     foaf:name "Luise Gottsched" ;
     wkw:birthPlaceText "Danzig, now Gdańsk, Poland" ;
     wkw:datesText "1713 (Danzig, now Gdańsk, Poland) – 1762 (Leipzig, Germany)" ;
@@ -37772,8 +37743,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/mily-balakirev/#person> a foaf:Person ;
     rdfs:label "Mily Balakirev" ;
     owl:sameAs wd:Q185040 ;
-    skos:altLabel "Mily Balakireff" ;
-    skos:editorialNote "Merged with Mily Balakireff: Same person: Wikidata Q185040"@en ;
     foaf:familyName "Balakirev" ;
     foaf:givenName "Mily" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/mily-balakirev/> ;
@@ -37781,16 +37750,9 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/nikolai-rimsky-korsakov/#person>,
         <https://culturalcartography.net/names/pyotr-ilyich-tchaikovsky/#person> ;
     foaf:name "Mily Balakirev" ;
-    wkw:datesText "1837 - 1910" ;
     wkw:sortKey "Balakirev, Mily" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5381,
-        6473 ;
-    schema:birthDate "1837"^^xsd:gYear ;
-    schema:deathDate "1910"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/composer/#concept>,
-        <https://culturalcartography.net/professions/conductor/#concept>,
-        <https://culturalcartography.net/professions/pianist/#concept> .
+    wkw:wordpressId 5381 .
 
 <https://culturalcartography.net/names/mohamed-choukri/#person> a foaf:Person ;
     rdfs:label "Mohamed Choukri" ;
@@ -38294,6 +38256,20 @@ wkw:wordpressId a rdf:Property ;
     wkw:status "stub" ;
     wkw:wordpressId 5680 .
 
+<https://culturalcartography.net/names/pierre-mechain/#person> a foaf:Person ;
+    rdfs:label "Pierre Méchain" ;
+    owl:sameAs wd:Q311022 ;
+    foaf:familyName "Méchain" ;
+    foaf:givenName "Pierre" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/pierre-mechain/> ;
+    foaf:knows <https://culturalcartography.net/names/jean-baptiste-delambre/#person>,
+        <https://culturalcartography.net/names/jerome-lalande/#person>,
+        <https://culturalcartography.net/names/roger-joseph-boscovich/#person> ;
+    foaf:name "Pierre Méchain" ;
+    wkw:sortKey "Méchain, Pierre" ;
+    wkw:status "stub" ;
+    wkw:wordpressId 4933 .
+
 <https://culturalcartography.net/names/pieter-van-musschenbroek/#person> a foaf:Person ;
     rdfs:label "Pieter van Musschenbroek" ;
     owl:sameAs wd:Q176206 ;
@@ -38731,8 +38707,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/thomas-babington-macaulay/#person> a foaf:Person ;
     rdfs:label "Thomas Babington Macaulay" ;
     owl:sameAs wd:Q315989 ;
-    skos:altLabel "Thomas Babbington Macaulay" ;
-    skos:editorialNote "Merged with Thomas Babbington Macaulay: Same person: Wikidata Q315989"@en ;
     foaf:familyName "Macaulay" ;
     foaf:givenName "Thomas Babington" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/thomas-babington-macaulay/> ;
@@ -38742,8 +38716,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Thomas Babington Macaulay" ;
     wkw:sortKey "Macaulay, Thomas Babington" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4970,
-        5052 .
+    wkw:wordpressId 5052 .
 
 <https://culturalcartography.net/names/thomas-eakins/#person> a foaf:Person ;
     rdfs:label "Thomas Eakins" ;
@@ -38833,12 +38806,11 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/titian-peale/#person> a foaf:Person ;
     rdfs:label "Titian Peale" ;
-    dcterms:description "Charles Willson Peale was his father, who passed many skills on to him, and inducted him into the family museological enterprise. Maclure, Say and Titian Peale were colleagues on an expedition to Georgia and Florida, and Say a colleague on a subsequent expedition up the Missouri and to the Rocky Mountains, Peale later illustrating Say's seminal work on American entomology."@en ;
+    dcterms:description "Peale was known as a naturalist and scientific illustrator. Charles Willson Peale was his father, who passed many skills on to him, and inducted him into the family museological enterprise. Maclure, Say and Titian Peale were colleagues on an expedition to Georgia and Florida, and Say a colleague on a subsequent expedition up the Missouri and to the Rocky Mountains, Peale later illustrating Say's seminal work on American entomology."@en ;
     rdfs:seeAlso <https://search.amphilsoc.org/collections/view?docId=ead/Mss.B.P31.15d-ead.xml;>,
         <https://www.lindahall.org/titian-ramsay-peale/> ;
     owl:sameAs wd:Q2524442 ;
     skos:altLabel "Titian Ramsay Peale" ;
-    skos:editorialNote "Dates were '1799 (Philadelphia) – 1855 (Philadelphia)': Died 1885 not 1855"@en ;
     foaf:familyName "Peale" ;
     foaf:givenName "Titian" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/titian-peale/>,
@@ -39035,8 +39007,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/walter-sickert/#person> a foaf:Person ;
     rdfs:label "Walter Sickert" ;
     owl:sameAs wd:Q703369 ;
-    skos:altLabel "Walter Richard Sickert" ;
-    skos:editorialNote "Merged with Walter Richard Sickert: Same person: Wikidata Q703369"@en ;
     foaf:familyName "Sickert" ;
     foaf:givenName "Walter" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/walter-sickert/> ;
@@ -39046,8 +39016,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Walter Sickert" ;
     wkw:sortKey "Sickert, Walter" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5070,
-        6128 .
+    wkw:wordpressId 5070 .
 
 <https://culturalcartography.net/names/warren-de-la-rue/#person> a foaf:Person ;
     rdfs:label "Warren de la Rue" ;
@@ -39194,9 +39163,6 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/professions/mineralogist/#concept> a skos:Concept ;
     skos:prefLabel "mineralogist"@en .
-
-<https://culturalcartography.net/professions/pianist/#concept> a skos:Concept ;
-    skos:prefLabel "pianist"@en .
 
 <https://culturalcartography.net/professions/political-activist/#concept> a skos:Concept ;
     skos:prefLabel "political activist"@en .
@@ -39886,7 +39852,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:label "Christoph Wilhelm Hufeland" ;
     owl:sameAs wd:Q32257 ;
     skos:altLabel "Christoph Wilhelm Friedrich Hufeland" ;
-    skos:editorialNote "Merged with Christoph Wilhelm Friedrich Hufeland: Same person: Wikidata Q32257"@en ;
     foaf:familyName "Hufeland" ;
     foaf:givenName "Christoph Wilhelm" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/christoph-wilhelm-hufeland/> ;
@@ -39895,10 +39860,15 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/johann-gottfried-herder/#person>,
         <https://culturalcartography.net/names/johann-wolfgang-von-goethe/#person> ;
     foaf:name "Christoph Wilhelm Hufeland" ;
-    wkw:sortKey "Hufeland, Christoph Wilhelm" ;
+    wkw:birthPlaceText "Langensalza, Germany" ;
+    wkw:datesText "1762 (Langensalza, Germany) - 1836 (Berlin)" ;
+    wkw:deathPlaceText "Berlin" ;
+    wkw:sortKey "Hufeland, Christophwilhelm" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5434,
-        5459 .
+    wkw:wordpressId 7655 ;
+    schema:birthDate "1762"^^xsd:gYear ;
+    schema:deathDate "1836"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/physician/#concept> .
 
 <https://culturalcartography.net/names/chuck-close/#person> a foaf:Person ;
     rdfs:label "Chuck Close" ;
@@ -40362,8 +40332,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/f-scott-fitzgerald/#person> a foaf:Person ;
     rdfs:label "F. Scott Fitzgerald" ;
     owl:sameAs wd:Q93354 ;
-    skos:altLabel "Scott Fitzgerald" ;
-    skos:editorialNote "Merged with Scott Fitzgerald: Same person: Wikidata Q93354"@en ;
     foaf:familyName "Fitzgerald" ;
     foaf:givenName "F. Scott" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/f-scott-fitzgerald/> ;
@@ -40374,8 +40342,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "F. Scott Fitzgerald" ;
     wkw:sortKey "Fitzgerald, F. Scott" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5357,
-        6074 .
+    wkw:wordpressId 5357 .
 
 <https://culturalcartography.net/names/felicite-de-lamennais/#person> a foaf:Person ;
     rdfs:label "Félicité de Lamennais" ;
@@ -40611,7 +40578,8 @@ wkw:wordpressId a rdf:Property ;
     owl:sameAs wd:Q360466 ;
     foaf:familyName "Cruikshank" ;
     foaf:givenName "George" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/george-cruikshank/> ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/george-cruikshank/>,
+        <https://en.wikipedia.org/wiki/George_Cruikshank> ;
     foaf:knows <https://culturalcartography.net/names/charles-dickens/#person>,
         <https://culturalcartography.net/names/henry-mayhew/#person>,
         <https://culturalcartography.net/names/john-ruskin/#person>,
@@ -41038,8 +41006,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/johann-christian-bach/#person> a foaf:Person ;
     rdfs:label "Johann Christian Bach" ;
     owl:sameAs wd:Q106641 ;
-    skos:altLabel "J. C. Bach" ;
-    skos:editorialNote "Merged with J. C. Bach: Same person: Wikidata Q106641"@en ;
     foaf:familyName "Bach" ;
     foaf:givenName "Johann Christian" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/johann-christian-bach/> ;
@@ -41050,8 +41016,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Johann Christian Bach" ;
     wkw:sortKey "Bach, Johann Christian" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4900,
-        5285 .
+    wkw:wordpressId 5285 .
 
 <https://culturalcartography.net/names/johann-christian-reinhart/#person> a foaf:Person ;
     rdfs:label "Johann Christian Reinhart" ;
@@ -42268,6 +42233,21 @@ wkw:wordpressId a rdf:Property ;
     wkw:status "stub" ;
     wkw:wordpressId 4824 .
 
+<https://culturalcartography.net/names/silvius-leopold-weiss/#person> a foaf:Person ;
+    rdfs:label "Silvius Leopold Weiss" ;
+    owl:sameAs wd:Q379571 ;
+    foaf:familyName "Weiss" ;
+    foaf:givenName "Silvius Leopold" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/silvius-leopold-weiss/> ;
+    foaf:knows <https://culturalcartography.net/names/johann-adolph-hasse/#person>,
+        <https://culturalcartography.net/names/johann-joachim-quantz/#person>,
+        <https://culturalcartography.net/names/johann-sebastian-bach/#person>,
+        <https://culturalcartography.net/names/luise-gottsched/#person> ;
+    foaf:name "Silvius Leopold Weiss" ;
+    wkw:sortKey "Weiss, Silvius Leopold" ;
+    wkw:status "stub" ;
+    wkw:wordpressId 5457 .
+
 <https://culturalcartography.net/names/sol-lewitt/#person> a foaf:Person ;
     rdfs:label "Sol LeWitt" ;
     owl:sameAs wd:Q168587 ;
@@ -42335,24 +42315,6 @@ wkw:wordpressId a rdf:Property ;
     wkw:sortKey "Valadon, Suzanne" ;
     wkw:status "stub" ;
     wkw:wordpressId 5807 .
-
-<https://culturalcartography.net/names/sylvius-leopold-weiss/#person> a foaf:Person ;
-    rdfs:label "Sylvius Leopold Weiss" ;
-    owl:sameAs wd:Q379571 ;
-    skos:altLabel "Silvius Leopold Weiss" ;
-    skos:editorialNote "Merged with Silvius Leopold Weiss: Same person: Wikidata Q379571"@en ;
-    foaf:familyName "Weiss" ;
-    foaf:givenName "Sylvius Leopold" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/sylvius-leopold-weiss/> ;
-    foaf:knows <https://culturalcartography.net/names/johann-adolph-hasse/#person>,
-        <https://culturalcartography.net/names/johann-joachim-quantz/#person>,
-        <https://culturalcartography.net/names/johann-sebastian-bach/#person>,
-        <https://culturalcartography.net/names/luise-gottsched/#person> ;
-    foaf:name "Sylvius Leopold Weiss" ;
-    wkw:sortKey "Weiss, Sylvius Leopold" ;
-    wkw:status "stub" ;
-    wkw:wordpressId 4904,
-        5457 .
 
 <https://culturalcartography.net/names/terry-riley/#person> a foaf:Person ;
     rdfs:label "Terry Riley" ;
@@ -42479,6 +42441,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/vicente-huidobro/#person> a foaf:Person ;
     rdfs:label "Vicente Huidobro" ;
+    owl:sameAs wd:Q117018 ;
     foaf:familyName "Huidobro" ;
     foaf:givenName "Vicente" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/vicente-huidobro/> ;
@@ -42509,8 +42472,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/w-e-b-du-bois/#person> a foaf:Person ;
     rdfs:label "W. E. B. Du Bois" ;
     owl:sameAs wd:Q158060 ;
-    skos:altLabel "W. E. B. DuBois" ;
-    skos:editorialNote "Merged with W. E. B. DuBois: Same person: Wikidata Q158060"@en ;
     foaf:familyName "Bois" ;
     foaf:givenName "W. E. B. Du" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/w-e-b-du-bois/> ;
@@ -42521,8 +42482,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "W. E. B. Du Bois" ;
     wkw:sortKey "Bois, W. E. B. Du" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5375,
-        6047 .
+    wkw:wordpressId 5375 .
 
 <https://culturalcartography.net/names/wayne-shorter/#person> a foaf:Person ;
     rdfs:label "Wayne Shorter" ;
@@ -43674,7 +43634,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:givenName "Giovanni" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/giovanni-paisiello/>,
         <https://en.wikipedia.org/wiki/Giovanni_Paisiello> ;
-    foaf:knows <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person>,
+    foaf:knows <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person>,
         <https://culturalcartography.net/names/francesco-durante/#person>,
         <https://culturalcartography.net/names/lorenzo-da-ponte/#person>,
         <https://culturalcartography.net/names/michael-kelly/#person>,
@@ -43923,8 +43883,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/jacob-grimm/#person> a foaf:Person ;
     rdfs:label "Jacob Grimm" ;
     owl:sameAs wd:Q6701 ;
-    skos:altLabel "Jakob Grimm" ;
-    skos:editorialNote "Merged with Jakob Grimm: Same person: Wikidata Q6701"@en ;
     foaf:familyName "Grimm" ;
     foaf:givenName "Jacob" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/jacob-grimm/> ;
@@ -43936,8 +43894,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Jacob Grimm" ;
     wkw:sortKey "Grimm, Jacob" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5080,
-        5463 .
+    wkw:wordpressId 5463 .
 
 <https://culturalcartography.net/names/jacques-monod/#person> a foaf:Person ;
     rdfs:label "Jacques Monod" ;
@@ -44782,8 +44739,6 @@ wkw:wordpressId a rdf:Property ;
     dcterms:description "A pioneering botanist and innovator in the classification of plants, Magnol was the first to use the term 'family' of a natural grouping. The magnolia was named in his honour, by Linnaeus. Based most of his life in Montpellier, renowned for the study of botany and medicine, Magnol's best-known students were Tournefort and Jussieu; Tournefort dying relatively young, Magnol succeeded him at the Jardin du Roi in Paris before returning to Montpellier. Ray (who was impressed by him), Sloane and Locke (who both became friends) were among those who visited him, Locke receiving seeds for the physic garden at Oxford."@en ;
     rdfs:seeAlso <https://www.encyclopedia.com/doc/1G2-2830902761.html> ;
     owl:sameAs wd:Q522664 ;
-    skos:editorialNote "Linked Pierre Magnol and Antoine de Jussieu: Magnol's bio: 'Magnol's best-known students were Tournefort and Jussieu'"@en,
-        "Removed the link between Pierre Magnol and Antoine Laurent de Jussieu: Magnol died in 1715; Antoine-Laurent de Jussieu was born in 1748"@en ;
     foaf:familyName "Magnol" ;
     foaf:givenName "Pierre" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/pierre-magnol/>,
@@ -45113,8 +45068,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://www.bewicksociety.org/Life%20and%20Work.html>,
         <https://www.theguardian.com/artanddesign/2006/oct/14/art.biography> ;
     owl:sameAs wd:Q437594 ;
-    skos:editorialNote "Linked Thomas Bewick and William Harvey, engraver: Bewick's bio: 'Harvey was his favourite pupil and assistant'"@en,
-        "Removed the link between Thomas Bewick and William Harvey: Harvey the physician died a century before Bewick was born; Bewick's bio means Harvey the engraver"@en ;
     foaf:familyName "Bewick" ;
     foaf:givenName "Thomas" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/thomas-bewick/>,
@@ -45122,7 +45075,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:knows <https://culturalcartography.net/names/benjamin-haydon/#person>,
         <https://culturalcartography.net/names/john-james-audubon/#person>,
         <https://culturalcartography.net/names/john-keats/#person>,
-        <https://culturalcartography.net/names/william-harvey-engraver/#person>,
+        <https://culturalcartography.net/names/william-harvey-illustrator/#person>,
         <https://culturalcartography.net/names/william-hazlitt/#person> ;
     foaf:name "Thomas Bewick" ;
     wkw:birthPlaceText "Ovingham, England" ;
@@ -45260,6 +45213,9 @@ wkw:wordpressId a rdf:Property ;
     wkw:sortKey "Lewis, Wyndham" ;
     wkw:status "stub" ;
     wkw:wordpressId 4645 .
+
+<https://culturalcartography.net/professions/conductor/#concept> a skos:Concept ;
+    skos:prefLabel "conductor"@en .
 
 <https://culturalcartography.net/professions/explorer/#concept> a skos:Concept ;
     skos:prefLabel "explorer"@en .
@@ -45410,8 +45366,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/alexander-blok/#person> a foaf:Person ;
     rdfs:label "Alexander Blok" ;
     owl:sameAs wd:Q164765 ;
-    skos:altLabel "Aleksandr Blok" ;
-    skos:editorialNote "Merged with Aleksandr Blok: Same person: Wikidata Q164765"@en ;
     foaf:familyName "Blok" ;
     foaf:givenName "Alexander" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/alexander-blok/> ;
@@ -45424,8 +45378,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Alexander Blok" ;
     wkw:sortKey "Blok, Alexander" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4981,
-        5591 .
+    wkw:wordpressId 4981 .
 
 <https://culturalcartography.net/names/alexander-braun/#person> a foaf:Person ;
     rdfs:label "Alexander Braun" ;
@@ -45707,7 +45660,6 @@ wkw:wordpressId a rdf:Property ;
     dcterms:description "Martius spent three years travelling extensively in Brazil, collecting botanical and other specimens; Spix was his zoologist companion for much of these explorations. Schweinitz was among those to whom Martius sent specimens he'd collected. Agassiz, Schimpel and Braun all studied with Martius in Munich; Cuvier suggested Agassiz catalogue Martius' collection of Brazilian fish (which he proceeded to do in Latin)."@en ;
     rdfs:seeAlso <https://www.wku.edu/~smithch/chronob/MART1794.htm> ;
     owl:sameAs wd:Q77131 ;
-    skos:editorialNote "Dates were '1814 (Erlangen, Germany) – 1868 (Munich)': Born 1794 not 1814"@en ;
     foaf:familyName "Martius" ;
     foaf:givenName "Carl Friedrich von" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/carl-friedrich-von-martius/>,
@@ -45734,9 +45686,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/carl-jung/#person> a foaf:Person ;
     rdfs:label "Carl Jung" ;
     owl:sameAs wd:Q41532 ;
-    skos:altLabel "Carl Gustav Jung;C. G. Jung" ;
-    skos:editorialNote "Merged with C. G. Jung: Same person: Wikidata Q41532"@en,
-        "Merged with Carl Gustav Jung: Same person: Wikidata Q41532"@en ;
     foaf:familyName "Jung" ;
     foaf:givenName "Carl" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/carl-jung/> ;
@@ -45749,9 +45698,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Carl Jung" ;
     wkw:sortKey "Jung, Carl" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4640,
-        5620,
-        6040 .
+    wkw:wordpressId 5620 .
 
 <https://culturalcartography.net/names/carl-schmidt/#person> a foaf:Person ;
     rdfs:label "Carl Schmidt" ;
@@ -46678,8 +46625,6 @@ wkw:wordpressId a rdf:Property ;
     dcterms:description "Physicist who received the Nobel Prize for his work confirming the structure of matter. The Curies were next-door neighbours and professional colleagues (though Perrin, younger and better-connected, was awarded a position they coveted). Einstein wrote complementing him on the precision of his observations of Brownian motion (which assisted in Einstein's own work). Lévi-Strauss knew him right at the end of his life, in New York, where they helped set up an institution for exiled French academics."@en ;
     rdfs:seeAlso <https://nobelprize.org/nobel_prizes/physics/laureates/1926/perrin-bio.html> ;
     owl:sameAs wd:Q134085 ;
-    skos:altLabel "Jean Perrin;Jean-Baptiste Perrin" ;
-    skos:editorialNote "Merged with Jean Perrin: Same person: Wikidata Q134085"@en ;
     foaf:familyName "Perrin" ;
     foaf:givenName "Jean Baptiste" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/jean-baptiste-perrin/>,
@@ -46696,9 +46641,7 @@ wkw:wordpressId a rdf:Property ;
     wkw:deathPlaceText "New York" ;
     wkw:sortKey "Perrin, Jeanbaptiste" ;
     wkw:status "bio" ;
-    wkw:wordpressId 4007,
-        5246,
-        6192 ;
+    wkw:wordpressId 4007 ;
     schema:birthDate "1870"^^xsd:gYear ;
     schema:deathDate "1942"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/physicist/#concept> .
@@ -47245,8 +47188,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/nathan-altman/#person> a foaf:Person ;
     rdfs:label "Nathan Altman" ;
     owl:sameAs wd:Q1358816 ;
-    skos:altLabel "Natan Altman" ;
-    skos:editorialNote "Merged with Natan Altman: Same person: Wikidata Q1358816"@en ;
     foaf:familyName "Altman" ;
     foaf:givenName "Nathan" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/nathan-altman/> ;
@@ -47259,8 +47200,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Nathan Altman" ;
     wkw:sortKey "Altman, Nathan" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4727,
-        4748 .
+    wkw:wordpressId 4727 .
 
 <https://culturalcartography.net/names/nicephore-niepce/#person> a foaf:Person ;
     rdfs:label "Nicéphore Niépce" ;
@@ -48044,9 +47984,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/professions/cartographer/#concept> a skos:Concept ;
     skos:prefLabel "cartographer"@en .
 
-<https://culturalcartography.net/professions/conductor/#concept> a skos:Concept ;
-    skos:prefLabel "conductor"@en .
-
 <https://culturalcartography.net/professions/entrepreneur/#concept> a skos:Concept ;
     skos:prefLabel "entrepreneur"@en .
 
@@ -48058,7 +47995,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:givenName "Antoine-Jean" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/antoine-jean-gros/>,
         <https://en.wikipedia.org/wiki/Antoine-Jean_Gros> ;
-    foaf:knows <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person>,
+    foaf:knows <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person>,
         <https://culturalcartography.net/names/eugene-delacroix/#person>,
         <https://culturalcartography.net/names/jacques-louis-david/#person>,
         <https://culturalcartography.net/names/jean-auguste-dominique-ingres/#person>,
@@ -48870,10 +48807,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/h-d/#person> a foaf:Person ;
     rdfs:label "H. D." ;
     owl:sameAs wd:Q236469 ;
-    skos:altLabel "Hilda Doolittle" ;
-    skos:editorialNote "Merged with Hilda Doolittle: Same person: Wikidata Q236469"@en ;
-    foaf:familyName "Doolittle" ;
-    foaf:givenName "Hilda" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/h-d/> ;
     foaf:knows <https://culturalcartography.net/names/barbara-guest/#person>,
         <https://culturalcartography.net/names/denise-levertov/#person>,
@@ -48883,10 +48816,8 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/sigmund-freud/#person>,
         <https://culturalcartography.net/names/william-carlos-williams/#person> ;
     foaf:name "H. D." ;
-    wkw:sortKey "Doolittle, Hilda" ;
     wkw:status "stub" ;
-    wkw:wordpressId 6165,
-        6689 .
+    wkw:wordpressId 6689 .
 
 <https://culturalcartography.net/names/harriet-martineau/#person> a foaf:Person ;
     rdfs:label "Harriet Martineau" ;
@@ -50010,14 +49941,12 @@ wkw:wordpressId a rdf:Property ;
     schema:hasOccupation <https://culturalcartography.net/professions/novelist/#concept>,
         <https://culturalcartography.net/professions/poet/#concept> .
 
-<https://culturalcartography.net/names/r-buckminster-fuller/#person> a foaf:Person ;
-    rdfs:label "R. Buckminster Fuller" ;
+<https://culturalcartography.net/names/richard-buckminster-fuller/#person> a foaf:Person ;
+    rdfs:label "Richard Buckminster Fuller" ;
     owl:sameAs wd:Q102289 ;
-    skos:altLabel "Richard Buckminster Fuller" ;
-    skos:editorialNote "Merged with Richard Buckminster Fuller: Same person: Wikidata Q102289"@en ;
     foaf:familyName "Fuller" ;
-    foaf:givenName "R. Buckminster" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/r-buckminster-fuller/> ;
+    foaf:givenName "Richard Buckminster" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/richard-buckminster-fuller/> ;
     foaf:knows <https://culturalcartography.net/names/elaine-de-kooning/#person>,
         <https://culturalcartography.net/names/gyorgy-kepes/#person>,
         <https://culturalcartography.net/names/john-cage/#person>,
@@ -50025,11 +49954,10 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/marshall-mcluhan/#person>,
         <https://culturalcartography.net/names/merce-cunningham/#person>,
         <https://culturalcartography.net/names/ray-johnson/#person> ;
-    foaf:name "R. Buckminster Fuller" ;
-    wkw:sortKey "Fuller, R. Buckminster" ;
+    foaf:name "Richard Buckminster Fuller" ;
+    wkw:sortKey "Fuller, Richard Buckminster" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4435,
-        6003 .
+    wkw:wordpressId 6003 .
 
 <https://culturalcartography.net/names/robert-graves/#person> a foaf:Person ;
     rdfs:label "Robert Graves" ;
@@ -50637,9 +50565,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/carl-philipp-emanuel-bach/#person> a foaf:Person ;
     rdfs:label "Carl Philipp Emanuel Bach" ;
     owl:sameAs wd:Q76428 ;
-    skos:altLabel "C. P. E. Bach;Carl Philipp Emmanuel Bach" ;
-    skos:editorialNote "Merged with C. P. E. Bach: Same person: Wikidata Q76428"@en,
-        "Merged with Carl Philipp Emmanuel Bach: Same person: Wikidata Q76428"@en ;
     foaf:familyName "Bach" ;
     foaf:givenName "Carl Philipp Emanuel" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/carl-philipp-emanuel-bach/> ;
@@ -50654,9 +50579,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Carl Philipp Emanuel Bach" ;
     wkw:sortKey "Bach, Carl Philipp Emanuel" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4897,
-        5122,
-        5455 .
+    wkw:wordpressId 5122 .
 
 <https://culturalcartography.net/names/christopher-logue/#person> a foaf:Person ;
     rdfs:label "Christopher Logue" ;
@@ -50910,17 +50833,16 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1995"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/sociologist/#concept> .
 
-<https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person> a foaf:Person ;
-    rdfs:label "Élisabeth-Louise Vigée-Le Brun" ;
+<https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person> a foaf:Person ;
+    rdfs:label "Élisabeth Vigée Le Brun" ;
     dcterms:description "Greuze was a friend of her father's; she learned from him, though perhaps not formally. She and Kauffman spent two days together, and though opposites, enjoyed each other's company. Otherwise, significant acquaintanceships are difficult to demonstrate, partly because of the social niceties of the circles she moved in and her own métier as a society portraitist. So she called on Herschel (who showed her sun-spots), Martín y Soler called on her, and Reynolds paid her compliments; and she painted the teenage Byron, and Paisiello (in an apartment cold enough that they had to blow on their hands to stay warm)."@en ;
     rdfs:seeAlso <https://nmwa.org/explore/artist-profiles/élisabeth-louise-vigée-lebrun> ;
     owl:sameAs wd:Q213163 ;
-    skos:altLabel "Madame leBrun;Elisabeth-Louise Vigée-leBrun;Élisabeth Vigée-Le Brun" ;
-    skos:editorialNote "Merged with Élisabeth Vigée-Le Brun: Same person: Wikidata Q213163"@en ;
-    foaf:familyName "Vigée LeBrun" ;
+    skos:altLabel "Madame Le Brun;Elisabeth-Louise Vigée Le Brun" ;
+    foaf:familyName "Vigée Le Brun" ;
     foaf:givenName "Élisabeth Louise" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/>,
-        <https://en.wikipedia.org/wiki/Élisabeth-Louise_Vigée-Le_Brun> ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/elisabeth-vigee-le-brun/>,
+        <https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun> ;
     foaf:knows <https://culturalcartography.net/names/angelica-kauffman/#person>,
         <https://culturalcartography.net/names/antoine-jean-gros/#person>,
         <https://culturalcartography.net/names/giovanni-paisiello/#person>,
@@ -50929,14 +50851,13 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/joshua-reynolds/#person>,
         <https://culturalcartography.net/names/lord-byron/#person>,
         <https://culturalcartography.net/names/vicente-martin-y-soler/#person> ;
-    foaf:name "Élisabeth-Louise Vigée-Le Brun" ;
+    foaf:name "Élisabeth Vigée Le Brun" ;
     wkw:birthPlaceText "Paris" ;
     wkw:datesText "1755 (Paris) – 1842 (Paris)" ;
     wkw:deathPlaceText "Paris" ;
-    wkw:sortKey "Vigeelebrun, ElisabethLouise" ;
+    wkw:sortKey "Vigeelebrun, Elisabeth" ;
     wkw:status "bio" ;
-    wkw:wordpressId 4291,
-        5058 ;
+    wkw:wordpressId 4291 ;
     schema:birthDate "1755"^^xsd:gYear ;
     schema:deathDate "1842"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/artist/#concept> .
@@ -51119,8 +51040,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://authorscalendar.info/fanon.htm>,
         <https://www.iep.utm.edu/fanon/> ;
     owl:sameAs wd:Q193670 ;
-    skos:altLabel "Franz Fanon" ;
-    skos:editorialNote "Merged with Franz Fanon: Same person: Wikidata Q193670"@en ;
     foaf:familyName "Fanon" ;
     foaf:givenName "Frantz" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/frantz-fanon/>,
@@ -51139,8 +51058,7 @@ wkw:wordpressId a rdf:Property ;
     wkw:deathPlaceText "Bethesda, Md." ;
     wkw:sortKey "Fanon, Frantz" ;
     wkw:status "bio" ;
-    wkw:wordpressId 3473,
-        6844 ;
+    wkw:wordpressId 3473 ;
     schema:birthDate "1925"^^xsd:gYear ;
     schema:deathDate "1961"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/anti-colonialist/#concept>,
@@ -51309,8 +51227,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://www.allmusic.com/artist/henri-chopin-mn0001806723>,
         <https://www.theguardian.com/books/2008/feb/05/poetry.culture> ;
     owl:sameAs wd:Q2355139 ;
-    skos:altLabel "Henry Chopin" ;
-    skos:editorialNote "Merged with Henry Chopin: Same person: Henry Chopin's only link is Brion Gysin, Henri Chopin's collaborator"@en ;
     foaf:familyName "Chopin" ;
     foaf:givenName "Henri" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/henri-chopin/>,
@@ -51329,8 +51245,7 @@ wkw:wordpressId a rdf:Property ;
     wkw:deathPlaceText "Dereham, England" ;
     wkw:sortKey "Chopin, Henri" ;
     wkw:status "bio" ;
-    wkw:wordpressId 3315,
-        4481 ;
+    wkw:wordpressId 3315 ;
     schema:birthDate "1922"^^xsd:gYear ;
     schema:deathDate "2008"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/poet/#concept>,
@@ -52666,7 +52581,7 @@ wkw:wordpressId a rdf:Property ;
         <https://en.wikipedia.org/wiki/Vicente_Martín_y_Soler> ;
     foaf:knows <https://culturalcartography.net/names/antonio-canova/#person>,
         <https://culturalcartography.net/names/antonio-salieri/#person>,
-        <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person>,
+        <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person>,
         <https://culturalcartography.net/names/giovanni-battista-martini/#person>,
         <https://culturalcartography.net/names/joseph-haydn/#person>,
         <https://culturalcartography.net/names/lorenzo-da-ponte/#person>,
@@ -54336,8 +54251,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/natalia-goncharova/#person> a foaf:Person ;
     rdfs:label "Natalia Goncharova" ;
     owl:sameAs wd:Q232391 ;
-    skos:altLabel "Natalya Goncharova" ;
-    skos:editorialNote "Merged with Natalya Goncharova: Same person: Wikidata Q232391"@en ;
     foaf:familyName "Goncharova" ;
     foaf:givenName "Natalia" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/natalia-goncharova/> ;
@@ -54353,8 +54266,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Natalia Goncharova" ;
     wkw:sortKey "Goncharova, Natalia" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4741,
-        5596 .
+    wkw:wordpressId 5596 .
 
 <https://culturalcartography.net/names/noam-chomsky/#person> a foaf:Person ;
     rdfs:label "Noam Chomsky" ;
@@ -54592,9 +54504,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/professions/dramatist/#concept> a skos:Concept ;
     skos:prefLabel "dramatist"@en .
 
-<https://culturalcartography.net/professions/physician/#concept> a skos:Concept ;
-    skos:prefLabel "physician"@en .
-
 <https://culturalcartography.net/names/a-m-cassandre/#person> a foaf:Person ;
     rdfs:label "A. M. Cassandre" ;
     dcterms:description "Cassandre, as Adolphe Mouron was professionally known, is known for his innovative and influential poster designs. Savignac (who was barely younger), François and Vostell all worked as his assistant — Savignac meeting him by chance, François first studying in Cassandre's school before working in his studio. Cassandre spent time with Bayer, Loewy, de Chirico and Dalí in New York (where Brodovitch commisioned magazine work from him). Back in Paris, he did stage designs for Lifar, the collaboration extending to storylines. Cendrars, a friend, wrote a preface for him, while Reverdy, a correspondent, sat for his portrait."@en ;
@@ -54784,7 +54693,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/barbara-guest/#person> a foaf:Person ;
     rdfs:label "Barbara Guest" ;
-    dcterms:description "Miller suggested she move to New York (bedbugs and all). O'Hara was a particularly close and supportive friend among the poets of the so-called New York School; Schuyler, Ashbery and Koch were other friends on this scene. Both Schuyler and O'Hara had been met while she was writing for Art News. H. D. (Doolittle) became the subject of a much-praised biography, after they'd met at a party — Guest's husband however had known her much better. Frankenthaler, Hartigan and Brainard were all friends and collaborators (she was strongly drawn to Hartigan's painting). Riding commented on the sense of ease she created."@en ;
+    dcterms:description "Miller suggested she move to New York (bedbugs and all). O'Hara was a particularly close and supportive friend among the poets of the so-called New York School; Schuyler, Ashbery and Koch were other friends on this scene. Both Schuyler and O'Hara had been met while she was writing for Art News. H. D. became the subject of a much-praised biography, after they'd met at a party — Guest's husband however had known her much better. Frankenthaler, Hartigan and Brainard were all friends and collaborators (she was strongly drawn to Hartigan's painting). Riding commented on the sense of ease she created."@en ;
     rdfs:seeAlso <https://www.jacketmagazine.com/bio/guest-b.shtml>,
         <https://www.poetryfoundation.org/poets/barbara-guest> ;
     owl:sameAs wd:Q807448 ;
@@ -54811,37 +54720,6 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1920"^^xsd:gYear ;
     schema:deathDate "2006"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/poet/#concept> .
-
-<https://culturalcartography.net/names/bernard-de-jussieu/#person> a foaf:Person ;
-    rdfs:label "Bernard de Jussieu" ;
-    dcterms:description "Jussieu, a modest man, developed a naming system for plants that, unlike Linnaeus's, was morphologically-based. Trained in medicine, he went with his elder brother (already a botanist) on a research trip to Spain, developing there into a botanist himself. Lamarck (his student and assistant for 18 years), Lavoisier and Guettard all studied with him; Buffon and Duhamel du Monceau were Jardin des Plantes colleagues. Sloane and Linnaeus (who attended his lectures and greatly respected him) corresponded. Réaumur prompted his investigation of fresh-water polyps (which he correctly identified as animal), while Antoine-Laurent de Jussieu was his nephew and successor."@en ;
-    rdfs:seeAlso <https://www.britannica.com/biography/Bernard-de-Jussieu>,
-        <https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/jussieu-bernard-de> ;
-    owl:sameAs wd:Q432734 ;
-    foaf:familyName "Jussieu" ;
-    foaf:givenName "Bernard de" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/bernard-de-jussieu/> ;
-    foaf:knows <https://culturalcartography.net/names/antoine-laurent-de-jussieu/#person>,
-        <https://culturalcartography.net/names/antoine-lavoisier/#person>,
-        <https://culturalcartography.net/names/carl-linnaeus/#person>,
-        <https://culturalcartography.net/names/comte-de-buffon/#person>,
-        <https://culturalcartography.net/names/hans-sloane/#person>,
-        <https://culturalcartography.net/names/henri-louis-duhamel-du-monceau/#person>,
-        <https://culturalcartography.net/names/jean-baptiste-lamarck/#person>,
-        <https://culturalcartography.net/names/jean-etienne-guettard/#person>,
-        <https://culturalcartography.net/names/pierre-nicolas-d-incarville/#person>,
-        <https://culturalcartography.net/names/rene-antoine-de-reaumur/#person> ;
-    foaf:name "Bernard de Jussieu" ;
-    wkw:birthPlaceText "Lyon, France" ;
-    wkw:datesText "1699 (Lyon, France) – 1777 (Paris)" ;
-    wkw:deathPlaceText "Paris" ;
-    wkw:notToBeConfusedWith <https://culturalcartography.net/names/antoine-laurent-de-jussieu/#person> ;
-    wkw:sortKey "Jussieu, Bernardde" ;
-    wkw:status "bio" ;
-    wkw:wordpressId 3702 ;
-    schema:birthDate "1699"^^xsd:gYear ;
-    schema:deathDate "1777"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/botanist/#concept> .
 
 <https://culturalcartography.net/names/brion-gysin/#person> a foaf:Person ;
     rdfs:label "Brion Gysin" ;
@@ -55950,7 +55828,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://www.britannica.com/biography/Johan-Barthold-Jongkind>,
         <https://www.musee-orsay.fr/en/events/exhibitions/archives/exhibitions-archives/browse/12/article/johan-barthold-jongkind-1819-1891-6778.html?S=&print=1&no_cache=1&> ;
     owl:sameAs wd:Q704585 ;
-    skos:editorialNote "Dates were '1819 (Lattrop, Netherlands) – 1981 (La Côte-Saint-André, France)': Died 1891 not 1981"@en ;
     foaf:familyName "Jongkind" ;
     foaf:givenName "Johan Barthold" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/johan-barthold-jongkind/>,
@@ -57148,36 +57025,37 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1993"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/writer/#concept> .
 
-<https://culturalcartography.net/names/benjamin-haydon/#person> a foaf:Person ;
-    rdfs:label "Benjamin Haydon" ;
-    dcterms:description "Haydon epitomises the way a mistaken belief in one's own genius can still lead to a significant role in the culture of the time. He was one of Fuseli's students at the Royal Academy, and painted a portrait in fullblown romantic style of his friend Wordsworth at Helvellyn. His friendship with Keats ended when he reneged on a loan Keats had made to him. He also quarreled and fell out with Hunt, an early friend, at the same time. Both Landseer and Morse studied under him. He included the faces of his friends Lamb, Hazlitt, Wordsworth (and Keats) in his painting 'Christ's Entry into Jerusalem.'"@en ;
-    rdfs:seeAlso <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=243&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> ;
-    owl:sameAs wd:Q817668 ;
-    foaf:familyName "Haydon" ;
-    foaf:givenName "Benjamin" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/benjamin-haydon/>,
-        <https://en.wikipedia.org/wiki/Benjamin_Haydon> ;
-    foaf:knows <https://culturalcartography.net/names/charles-lamb/#person>,
-        <https://culturalcartography.net/names/edwin-landseer/#person>,
-        <https://culturalcartography.net/names/henry-fuseli/#person>,
-        <https://culturalcartography.net/names/james-leigh-hunt/#person>,
-        <https://culturalcartography.net/names/john-constable/#person>,
-        <https://culturalcartography.net/names/john-keats/#person>,
-        <https://culturalcartography.net/names/samuel-morse/#person>,
-        <https://culturalcartography.net/names/thomas-bewick/#person>,
-        <https://culturalcartography.net/names/thomas-clarkson/#person>,
-        <https://culturalcartography.net/names/william-hazlitt/#person>,
-        <https://culturalcartography.net/names/william-wordsworth/#person> ;
-    foaf:name "Benjamin Haydon" ;
-    wkw:birthPlaceText "Plymouth, England" ;
-    wkw:datesText "1786 (Plymouth, England) – 1846 (London)" ;
-    wkw:deathPlaceText "London" ;
-    wkw:sortKey "Haydon, Benjamin" ;
+<https://culturalcartography.net/names/bernard-de-jussieu/#person> a foaf:Person ;
+    rdfs:label "Bernard de Jussieu" ;
+    dcterms:description "Jussieu, a modest man, developed a naming system for plants that, unlike Linnaeus's, was morphologically-based. Trained in medicine, he went with his elder brother (already a botanist) on a research trip to Spain, developing there into a botanist himself. Lamarck (his student and assistant for 18 years), Lavoisier and Guettard all studied with him; Buffon and Duhamel du Monceau were Jardin des Plantes colleagues. Sloane and Linnaeus (who attended his lectures and greatly respected him) corresponded. Réaumur prompted his investigation of fresh-water polyps (which he correctly identified as animal), while Antoine-Laurent de Jussieu was his nephew and successor."@en ;
+    rdfs:seeAlso <https://www.britannica.com/biography/Bernard-de-Jussieu>,
+        <https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/jussieu-bernard-de> ;
+    owl:sameAs wd:Q432734 ;
+    foaf:familyName "Jussieu" ;
+    foaf:givenName "Bernard de" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/bernard-de-jussieu/> ;
+    foaf:knows <https://culturalcartography.net/names/antoine-de-jussieu/#person>,
+        <https://culturalcartography.net/names/antoine-laurent-de-jussieu/#person>,
+        <https://culturalcartography.net/names/antoine-lavoisier/#person>,
+        <https://culturalcartography.net/names/carl-linnaeus/#person>,
+        <https://culturalcartography.net/names/comte-de-buffon/#person>,
+        <https://culturalcartography.net/names/hans-sloane/#person>,
+        <https://culturalcartography.net/names/henri-louis-duhamel-du-monceau/#person>,
+        <https://culturalcartography.net/names/jean-baptiste-lamarck/#person>,
+        <https://culturalcartography.net/names/jean-etienne-guettard/#person>,
+        <https://culturalcartography.net/names/pierre-nicolas-d-incarville/#person>,
+        <https://culturalcartography.net/names/rene-antoine-de-reaumur/#person> ;
+    foaf:name "Bernard de Jussieu" ;
+    wkw:birthPlaceText "Lyon, France" ;
+    wkw:datesText "1699 (Lyon, France) – 1777 (Paris)" ;
+    wkw:deathPlaceText "Paris" ;
+    wkw:notToBeConfusedWith <https://culturalcartography.net/names/antoine-laurent-de-jussieu/#person> ;
+    wkw:sortKey "Jussieu, Bernardde" ;
     wkw:status "bio" ;
-    wkw:wordpressId 3609 ;
-    schema:birthDate "1786"^^xsd:gYear ;
-    schema:deathDate "1846"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/painter/#concept> .
+    wkw:wordpressId 3702 ;
+    schema:birthDate "1699"^^xsd:gYear ;
+    schema:deathDate "1777"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/botanist/#concept> .
 
 <https://culturalcartography.net/names/charles-gaspard-de-la-rive/#person> a foaf:Person ;
     rdfs:label "Charles Gaspard de la Rive" ;
@@ -57401,7 +57279,6 @@ wkw:wordpressId a rdf:Property ;
     dcterms:description "Condillac attempted a rigorous understanding of the relations between sensation and cognition. D'Alembert was a long-term (and fond) friend, Rousseau another. Rousseau, met as wayward tutor to Condillac's brother's children, introduced him to Diderot: both were regular dining companions (as was Buffon), and Diderot helped him find a publisher. Maupertuis, Beccaria, La Condamine and Voltaire were all correspondents. Montesquieu and Marivaux were met at the salon run by d'Alembert's mother; despite his closeness to d'Alembert and Diderot, it's thought Condamine wasn't an Encyclopédiste."@en ;
     rdfs:seeAlso <https://plato.stanford.edu/entries/condillac/> ;
     owl:sameAs wd:Q272119 ;
-    skos:editorialNote "Dates were '1715 (Grenoble, France) – 1780 (Beaugency)': Born 1714 not 1715"@en ;
     foaf:familyName "Condillac" ;
     foaf:givenName "Étienne Bonnot de" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/etienne-bonnot-de-condillac/>,
@@ -57582,7 +57459,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://www.daumier.org>,
         <https://www.newcriterion.com/articles.cfm/-ldquo-Strange-seriousness-ldquo--discovering-Daumier-2676> ;
     owl:sameAs wd:Q187506 ;
-    skos:editorialNote "Dates were '1808 (Marseille) – 1979 (Valmondais, France)': Died 1879 not 1979"@en ;
     foaf:familyName "Daumier" ;
     foaf:givenName "Honoré" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/honore-daumier/>,
@@ -57732,7 +57608,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/johann-christoph-gottsched/#person>,
         <https://culturalcartography.net/names/johann-joachim-quantz/#person>,
         <https://culturalcartography.net/names/johann-pachelbel/#person>,
-        <https://culturalcartography.net/names/sylvius-leopold-weiss/#person> ;
+        <https://culturalcartography.net/names/silvius-leopold-weiss/#person> ;
     foaf:name "Johann Sebastian Bach" ;
     wkw:birthPlaceText "Eisenach, Germany" ;
     wkw:datesText "1685 (Eisenach, Germany) – 1750 (Leipzig)" ;
@@ -57813,7 +57689,7 @@ wkw:wordpressId a rdf:Property ;
     rdfs:label "Jonathan Swift" ;
     dcterms:description "Swift, Gay and Pope, devoted friends, formed the Scriblerus Club together with Arbuthnot, whose house the club met in; Congreve (who had been a school-mate) was also a member. Pope helped Swift get ‘Gulliver’s Travels’ published; Voltaire, a correspondent and great admirer, translated it into French. Montesquieu was Swift’s guest on a visit to England. Among other writers, Addison and Steele particularly liked Swift. He told Young, gazing at a tree, that like the tree, he’d die from the top down."@en ;
     rdfs:seeAlso <https://authorscalendar.info/jswift.htm>,
-        <https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745> ;
+        <https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745/> ;
     owl:sameAs wd:Q41166 ;
     skos:altLabel "Dean Swift" ;
     foaf:familyName "Swift" ;
@@ -58730,6 +58606,9 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/professions/film-producer/#concept> a skos:Concept ;
     skos:prefLabel "film producer"@en .
 
+<https://culturalcartography.net/professions/physician/#concept> a skos:Concept ;
+    skos:prefLabel "physician"@en .
+
 <https://culturalcartography.net/names/adrien-marie-legendre/#person> a foaf:Person ;
     rdfs:label "Adrien-Marie Legendre" ;
     dcterms:description "He was recommended by d'Alembert for his post at the École Militaire, where Laplace was a colleague. Condorcet encouraged him to write what became the standard textbook on geometry for the next century, succeeding Euclid's 'Elements'. Germain wrote to him about number theory, their ensuing correspondence amounting to a collaboration. He encouraged Cauchy's geometrical work and praised Jacobi's advances with elliptical functions. Abel described him as \"extremely amiable, but unfortunately as old as the stones\", while Poisson said that his very modest colleague only wanted to be spoken about in respect of his work."@en ;
@@ -58876,7 +58755,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/antonio-canova/#person>,
         <https://culturalcartography.net/names/benjamin-west/#person>,
         <https://culturalcartography.net/names/david-garrick/#person>,
-        <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person>,
+        <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person>,
         <https://culturalcartography.net/names/friedrich-klopstock/#person>,
         <https://culturalcartography.net/names/henry-fuseli/#person>,
         <https://culturalcartography.net/names/johann-gottfried-herder/#person>,
@@ -58926,6 +58805,38 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1789"^^xsd:gYear ;
     schema:deathDate "1857"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/mathematician/#concept> .
+
+<https://culturalcartography.net/names/benjamin-haydon/#person> a foaf:Person ;
+    rdfs:label "Benjamin Haydon" ;
+    dcterms:description "Haydon epitomises the way a mistaken belief in one's own genius can still lead to a significant role in the culture of the time. He was one of Fuseli's students at the Royal Academy, and painted a portrait in fullblown romantic style of his friend Wordsworth at Helvellyn. His friendship with Keats ended when he reneged on a loan Keats had made to him. He also quarreled and fell out with Hunt, an early friend, at the same time. Both Landseer and Morse studied under him. He included the faces of his friends Lamb, Hazlitt, Wordsworth (and Keats) in his painting 'Christ's Entry into Jerusalem.'"@en ;
+    rdfs:seeAlso <https://www.tate.org.uk/art/artists/benjamin-robert-haydon-243> ;
+    owl:sameAs wd:Q817668 ;
+    foaf:familyName "Haydon" ;
+    foaf:givenName "Benjamin" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/benjamin-haydon/>,
+        <https://en.wikipedia.org/wiki/Benjamin_Haydon> ;
+    foaf:knows <https://culturalcartography.net/names/charles-lamb/#person>,
+        <https://culturalcartography.net/names/edwin-landseer/#person>,
+        <https://culturalcartography.net/names/henry-fuseli/#person>,
+        <https://culturalcartography.net/names/james-leigh-hunt/#person>,
+        <https://culturalcartography.net/names/john-constable/#person>,
+        <https://culturalcartography.net/names/john-keats/#person>,
+        <https://culturalcartography.net/names/samuel-morse/#person>,
+        <https://culturalcartography.net/names/thomas-bewick/#person>,
+        <https://culturalcartography.net/names/thomas-clarkson/#person>,
+        <https://culturalcartography.net/names/william-harvey-illustrator/#person>,
+        <https://culturalcartography.net/names/william-hazlitt/#person>,
+        <https://culturalcartography.net/names/william-wordsworth/#person> ;
+    foaf:name "Benjamin Haydon" ;
+    wkw:birthPlaceText "Plymouth, England" ;
+    wkw:datesText "1786 (Plymouth, England) – 1846 (London)" ;
+    wkw:deathPlaceText "London" ;
+    wkw:sortKey "Haydon, Benjamin" ;
+    wkw:status "bio" ;
+    wkw:wordpressId 3609 ;
+    schema:birthDate "1786"^^xsd:gYear ;
+    schema:deathDate "1846"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/painter/#concept> .
 
 <https://culturalcartography.net/names/benjamin-thompson-count-rumford/#person> a foaf:Person ;
     rdfs:label "Benjamin Thompson, Count Rumford" ;
@@ -60644,6 +60555,41 @@ wkw:wordpressId a rdf:Property ;
     schema:hasOccupation <https://culturalcartography.net/professions/playwright/#concept>,
         <https://culturalcartography.net/professions/poet/#concept> .
 
+<https://culturalcartography.net/names/thomas-paine/#person> a foaf:Person ;
+    rdfs:label "Thomas Paine" ;
+    dcterms:description "Paine was a member of the radical dissident group around Johnson, also including Godwin, Wollstonecraft, Blake, Price, Priestley and Franklin (who encouraged his first visit to America). Priestley's and Paine's fortunes were intertwined, both being burned in effigy in England and ending as eminent yet half-forgotten refugees in America, former members of Jefferson's intellectual circle. Paine left Godwin and others to see his 'Rights of Man' published while on Blake's advice he fled to France. Condorcet was among his French 'philosophe' friends. Paine met Fulton in Paris, and gave a model of his iron bridge design to Peale."@en ;
+    rdfs:seeAlso <https://plato.stanford.edu/entries/paine/>,
+        <https://www.britannica.com/biography/Thomas-Paine> ;
+    owl:sameAs wd:Q126462 ;
+    foaf:familyName "Paine" ;
+    foaf:givenName "Thomas" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/thomas-paine/>,
+        <https://en.wikipedia.org/wiki/Thomas_Paine> ;
+    foaf:knows <https://culturalcartography.net/names/benjamin-franklin/#person>,
+        <https://culturalcartography.net/names/charles-willson-peale/#person>,
+        <https://culturalcartography.net/names/david-rittenhouse/#person>,
+        <https://culturalcartography.net/names/joseph-johnson/#person>,
+        <https://culturalcartography.net/names/joseph-priestley/#person>,
+        <https://culturalcartography.net/names/marquis-de-condorcet/#person>,
+        <https://culturalcartography.net/names/mary-wollstonecraft/#person>,
+        <https://culturalcartography.net/names/richard-price/#person>,
+        <https://culturalcartography.net/names/robert-fulton/#person>,
+        <https://culturalcartography.net/names/thomas-jefferson/#person>,
+        <https://culturalcartography.net/names/william-blake/#person>,
+        <https://culturalcartography.net/names/william-godwin/#person> ;
+    foaf:name "Thomas Paine" ;
+    wkw:birthPlaceText "Thetford, England" ;
+    wkw:datesText "1737 (Thetford, England) – 1809 (New York)" ;
+    wkw:deathPlaceText "New York" ;
+    wkw:sortKey "Paine, Thomas|Paine, Tom" ;
+    wkw:status "bio" ;
+    wkw:wordpressId 3983 ;
+    schema:birthDate "1737"^^xsd:gYear ;
+    schema:deathDate "1809"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/inventor/#concept>,
+        <https://culturalcartography.net/professions/political-philosopher/#concept>,
+        <https://culturalcartography.net/professions/revolutionary/#concept> .
+
 <https://culturalcartography.net/names/thomas-wedgwood/#person> a foaf:Person ;
     rdfs:label "Thomas Wedgwood" ;
     dcterms:description "Josiah Wedgwood was Thomas (or Tom) Wedgwood's father. Both Stubbs and Darwin taught him, Darwin also prescribing the opium to which he later became addicted. Priestley and Watt were friends of Wedgwood's father's but with whom he also maintained a correspondence. Southey wrote to Wedgwood about Davy's nitrous oxide; Davy wrote up Wedgwood's important photographic image-forming discoveries. Tom and his brother supported Coleridge for most of his adult life, so he could concentrate on writing: Wedgwood and Coleridge were close friends, engaging in passionate intellectual discussion and enthusiastic drug-experimentation."@en ;
@@ -60815,39 +60761,6 @@ wkw:wordpressId a rdf:Property ;
     schema:hasOccupation <https://culturalcartography.net/professions/physician/#concept>,
         <https://culturalcartography.net/professions/scientist/#concept>,
         <https://culturalcartography.net/professions/teacher/#concept> .
-
-<https://culturalcartography.net/names/antoine-laurent-de-jussieu/#person> a foaf:Person ;
-    rdfs:label "Antoine Laurent de Jussieu" ;
-    dcterms:description "Much of Jussieu's classification of flowering plants is still in use. Bernard de Jussieu was an uncle and an important influence. Jussieu was godfather to one of Lamarck's sons; Lamarck and Fourcroy were colleagues of Jussieu at the Jardin des Plantes, while Berthollet and Fourcroy were with Jussieu fellow-members of a project led by Lavoisier to better understand the role of vegetation in the natural cycle. Hooker and Owen were met on visits to England. De Candolle was an early supporter of Jussieu's system, Banks and Ampère correspondents, and Bonpland a student then friend."@en ;
-    rdfs:seeAlso <https://plants.jstor.org/stable/10.5555/al.ap.person.bm000004180> ;
-    owl:sameAs wd:Q223963 ;
-    skos:editorialNote "Removed the link between Pierre Magnol and Antoine Laurent de Jussieu: Magnol died in 1715; Antoine-Laurent de Jussieu was born in 1748"@en ;
-    foaf:familyName "Jussieu" ;
-    foaf:givenName "Antoine Laurent de" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/antoine-laurent-de-jussieu/>,
-        <https://en.wikipedia.org/wiki/Antoine_Laurent_de_Jussieu> ;
-    foaf:knows <https://culturalcartography.net/names/aime-bonpland/#person>,
-        <https://culturalcartography.net/names/andre-marie-ampere/#person>,
-        <https://culturalcartography.net/names/antoine-de-fourcroy/#person>,
-        <https://culturalcartography.net/names/antoine-lavoisier/#person>,
-        <https://culturalcartography.net/names/bernard-de-jussieu/#person>,
-        <https://culturalcartography.net/names/bernard-germain-de-lacepede/#person>,
-        <https://culturalcartography.net/names/claude-louis-berthollet/#person>,
-        <https://culturalcartography.net/names/jean-baptiste-lamarck/#person>,
-        <https://culturalcartography.net/names/joseph-banks/#person>,
-        <https://culturalcartography.net/names/michel-eugene-chevreul/#person>,
-        <https://culturalcartography.net/names/richard-owen/#person>,
-        <https://culturalcartography.net/names/william-hooker/#person> ;
-    foaf:name "Antoine Laurent de Jussieu" ;
-    wkw:birthPlaceText "Lyon, France" ;
-    wkw:datesText "1748 (Lyon, France) – 1836 (Paris)" ;
-    wkw:deathPlaceText "Paris" ;
-    wkw:sortKey "Jussieu, Antoinelaurentde" ;
-    wkw:status "bio" ;
-    wkw:wordpressId 3701 ;
-    schema:birthDate "1748"^^xsd:gYear ;
-    schema:deathDate "1836"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/botanist/#concept> .
 
 <https://culturalcartography.net/names/anton-reicha/#person> a foaf:Person ;
     rdfs:label "Anton Reicha" ;
@@ -61918,7 +61831,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/nicola-porpora/#person>,
         <https://culturalcartography.net/names/pietro-metastasio/#person>,
         <https://culturalcartography.net/names/quantz-johann-joachim/#person>,
-        <https://culturalcartography.net/names/sylvius-leopold-weiss/#person>,
+        <https://culturalcartography.net/names/silvius-leopold-weiss/#person>,
         <https://culturalcartography.net/names/wolfgang-amadeus-mozart/#person> ;
     foaf:name "Johann Adolph Hasse" ;
     wkw:birthPlaceText "Bergedorf, Lower Saxony, now Germany" ;
@@ -62605,42 +62518,6 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1999"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/film-maker/#concept> .
 
-<https://culturalcartography.net/names/thomas-paine/#person> a foaf:Person ;
-    rdfs:label "Thomas Paine" ;
-    dcterms:description "Paine was a member of the radical dissident group around Johnson, also including Godwin, Wollstonecraft, Blake, Price, Priestley and Franklin (who encouraged his first visit to America). Priestley's and Paine's fortunes were intertwined, both being burned in effigy in England and ending as eminent yet half-forgotten refugees in America, former members of Jefferson's intellectual circle. Paine left Godwin and others to see his 'Rights of Man' published while on Blake's advice he fled to France. Condorcet was among his French 'philosophe' friends. Paine met Fulton in Paris, and gave a model of his iron bridge design to Peale."@en ;
-    rdfs:seeAlso <https://plato.stanford.edu/entries/paine/>,
-        <https://www.britannica.com/biography/Thomas-Paine> ;
-    owl:sameAs wd:Q126462 ;
-    foaf:familyName "Paine" ;
-    foaf:givenName "Thomas" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/thomas-paine/>,
-        <https://en.wikipedia.org/wiki/Thomas_Paine> ;
-    foaf:knows <https://culturalcartography.net/names/benjamin-franklin/#person>,
-        <https://culturalcartography.net/names/charles-willson-peale/#person>,
-        <https://culturalcartography.net/names/david-rittenhouse/#person>,
-        <https://culturalcartography.net/names/joseph-johnson/#person>,
-        <https://culturalcartography.net/names/joseph-priestley/#person>,
-        <https://culturalcartography.net/names/marquis-de-condorcet/#person>,
-        <https://culturalcartography.net/names/mary-wollstonecraft/#person>,
-        <https://culturalcartography.net/names/richard-price/#person>,
-        <https://culturalcartography.net/names/robert-fulton/#person>,
-        <https://culturalcartography.net/names/rowland-hill/#person>,
-        <https://culturalcartography.net/names/thomas-jefferson/#person>,
-        <https://culturalcartography.net/names/william-blake/#person>,
-        <https://culturalcartography.net/names/william-godwin/#person> ;
-    foaf:name "Thomas Paine" ;
-    wkw:birthPlaceText "Thetford, England" ;
-    wkw:datesText "1737 (Thetford, England) – 1809 (New York)" ;
-    wkw:deathPlaceText "New York" ;
-    wkw:sortKey "Paine, Thomas|Paine, Tom" ;
-    wkw:status "bio" ;
-    wkw:wordpressId 3983 ;
-    schema:birthDate "1737"^^xsd:gYear ;
-    schema:deathDate "1809"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/inventor/#concept>,
-        <https://culturalcartography.net/professions/political-philosopher/#concept>,
-        <https://culturalcartography.net/professions/revolutionary/#concept> .
-
 <https://culturalcartography.net/names/virgil-thomson/#person> a foaf:Person ;
     rdfs:label "Virgil Thomson" ;
     owl:sameAs wd:Q544485 ;
@@ -63019,6 +62896,39 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1727"^^xsd:gYear ;
     schema:deathDate "1781"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/economist/#concept> .
+
+<https://culturalcartography.net/names/antoine-laurent-de-jussieu/#person> a foaf:Person ;
+    rdfs:label "Antoine Laurent de Jussieu" ;
+    dcterms:description "Much of Jussieu's classification of flowering plants is still in use. Bernard de Jussieu was an uncle and an important influence and Adrien-Henri de Jussieu his son. Jussieu was godfather to one of Lamarck's sons; Lamarck and Fourcroy were colleagues of Jussieu at the Jardin des Plantes, while Berthollet and Fourcroy were with Jussieu fellow-members of a project led by Lavoisier to better understand the role of vegetation in the natural cycle. Hooker and Owen were met on visits to England. De Candolle was an early supporter of Jussieu's system, Banks and Ampère correspondents, and Bonpland a student then friend."@en ;
+    rdfs:seeAlso <https://plants.jstor.org/stable/10.5555/al.ap.person.bm000004180> ;
+    owl:sameAs wd:Q223963 ;
+    foaf:familyName "Jussieu" ;
+    foaf:givenName "Antoine Laurent de" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/antoine-laurent-de-jussieu/>,
+        <https://en.wikipedia.org/wiki/Antoine_Laurent_de_Jussieu> ;
+    foaf:knows <https://culturalcartography.net/names/adrien-henri-de-jussieu/#person>,
+        <https://culturalcartography.net/names/aime-bonpland/#person>,
+        <https://culturalcartography.net/names/andre-marie-ampere/#person>,
+        <https://culturalcartography.net/names/antoine-de-fourcroy/#person>,
+        <https://culturalcartography.net/names/antoine-lavoisier/#person>,
+        <https://culturalcartography.net/names/bernard-de-jussieu/#person>,
+        <https://culturalcartography.net/names/bernard-germain-de-lacepede/#person>,
+        <https://culturalcartography.net/names/claude-louis-berthollet/#person>,
+        <https://culturalcartography.net/names/jean-baptiste-lamarck/#person>,
+        <https://culturalcartography.net/names/joseph-banks/#person>,
+        <https://culturalcartography.net/names/michel-eugene-chevreul/#person>,
+        <https://culturalcartography.net/names/richard-owen/#person>,
+        <https://culturalcartography.net/names/william-hooker/#person> ;
+    foaf:name "Antoine Laurent de Jussieu" ;
+    wkw:birthPlaceText "Lyon, France" ;
+    wkw:datesText "1748 (Lyon, France) – 1836 (Paris)" ;
+    wkw:deathPlaceText "Paris" ;
+    wkw:sortKey "Jussieu, Antoinelaurentde" ;
+    wkw:status "bio" ;
+    wkw:wordpressId 3701 ;
+    schema:birthDate "1748"^^xsd:gYear ;
+    schema:deathDate "1836"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/botanist/#concept> .
 
 <https://culturalcartography.net/names/antoine-pevsner/#person> a foaf:Person ;
     rdfs:label "Antoine Pevsner" ;
@@ -63776,7 +63686,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/johann-adolph-hasse/#person>,
         <https://culturalcartography.net/names/johann-joseph-fux/#person>,
         <https://culturalcartography.net/names/johann-sebastian-bach/#person>,
-        <https://culturalcartography.net/names/sylvius-leopold-weiss/#person>,
+        <https://culturalcartography.net/names/silvius-leopold-weiss/#person>,
         <https://culturalcartography.net/names/voltaire/#person> ;
     foaf:name "Johann Joachim Quantz" ;
     wkw:birthPlaceText "Oberscheden, Germany" ;
@@ -64725,9 +64635,8 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/christian-friedrich-schonbein/#person> a foaf:Person ;
     rdfs:label "Christian Friedrich Schönbein" ;
     dcterms:description "Schönbein discovered ozone, developed more effective explosives, and like his friend (and patent lawyer) Grove, did pioneering work on fuel cells. Liebig and he met while sitting in on lectures at Erlangen; Schelling, met at the same time, became a lifelong friend. Froebel gave him work teaching, and he met his lifelong friends Faraday and Grove while working as a young schoolteacher outside London. In Paris, he attended Gay-Lussac's and Thénard's lectures and also met Biot, Dumas and Brongniart. Berzelius corresponded for 17 years, and Faraday for 26. De la Rive (another correspondent) and Oken were also good friends."@en ;
-    rdfs:seeAlso <https://www.epsomandewellhistoryexplorer.org.uk/Schonbein.html> ;
+    rdfs:seeAlso <https://eehe.org.uk/25696/schonbein/> ;
     owl:sameAs wd:Q61319 ;
-    skos:editorialNote "Dates were '1799 (Metzingen, Germany) – 1866 (Baden-Baden)': Died 1868 not 1866"@en ;
     foaf:familyName "Schönbein" ;
     foaf:givenName "Christian Friedrich" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/christian-friedrich-schonbein/>,
@@ -65461,7 +65370,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://snaccooperative.org/ark:/99166/w6nz8k7k>,
         <https://www-groups.dcs.st-and.ac.uk/~history/Biographies/Price.html> ;
     owl:sameAs wd:Q561101 ;
-    skos:editorialNote "Removed the link between Rowland Hill and Richard Price: Price died in 1791, four years before Hill was born. Hill's bio names Priestley, Paine and Price as his friends: probably his father's"@en ;
     foaf:familyName "Price" ;
     foaf:givenName "Richard" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/richard-price/>,
@@ -67019,6 +66927,44 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1926"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/poet/#concept> .
 
+<https://culturalcartography.net/names/rowland-hill/#person> a foaf:Person ;
+    rdfs:label "Rowland Hill" ;
+    dcterms:description "Hill gave the world a modern postal system, and as a radical educationalist, was inspired by the ideas of his father's friends Joseph Priestley, Thomas Paine and Richard Price. Bentham persuaded him to move his school to London – de Quincey visited it. Hill joined Mill and Playfair in discussing economics, but declined Owen's offer of living communally. An analysis of postal costs by Babbage (whose sons attended Hill's school) probably informed his ideas, which Martineau supported tirelessly. He met Turner socially, visited Edgeworth in Ireland, knew Leigh Hunt, Roget, Airy, Lyell and Wheatstone, and found Trollope a challenging colleague."@en ;
+    rdfs:seeAlso <https://www.britannica.com/biography/Rowland-Hill-English-administrator-and-educator>,
+        <https://www.victorianweb.org/technology/letters/hill.html> ;
+    owl:sameAs wd:Q370241 ;
+    foaf:familyName "Hill" ;
+    foaf:givenName "Rowland" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/rowland-hill/>,
+        <https://en.wikipedia.org/wiki/Rowland_Hill_(postal_reformer)> ;
+    foaf:knows <https://culturalcartography.net/names/anthony-trollope/#person>,
+        <https://culturalcartography.net/names/charles-babbage/#person>,
+        <https://culturalcartography.net/names/charles-lyell/#person>,
+        <https://culturalcartography.net/names/charles-wheatstone/#person>,
+        <https://culturalcartography.net/names/george-airy/#person>,
+        <https://culturalcartography.net/names/harriet-martineau/#person>,
+        <https://culturalcartography.net/names/j-m-w-turner/#person>,
+        <https://culturalcartography.net/names/james-leigh-hunt/#person>,
+        <https://culturalcartography.net/names/jeremy-bentham/#person>,
+        <https://culturalcartography.net/names/john-herschel/#person>,
+        <https://culturalcartography.net/names/john-stuart-mill/#person>,
+        <https://culturalcartography.net/names/lyon-playfair/#person>,
+        <https://culturalcartography.net/names/maria-edgeworth/#person>,
+        <https://culturalcartography.net/names/peter-mark-roget/#person>,
+        <https://culturalcartography.net/names/robert-owen/#person>,
+        <https://culturalcartography.net/names/thomas-de-quincey/#person> ;
+    foaf:name "Rowland Hill" ;
+    wkw:birthPlaceText "Kidderminster, England" ;
+    wkw:datesText "1795 (Kidderminster, England) – 1879 (London)" ;
+    wkw:deathPlaceText "London" ;
+    wkw:sortKey "Hill, Rowland" ;
+    wkw:status "bio" ;
+    wkw:wordpressId 3634 ;
+    schema:birthDate "1795"^^xsd:gYear ;
+    schema:deathDate "1879"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/educationalist/#concept>,
+        <https://culturalcartography.net/professions/postal-reformer/#concept> .
+
 <https://culturalcartography.net/names/samuel-thomas-von-sommerring/#person> a foaf:Person ;
     rdfs:label "Samuel Thomas von Sömmerring" ;
     dcterms:description "Blumenbach (a real friend) and Lichtenberg taught Sömmerring; Heyne was another long-term Göttingen connection. His work on cranial nerves as a 23-year-old remains valid, two centuries later. Sömmerring met Forster (becoming close friends) and Hunter in London, and Camper in Friesland. Forster, now in Kassel, arranged a professorship in anatomy for him there (they later fell out as neighbours in Mainz). Sömmerring got to know his lifelong correspondent Goethe through a shared interest in comparative anatomy, and famously sent him an elephant's skull. Kant, ignoring its philosophical discrepancies, wrote an afterword for his essay on the soul."@en ;
@@ -67407,42 +67353,6 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1920"^^xsd:gYear ;
     schema:deathDate "1955"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/musician/#concept> .
-
-<https://culturalcartography.net/names/christo/#person> a foaf:Person ;
-    rdfs:label "Christo" ;
-    dcterms:description "He said that most of his friends weren't artists, perhaps because of their competitiveness. In Prague he frequented Burian's theatre, and through him first got to see art by 20th C 'greats'. He met Rainer (describing him as 'very nice') when he escaped to Vienna, and then in Germany met Stockhausen, and Paik and other Fluxus types. Saint Phalle, Spoerri, Arman, Klein and Tinguely were fellow Nouveaux Réalistes in Paris, Jeanne-Claude his partner. In New York, they often dined with Duchamp and Warhol; Oldenburg was another close friend. Christo wrapped Snoopy's kennel for Schulz, and gave Maciunas a wrapped flower."@en ;
-    rdfs:seeAlso <https://christojeanneclaude.net/life-and-work>,
-        <https://www.guggenheim.org/artwork/artist/christo>,
-        <https://www.kettererkunst.com/bio/Christo-1935.shtml> ;
-    owl:sameAs wd:Q14633979 ;
-    skos:altLabel "Christo Javacheff" ;
-    foaf:familyName "Christo" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/christo/> ;
-    foaf:knows <https://culturalcartography.net/names/andy-warhol/#person>,
-        <https://culturalcartography.net/names/arman/#person>,
-        <https://culturalcartography.net/names/arnulf-rainer/#person>,
-        <https://culturalcartography.net/names/charles-schulz/#person>,
-        <https://culturalcartography.net/names/claes-oldenburg/#person>,
-        <https://culturalcartography.net/names/daniel-spoerri/#person>,
-        <https://culturalcartography.net/names/e-f-burian/#person>,
-        <https://culturalcartography.net/names/george-maciunas/#person>,
-        <https://culturalcartography.net/names/jean-tinguely/#person>,
-        <https://culturalcartography.net/names/jeanne-claude/#person>,
-        <https://culturalcartography.net/names/karlheinz-stockhausen/#person>,
-        <https://culturalcartography.net/names/marcel-duchamp/#person>,
-        <https://culturalcartography.net/names/nam-june-paik/#person>,
-        <https://culturalcartography.net/names/niki-de-saint-phalle/#person>,
-        <https://culturalcartography.net/names/ray-johnson/#person>,
-        <https://culturalcartography.net/names/roy-lichtenstein/#person>,
-        <https://culturalcartography.net/names/yves-klein/#person> ;
-    foaf:name "Christo" ;
-    wkw:birthPlaceText "Gabrovo, Bulgaria" ;
-    wkw:datesText "1935 (Gabrovo, Bulgaria)" ;
-    wkw:sortKey "Christo" ;
-    wkw:status "bio" ;
-    wkw:wordpressId 4479 ;
-    schema:birthDate "1935"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/artist/#concept> .
 
 <https://culturalcartography.net/names/christoph-martin-wieland/#person> a foaf:Person ;
     rdfs:label "Christoph Martin Wieland" ;
@@ -68013,7 +67923,8 @@ wkw:wordpressId a rdf:Property ;
     rdfs:label "John Flamsteed" ;
     dcterms:description "One of the founders of modern astronomy, Flamsteed’s observations led to the most complete and detailed star catalogue to date. His trustful friendship with Newton became acrimonious when Flamsteed objected to the unauthorised publication and amendment of his data by Halley (whom he had always detested); Arbuthnot met Flamsteed in a coffee shop to placate him, but passed on a lie. He corresponded with both Cassinis (describing Jean-Dominique as a most valued friend), with Hevelius, Rømer, Kirch and Boulliau. He never got on with Hooke, described Sloane as a bulky gentleman, and eventually succeeded in burning three quarters of Halley's edition."@en ;
     rdfs:seeAlso <https://scienceworld.wolfram.com/biography/Flamsteed.html>,
-        <https://www-history.mcs.st-andrews.ac.uk/Biographies/Flamsteed.html> ;
+        <https://www-history.mcs.st-andrews.ac.uk/Biographies/Flamsteed.html>,
+        <https://www.britannica.com/biography/John-Flamsteed> ;
     owl:sameAs wd:Q242388 ;
     foaf:familyName "Flamsteed" ;
     foaf:givenName "John" ;
@@ -69015,6 +68926,43 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1834"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/essayist/#concept> .
 
+<https://culturalcartography.net/names/christo/#person> a foaf:Person ;
+    rdfs:label "Christo" ;
+    dcterms:description "He said that most of his friends weren't artists, perhaps because of their competitiveness. In Prague he frequented Burian's theatre, and through him first got to see art by 20th C 'greats'. He met Rainer (describing him as 'very nice') when he escaped to Vienna, and then in Germany met Stockhausen, and Paik and other Fluxus types. Saint Phalle, Spoerri, Arman, Klein and Tinguely were fellow Nouveaux Réalistes in Paris, Jeanne-Claude his partner. In New York, they often dined with Duchamp and Warhol; Oldenburg was another close friend. Christo wrapped Snoopy's kennel for Schulz, and gave Maciunas a wrapped flower."@en ;
+    rdfs:seeAlso <https://christojeanneclaude.net/life-and-work>,
+        <https://www.guggenheim.org/artwork/artist/christo>,
+        <https://www.kettererkunst.com/bio/Christo-1935.shtml> ;
+    owl:sameAs wd:Q14633979 ;
+    skos:altLabel "Christo Javacheff" ;
+    foaf:familyName "Christo" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/christo/> ;
+    foaf:knows <https://culturalcartography.net/names/andy-warhol/#person>,
+        <https://culturalcartography.net/names/arman/#person>,
+        <https://culturalcartography.net/names/arnulf-rainer/#person>,
+        <https://culturalcartography.net/names/charles-schulz/#person>,
+        <https://culturalcartography.net/names/claes-oldenburg/#person>,
+        <https://culturalcartography.net/names/daniel-spoerri/#person>,
+        <https://culturalcartography.net/names/e-f-burian/#person>,
+        <https://culturalcartography.net/names/george-maciunas/#person>,
+        <https://culturalcartography.net/names/jean-tinguely/#person>,
+        <https://culturalcartography.net/names/jeanne-claude/#person>,
+        <https://culturalcartography.net/names/karlheinz-stockhausen/#person>,
+        <https://culturalcartography.net/names/lucio-fontana/#person>,
+        <https://culturalcartography.net/names/marcel-duchamp/#person>,
+        <https://culturalcartography.net/names/nam-june-paik/#person>,
+        <https://culturalcartography.net/names/niki-de-saint-phalle/#person>,
+        <https://culturalcartography.net/names/ray-johnson/#person>,
+        <https://culturalcartography.net/names/roy-lichtenstein/#person>,
+        <https://culturalcartography.net/names/yves-klein/#person> ;
+    foaf:name "Christo" ;
+    wkw:birthPlaceText "Gabrovo, Bulgaria" ;
+    wkw:datesText "1935 (Gabrovo, Bulgaria)" ;
+    wkw:sortKey "Christo" ;
+    wkw:status "bio" ;
+    wkw:wordpressId 4479 ;
+    schema:birthDate "1935"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/artist/#concept> .
+
 <https://culturalcartography.net/names/clemens-brentano/#person> a foaf:Person ;
     rdfs:label "Clemens Brentano" ;
     dcterms:description "Brentano's lyrical poetry and story-telling encapsulated the spirit of second-generation German Romanticism. While still a (well-connected) student, he had met the Schlegels, Fichte, Tieck, Goethe, Wieland and Herder. Mendelssohn's husband was a good friend. He worked closely with his lifelong friend Achim von Arnim (married to Brentano's sister Bettina), the two gathering around them in Heidelberg a significant circle of likeminded writers: the Grimms (whose own story-collecting he stimulated), Eichendorff, Hoffmann and Görres. His final years were spent as literary amenuensis to a Catholic mystic."@en ;
@@ -69779,7 +69727,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:label "Marcel Duhamel" ;
     dcterms:description "Duhamel rented a house in Montparnasse, so that he, his friend Jacques Prévert (met on military service in Istanbul, who later wrote screenplays for him) and Tanguy could share it and \"avoid misery.\" Becoming one of the main bases of the surrealist movement, Queneau, fresh from military service, and Pérét also stayed there. In the 1950's Duhamel persuaded Gallimard to publish the so-called Série noire, crime-writing, mostly American and in translation; he met Hemingway, Faulkner, Steinbeck and Caldwell through his publishing activities, and persuaded the hard-up Himes, whose work he'd already translated, to write crime fiction for him. (There is little online about Duhamel.)"@en ;
     owl:sameAs wd:Q350880 ;
-    skos:editorialNote "Dates were '1900 – 1966': Died 1977 not 1966"@en ;
     foaf:familyName "Duhamel" ;
     foaf:givenName "Marcel" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/marcel-duhamel/>,
@@ -69803,7 +69750,9 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/william-faulkner/#person>,
         <https://culturalcartography.net/names/yves-tanguy/#person> ;
     foaf:name "Marcel Duhamel" ;
-    wkw:datesText "1900 – 1977" ;
+    wkw:birthPlaceText "Paris" ;
+    wkw:datesText "1900 (Paris) – 1977 (Saint-Laurent-du-Var, France)" ;
+    wkw:deathPlaceText "Saint-Laurent-du-Var, France" ;
     wkw:sortKey "Duhamel, Marcel" ;
     wkw:status "bio" ;
     wkw:wordpressId 3429 ;
@@ -69931,47 +69880,6 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1895"^^xsd:gYear ;
     schema:deathDate "1963"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/composer/#concept> .
-
-<https://culturalcartography.net/names/rowland-hill/#person> a foaf:Person ;
-    rdfs:label "Rowland Hill" ;
-    dcterms:description "Hill gave the world a modern postal system. His friends Priestley, Paine and Price helped inspire his radical educational ideas. He was persuaded by Bentham to move his school to London – de Quincey visited it. He joined Mill and Playfair in discussing economics, and declined Owen's offer of involvement in living communally. An analysis of postal costs by Babbage (whose sons attended Hill's school) probably informed his ideas, which Martineau supported tirelessly. He met Turner socially, visited Edgeworth in Ireland, knew Leigh Hunt, Roget, Airy, Lyell and Wheatstone, and found Trollope a challenging colleague."@en ;
-    rdfs:seeAlso <https://www.britannica.com/biography/Rowland-Hill-English-administrator-and-educator>,
-        <https://www.victorianweb.org/technology/letters/hill.html> ;
-    owl:sameAs wd:Q370241 ;
-    skos:editorialNote "Removed the link between Rowland Hill and Richard Price: Price died in 1791, four years before Hill was born. Hill's bio names Priestley, Paine and Price as his friends: probably his father's"@en ;
-    foaf:familyName "Hill" ;
-    foaf:givenName "Rowland" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/rowland-hill/>,
-        <https://en.wikipedia.org/wiki/Rowland_Hill_(postal_reformer)> ;
-    foaf:knows <https://culturalcartography.net/names/anthony-trollope/#person>,
-        <https://culturalcartography.net/names/charles-babbage/#person>,
-        <https://culturalcartography.net/names/charles-lyell/#person>,
-        <https://culturalcartography.net/names/charles-wheatstone/#person>,
-        <https://culturalcartography.net/names/george-airy/#person>,
-        <https://culturalcartography.net/names/harriet-martineau/#person>,
-        <https://culturalcartography.net/names/j-m-w-turner/#person>,
-        <https://culturalcartography.net/names/james-leigh-hunt/#person>,
-        <https://culturalcartography.net/names/jeremy-bentham/#person>,
-        <https://culturalcartography.net/names/john-herschel/#person>,
-        <https://culturalcartography.net/names/john-stuart-mill/#person>,
-        <https://culturalcartography.net/names/joseph-priestley/#person>,
-        <https://culturalcartography.net/names/lyon-playfair/#person>,
-        <https://culturalcartography.net/names/maria-edgeworth/#person>,
-        <https://culturalcartography.net/names/peter-mark-roget/#person>,
-        <https://culturalcartography.net/names/robert-owen/#person>,
-        <https://culturalcartography.net/names/thomas-de-quincey/#person>,
-        <https://culturalcartography.net/names/thomas-paine/#person> ;
-    foaf:name "Rowland Hill" ;
-    wkw:birthPlaceText "Kidderminster, England" ;
-    wkw:datesText "1795 (Kidderminster, England) – 1879 (London)" ;
-    wkw:deathPlaceText "London" ;
-    wkw:sortKey "Hill, Rowland" ;
-    wkw:status "bio" ;
-    wkw:wordpressId 3634 ;
-    schema:birthDate "1795"^^xsd:gYear ;
-    schema:deathDate "1879"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/educationalist/#concept>,
-        <https://culturalcartography.net/professions/postal-reformer/#concept> .
 
 <https://culturalcartography.net/names/victor-brauner/#person> a foaf:Person ;
     rdfs:label "Victor Brauner" ;
@@ -70260,7 +70168,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://www-history.mcs.st-andrews.ac.uk/Biographies/Jacobi.html>,
         <https://www.biographybase.com/biography/Jacobi_Carl_gustav_Jakob.html> ;
     owl:sameAs wd:Q76564 ;
-    skos:editorialNote "Removed the link between Roger Joseph Boscovich and Carl Jacobi: Boscovich died in 1787; Carl Jacobi was born in 1804. Perhaps Friedrich Heinrich Jacobi (1743–1819), who is in WKW: for Nat to decide"@en ;
     foaf:familyName "Jacobi" ;
     foaf:givenName "Carl" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/carl-jacobi/>,
@@ -71003,7 +70910,6 @@ wkw:wordpressId a rdf:Property ;
         <https://www.ideafinder.com/history/inventors/curie.htm> ;
     owl:sameAs wd:Q7186 ;
     skos:altLabel "Maria Skłodowska-Curie" ;
-    skos:editorialNote "Dates were '1897 (Warsaw) – 1934 (Sancellemoz, France)': Born 1867 not 1897"@en ;
     foaf:familyName "Curie" ;
     foaf:givenName "Marie" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/marie-curie/>,
@@ -72328,7 +72234,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/joseph-dalton-hooker/#person> a foaf:Person ;
     rdfs:label "Joseph Dalton Hooker" ;
-    dcterms:description "William Hooker was his father (and predecessor at Kew), Henslow his father-in-law. He went on Ross's Antarctic expedition, and catalogued plants from the Galápagos Islands for his hero Darwin, becoming his lifelong best friend and confidant, later advising him on the most diplomatic way to present his theory of natural selection and establish his primacy over Wallace. Huxley (another close friend of Hooker's ) was, with him, Darwin's strongest supporter. Fitch illustrated his work (until a dispute over pay ended the relationship), while Gray (a professional colleague) and Galton were both close friends."@en ;
+    dcterms:description "William Hooker was his father (and predecessor at Kew), Henslow his father-in-law. He went on Ross's Antarctic expedition, and catalogued plants from the Galápagos Islands for his hero Darwin, becoming his lifelong best friend and confidant, later advising him on the most diplomatic way to present his theory of natural selection and establish his primacy over Wallace. Huxley (another close friend of Hooker's) was, with him, Darwin's strongest supporter. Fitch illustrated his work (until a dispute over pay ended the relationship), while Gray (a professional colleague) and Galton were both close friends."@en ;
     rdfs:seeAlso <https://www.britannica.com/biography/Joseph-Dalton-Hooker>,
         <https://www.kew.org/explore-our-collections/correspondence-collections/joseph-hooker-collections/about-joseph-hooker/michael-palin-on-hooker> ;
     owl:sameAs wd:Q157501 ;
@@ -72661,7 +72567,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/pyotr-ilyich-tchaikovsky/#person> a foaf:Person ;
     rdfs:label "Pyotr Ilyich Tchaikovsky" ;
-    dcterms:description "Tchaikovsky was initially influenced by the ideas of Rimsky-Korsakov, Mussorgsky, Borodin and Balakirev (who offered him useful criticism), but kept a certain distance while staying cordial. He met his revered Berlioz when Berlioz visited Russia, and on tours of western Europe met Brahms and Grieg (taking to both on the spot), Gounod, and Dvořák (who maintained a warm correspondence, though they kept on just missing each other afterwards). He met Liszt in Bayreuth, but was snubbed by Wagner. He met the 13-year-old Rachmaninoff at his friend Zverev's, and enthusiastically encouraged him as a composer."@en ;
+    dcterms:description "Tchaikovsky was initially influenced by the ideas of Rimsky-Korsakov, Mussorgsky, Borodin and Balakirev (who offered him useful criticism), but kept a certain distance while staying cordial. He met his revered Berlioz when Berlioz visited Russia, and on tours of western Europe met Brahms and Grieg (taking to both on the spot), Gounod, and Dvořák (who maintained a warm correspondence, though they kept on just missing each other thereafter). He met Liszt in Bayreuth, but was snubbed by Wagner. He met the 13-year-old Rachmaninoff at his friend Zverev's, and enthusiastically encouraged him as a composer."@en ;
     rdfs:seeAlso <https://www.allmusic.com/artist/pyotr-ilyich-tchaikovsky-mn0000317716/biography>,
         <https://www.kennedy-center.org/artist/C3651> ;
     owl:sameAs wd:Q7315 ;
@@ -73304,7 +73210,8 @@ wkw:wordpressId a rdf:Property ;
     owl:sameAs wd:Q272042 ;
     foaf:familyName "Levertov" ;
     foaf:givenName "Denise" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/denise-levertov/> ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/denise-levertov/>,
+        <https://en.wikipedia.org/wiki/Denise_Levertov> ;
     foaf:knows <https://culturalcartography.net/names/adrienne-rich/#person>,
         <https://culturalcartography.net/names/allen-ginsberg/#person>,
         <https://culturalcartography.net/names/amiri-baraka/#person>,
@@ -73865,7 +73772,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/thomas-shadwell/#person>,
         <https://culturalcartography.net/names/thomas-willis/#person>,
         <https://culturalcartography.net/names/wenceslaus-hollar/#person>,
-        <https://culturalcartography.net/names/william-harvey/#person> ;
+        <https://culturalcartography.net/names/william-harvey-physician/#person> ;
     foaf:name "John Aubrey" ;
     wkw:birthPlaceText "Easton Piercy, England" ;
     wkw:datesText "1626 (Easton Piercy, England) – 1697 (Oxford)" ;
@@ -73933,7 +73840,7 @@ wkw:wordpressId a rdf:Property ;
         <https://en.wikipedia.org/wiki/Lord_Byron> ;
     foaf:knows <https://culturalcartography.net/names/ada-lovelace/#person>,
         <https://culturalcartography.net/names/bertel-thorvaldsen/#person>,
-        <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person>,
+        <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person>,
         <https://culturalcartography.net/names/humphry-davy/#person>,
         <https://culturalcartography.net/names/james-leigh-hunt/#person>,
         <https://culturalcartography.net/names/johann-wolfgang-von-goethe/#person>,
@@ -74520,8 +74427,8 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1863"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/writer/#concept> .
 
-<https://culturalcartography.net/professions/botanist/#concept> a skos:Concept ;
-    skos:prefLabel "botanist"@en .
+<https://culturalcartography.net/professions/essayist/#concept> a skos:Concept ;
+    skos:prefLabel "essayist"@en .
 
 <https://culturalcartography.net/names/alexander-rodchenko/#person> a foaf:Person ;
     rdfs:label "Alexander Rodchenko" ;
@@ -74757,8 +74664,8 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/mark-rothko/#person>,
         <https://culturalcartography.net/names/merce-cunningham/#person>,
         <https://culturalcartography.net/names/meyer-schapiro/#person>,
-        <https://culturalcartography.net/names/r-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/ray-johnson/#person>,
+        <https://culturalcartography.net/names/richard-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/robert-motherwell/#person>,
         <https://culturalcartography.net/names/rudy-burckhardt/#person>,
         <https://culturalcartography.net/names/saul-steinberg/#person>,
@@ -74779,12 +74686,11 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/fanny-mendelssohn/#person> a foaf:Person ;
     rdfs:label "Fanny Mendelssohn" ;
-    dcterms:description "Her younger brother Felix had a close if not fully supportive relationship with her, thought her a better pianist, but overshadowed her. She met Berlioz, Massenet, Ingres and Gounod in Italy: Ingres played violin with her, while Gounod urged her to publish under her own name (he mentioned the fire in her eyes and her extraordinary energy). Hegel, the Humboldts, Liszt, Clara Schumann, Arnim and Paganini all attended her famous 'Sonntagsmusiken'. She expressed contempt for Heine as a person, while setting his poetry to music. Goethe, impressed by her songs, wrote a poem for her when she was 15."@en ;
+    dcterms:description "Her younger brother Felix had a close if not fully supportive relationship with her, thought her a better pianist, but overshadowed her. She met Berlioz, Ingres and Gounod in Italy: Ingres played violin with her, while Gounod urged her to publish under her own name (he mentioned the fire in her eyes and her extraordinary energy). Hegel, the Humboldts, Liszt, Clara Schumann, Arnim and Paganini all attended her famous 'Sonntagsmusiken'. She expressed contempt for Heine as a person, while setting his poetry to music. Goethe, impressed by her songs, wrote a poem for her when she was 15."@en ;
     rdfs:seeAlso <https://www.allmusic.com/artist/fanny-mendelssohn-mn0001712517/biography>,
         <https://www.hyperion-records.co.uk/notes/67110.html> ;
     owl:sameAs wd:Q57286 ;
-    skos:altLabel "Fanny Mendelson;Fanny Mendelsohn" ;
-    skos:editorialNote "Removed the link between Fanny Mendelssohn and Jules Massenet: Fanny Mendelssohn's bio says she met Massenet in Italy (1839–40), but he was born in 1842"@en ;
+    skos:altLabel "Fanny Mendelson;Fanny Mendelsohn;Fanny Hensel" ;
     foaf:familyName "Mendelssohn" ;
     foaf:givenName "Fanny" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/fanny-mendelssohn/>,
@@ -75326,7 +75232,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/margaret-atwood/#person>,
         <https://culturalcartography.net/names/norbert-wiener/#person>,
         <https://culturalcartography.net/names/pierre-teilhard-de-chardin/#person>,
-        <https://culturalcartography.net/names/r-buckminster-fuller/#person>,
+        <https://culturalcartography.net/names/richard-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/robertson-davies/#person>,
         <https://culturalcartography.net/names/roland-barthes/#person>,
         <https://culturalcartography.net/names/sigfried-giedion/#person>,
@@ -75482,7 +75388,8 @@ wkw:wordpressId a rdf:Property ;
     owl:sameAs wd:Q367396 ;
     foaf:familyName "Petit" ;
     foaf:givenName "Roland" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/roland-petit/> ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/roland-petit/>,
+        <https://en.wikipedia.org/wiki/Roland_Petit> ;
     foaf:knows <https://culturalcartography.net/names/brassai/#person>,
         <https://culturalcartography.net/names/georges-auric/#person>,
         <https://culturalcartography.net/names/georges-simenon/#person>,
@@ -75734,9 +75641,6 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1836"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/political-thinker/#concept>,
         <https://culturalcartography.net/professions/writer/#concept> .
-
-<https://culturalcartography.net/professions/essayist/#concept> a skos:Concept ;
-    skos:prefLabel "essayist"@en .
 
 <https://culturalcartography.net/names/alfred-doblin/#person> a foaf:Person ;
     rdfs:label "Alfred Döblin" ;
@@ -76718,6 +76622,9 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1933"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/artist/#concept>,
         <https://culturalcartography.net/professions/musician/#concept> .
+
+<https://culturalcartography.net/professions/botanist/#concept> a skos:Concept ;
+    skos:prefLabel "botanist"@en .
 
 <https://culturalcartography.net/names/alessandro-volta/#person> a foaf:Person ;
     rdfs:label "Alessandro Volta" ;
@@ -78666,6 +78573,9 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/professions/painter/#concept> a skos:Concept ;
     skos:prefLabel "painter"@en .
 
+<https://culturalcartography.net/professions/translator/#concept> a skos:Concept ;
+    skos:prefLabel "translator"@en .
+
 <https://culturalcartography.net/names/amedee-ozenfant/#person> a foaf:Person ;
     rdfs:label "Amédée Ozenfant" ;
     dcterms:description "No longer thought of as an artist of major significance, Ozenfant should still be credited for the influence of his writing, theorising and teaching. He started a magazine l'Élan with Jacob and Apollinaire (Picasso, Matisse, Gris were also associates), and founded an art-school with Léger (Exter and Laurencin among those teaching). Corbusier and he collaborated energetically, Corbusier also designing a house-cum-studio for him. His years living in Russia led to connections with Ehrenburg, Larionov and Goncharova, all contributors to l'Élan. He taught with Motherwell at Black Mountain College. Despite the myth, Roy Lichtenstein appears not to have studied with him."@en ;
@@ -79052,7 +78962,7 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/george-grosz/#person> a foaf:Person ;
     rdfs:label "George Grosz" ;
     dcterms:description "Grosz is known for his savage indictment of the effects of WW1 on German society. He shared a studio (and a taste for anglicised names) with Heartfield; together they claimed to have invented photomontage, and founded a magazine with Herzfelde, who went on to publish Grosz's work. These three and Hausmann, Huelsenbeck and Baader formed the core of the Berlin Dada group. Dix and Kollwitz were fellow-members of a left-wing organisation, Jung worked with him on Dada publications, and Bearden was his student in the U.S. He denied who he was and slammed the door when Schwitters came to call."@en ;
-    rdfs:seeAlso <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1223&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> ;
+    rdfs:seeAlso <https://www.tate.org.uk/art/artists/george-grosz-1223> ;
     owl:sameAs wd:Q107194 ;
     foaf:familyName "Grosz" ;
     foaf:givenName "George" ;
@@ -79142,54 +79052,6 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1904"^^xsd:gYear ;
     schema:deathDate "1991"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/writer/#concept> .
-
-<https://culturalcartography.net/names/hans-sloane/#person> a foaf:Person ;
-    rdfs:label "Hans Sloane" ;
-    dcterms:description "As a student in France, he met Magnol. Montagu was a friend, Linnaeus and Haller both met him when they visited London, while Boerhaave, Leibniz, Locke, Pepys, Jussieu and Walpole were all correspondents. Leeuwenhoek wrote describing blood cells, and Ray made use of his plant collection to help in his own research. Franklin sold him a purse made of asbestos; Handel apparently carelessly put a buttered muffin down on one of his priceless manuscripts. Boyle and Newton were both friends; he succeeded Newton as president of the Royal Society, where Aubrey, Halley and Flamsteed were colleagues."@en ;
-    rdfs:seeAlso <https://www.britishmuseum.org/about_us/the_museums_story/general_history/sir_hans_sloane.aspx>,
-        <https://www.theguardian.com/books/2017/jun/16/collecting-world-hans-sloane-british-museum> ;
-    owl:sameAs wd:Q310326 ;
-    foaf:familyName "Sloane" ;
-    foaf:givenName "Hans" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/hans-sloane/>,
-        <https://en.wikipedia.org/wiki/Hans_Sloane> ;
-    foaf:knows <https://culturalcartography.net/names/albrecht-von-haller/#person>,
-        <https://culturalcartography.net/names/alexander-pope/#person>,
-        <https://culturalcartography.net/names/anders-celsius/#person>,
-        <https://culturalcartography.net/names/anthonie-van-leeuwenhoek/#person>,
-        <https://culturalcartography.net/names/benjamin-franklin/#person>,
-        <https://culturalcartography.net/names/bernard-de-jussieu/#person>,
-        <https://culturalcartography.net/names/carl-linnaeus/#person>,
-        <https://culturalcartography.net/names/edmond-halley/#person>,
-        <https://culturalcartography.net/names/george-frideric-handel/#person>,
-        <https://culturalcartography.net/names/gerhard-friedrich-muller/#person>,
-        <https://culturalcartography.net/names/gottfried-wilhelm-leibniz/#person>,
-        <https://culturalcartography.net/names/herman-boerhaave/#person>,
-        <https://culturalcartography.net/names/horace-walpole/#person>,
-        <https://culturalcartography.net/names/isaac-newton/#person>,
-        <https://culturalcartography.net/names/john-arbuthnot/#person>,
-        <https://culturalcartography.net/names/john-aubrey/#person>,
-        <https://culturalcartography.net/names/john-flamsteed/#person>,
-        <https://culturalcartography.net/names/john-locke/#person>,
-        <https://culturalcartography.net/names/john-ray/#person>,
-        <https://culturalcartography.net/names/mary-wortley-montagu/#person>,
-        <https://culturalcartography.net/names/nicolas-fatio-de-duillier/#person>,
-        <https://culturalcartography.net/names/philip-miller/#person>,
-        <https://culturalcartography.net/names/pierre-magnol/#person>,
-        <https://culturalcartography.net/names/robert-boyle/#person>,
-        <https://culturalcartography.net/names/samuel-pepys/#person>,
-        <https://culturalcartography.net/names/william-cheselden/#person> ;
-    foaf:name "Hans Sloane" ;
-    wkw:birthPlaceText "Killyleagh, Ireland" ;
-    wkw:datesText "1660 (Killyleagh, Ireland) – 1753 (London)" ;
-    wkw:deathPlaceText "London" ;
-    wkw:sortKey "Sloane, Hans" ;
-    wkw:status "bio" ;
-    wkw:wordpressId 4174 ;
-    schema:birthDate "1660"^^xsd:gYear ;
-    schema:deathDate "1753"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/naturalist/#concept>,
-        <https://culturalcartography.net/professions/physician/#concept> .
 
 <https://culturalcartography.net/names/heinrich-heine/#person> a foaf:Person ;
     rdfs:label "Heinrich Heine" ;
@@ -79629,7 +79491,6 @@ wkw:wordpressId a rdf:Property ;
         <https://www.studyincroatia.hr/about-croatia/culture/300th-anniversary-of-the-birth-of-rudjer-josip-boskovic/rudjer-boskovic-full-biography> ;
     owl:sameAs wd:Q310757 ;
     skos:altLabel "Ruggero Giuseppe Boscovich;Ruđer Josip Bošković" ;
-    skos:editorialNote "Removed the link between Roger Joseph Boscovich and Carl Jacobi: Boscovich died in 1787; Carl Jacobi was born in 1804. Perhaps Friedrich Heinrich Jacobi (1743–1819), who is in WKW: for Nat to decide"@en ;
     foaf:familyName "Boscovich" ;
     foaf:givenName "Roger Joseph" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/roger-joseph-boscovich/>,
@@ -79655,7 +79516,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/marquis-de-condorcet/#person>,
         <https://culturalcartography.net/names/nevile-maskelyne/#person>,
         <https://culturalcartography.net/names/nicolas-louis-de-lacaille/#person>,
-        <https://culturalcartography.net/names/pierre-andre-mechain/#person>,
+        <https://culturalcartography.net/names/pierre-mechain/#person>,
         <https://culturalcartography.net/names/pierre-simon-laplace/#person>,
         <https://culturalcartography.net/names/pietro-metastasio/#person>,
         <https://culturalcartography.net/names/samuel-johnson/#person>,
@@ -79775,7 +79636,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://authorscalendar.info/wordswor.htm>,
         <https://www.poets.org/poetsorg/poet/william-wordsworth> ;
     owl:sameAs wd:Q45546 ;
-    skos:editorialNote "Dates were '1770 (Cockermouth, England) – 1950 (Rydal Mount)': Died 1850 not 1950"@en ;
     foaf:familyName "Wordsworth" ;
     foaf:givenName "William" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/william-wordsworth/>,
@@ -79819,9 +79679,6 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/professions/photographer/#concept> a skos:Concept ;
     skos:prefLabel "photographer"@en .
-
-<https://culturalcartography.net/professions/translator/#concept> a skos:Concept ;
-    skos:prefLabel "translator"@en .
 
 <https://culturalcartography.net/names/adolphe-quetelet/#person> a foaf:Person ;
     rdfs:label "Adolphe Quetelet" ;
@@ -80020,6 +79877,55 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1822"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/chemist/#concept> .
 
+<https://culturalcartography.net/names/hans-sloane/#person> a foaf:Person ;
+    rdfs:label "Hans Sloane" ;
+    dcterms:description "As a student in France, he met Magnol. Montagu was a friend, Linnaeus and Haller both met him when they visited London, while Boerhaave, Leibniz, Locke, Pepys, Jussieu and Walpole were all correspondents. Leeuwenhoek wrote describing blood cells, and Ray made use of his plant collection to help in his own research. Franklin sold him a purse made of asbestos; Handel apparently carelessly put a buttered muffin down on one of his priceless manuscripts. Boyle and Newton were both friends; he succeeded Newton as president of the Royal Society, where Aubrey, Halley and Flamsteed were colleagues."@en ;
+    rdfs:seeAlso <https://www.britishmuseum.org/about_us/the_museums_story/general_history/sir_hans_sloane.aspx>,
+        <https://www.theguardian.com/books/2017/jun/16/collecting-world-hans-sloane-british-museum> ;
+    owl:sameAs wd:Q310326 ;
+    foaf:familyName "Sloane" ;
+    foaf:givenName "Hans" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/hans-sloane/>,
+        <https://en.wikipedia.org/wiki/Hans_Sloane> ;
+    foaf:knows <https://culturalcartography.net/names/albrecht-von-haller/#person>,
+        <https://culturalcartography.net/names/alexander-pope/#person>,
+        <https://culturalcartography.net/names/anders-celsius/#person>,
+        <https://culturalcartography.net/names/anthonie-van-leeuwenhoek/#person>,
+        <https://culturalcartography.net/names/antoine-de-jussieu/#person>,
+        <https://culturalcartography.net/names/benjamin-franklin/#person>,
+        <https://culturalcartography.net/names/bernard-de-jussieu/#person>,
+        <https://culturalcartography.net/names/carl-linnaeus/#person>,
+        <https://culturalcartography.net/names/edmond-halley/#person>,
+        <https://culturalcartography.net/names/george-frideric-handel/#person>,
+        <https://culturalcartography.net/names/gerhard-friedrich-muller/#person>,
+        <https://culturalcartography.net/names/gottfried-wilhelm-leibniz/#person>,
+        <https://culturalcartography.net/names/herman-boerhaave/#person>,
+        <https://culturalcartography.net/names/horace-walpole/#person>,
+        <https://culturalcartography.net/names/isaac-newton/#person>,
+        <https://culturalcartography.net/names/john-arbuthnot/#person>,
+        <https://culturalcartography.net/names/john-aubrey/#person>,
+        <https://culturalcartography.net/names/john-flamsteed/#person>,
+        <https://culturalcartography.net/names/john-locke/#person>,
+        <https://culturalcartography.net/names/john-ray/#person>,
+        <https://culturalcartography.net/names/mary-wortley-montagu/#person>,
+        <https://culturalcartography.net/names/nicolas-fatio-de-duillier/#person>,
+        <https://culturalcartography.net/names/philip-miller/#person>,
+        <https://culturalcartography.net/names/pierre-magnol/#person>,
+        <https://culturalcartography.net/names/robert-boyle/#person>,
+        <https://culturalcartography.net/names/samuel-pepys/#person>,
+        <https://culturalcartography.net/names/william-cheselden/#person> ;
+    foaf:name "Hans Sloane" ;
+    wkw:birthPlaceText "Killyleagh, Ireland" ;
+    wkw:datesText "1660 (Killyleagh, Ireland) – 1753 (London)" ;
+    wkw:deathPlaceText "London" ;
+    wkw:sortKey "Sloane, Hans" ;
+    wkw:status "bio" ;
+    wkw:wordpressId 4174 ;
+    schema:birthDate "1660"^^xsd:gYear ;
+    schema:deathDate "1753"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/naturalist/#concept>,
+        <https://culturalcartography.net/professions/physician/#concept> .
+
 <https://culturalcartography.net/names/henry-moore/#person> a foaf:Person ;
     rdfs:label "Henry Moore" ;
     dcterms:description "Moore cast an unignorable shadow over post-war sculpture. Epstein was an early and enthusiastic supporter and influential exemplar. Hepworth was a fellow-student (Moore hinted at more) and sculptural cross-fertiliser; she, Nicholson, Gabo, Mondrian, Nash and Read were all close neighbours and mutual supporters in 1930's London. Following a visit to Picasso's Paris studio ('Guernica' in progress), Moore sat in a bar between Breton and Giacometti, discussing art; he also met Arp, Éluard, Hélion (whose intelllect he valued), Lipchitz and Zadkine. Miró was a sensitive sympathetic friend, Caro the most significant of his many assistants."@en ;
@@ -80184,7 +80090,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/david-garrick/#person>,
         <https://culturalcartography.net/names/edmund-burke/#person>,
         <https://culturalcartography.net/names/edward-gibbon/#person>,
-        <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person>,
+        <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person>,
         <https://culturalcartography.net/names/fanny-burney/#person>,
         <https://culturalcartography.net/names/francois-boucher/#person>,
         <https://culturalcartography.net/names/george-crabbe/#person>,
@@ -82653,8 +82559,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://www.artchive.com/artchive/M/modigliani.html>,
         <https://www.modigliani-foundation.org/biography.html> ;
     owl:sameAs wd:Q120993 ;
-    skos:altLabel "Amadeo Modigliani" ;
-    skos:editorialNote "Merged with Amadeo Modigliani: Same person: Wikidata Q120993"@en ;
     foaf:familyName "Modigliani" ;
     foaf:givenName "Amedeo" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/amedeo-modigliani/>,
@@ -82696,8 +82600,7 @@ wkw:wordpressId a rdf:Property ;
     wkw:deathPlaceText "Paris" ;
     wkw:sortKey "Modigliani, Amedeo" ;
     wkw:status "bio" ;
-    wkw:wordpressId 3898,
-        6075 ;
+    wkw:wordpressId 3898 ;
     schema:birthDate "1884"^^xsd:gYear ;
     schema:deathDate "1920"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/artist/#concept> .
@@ -82966,6 +82869,61 @@ wkw:wordpressId a rdf:Property ;
     schema:hasOccupation <https://culturalcartography.net/professions/astronomer/#concept>,
         <https://culturalcartography.net/professions/mathematician/#concept>,
         <https://culturalcartography.net/professions/physicist/#concept> .
+
+<https://culturalcartography.net/names/joseph-priestley/#person> a foaf:Person ;
+    rdfs:label "Joseph Priestley" ;
+    dcterms:description "Josiah Wedgwood funded Priestley's experiments and was a fellow-member of the Lunar Society, as were Boulton, Watt, Darwin and Keir (who helped him with experiments). Wilkinson was his wife's brother, Hill helped run his Sunday school, Price preceded him in his Hackney ministry, and Banks offered to get him on one of Cook's voyages. He met and corresponded with Lavoisier, who took all the credit for the discovery of oxygen. Blake knew him through Johnson. Silliman was impressed by his discovery of soda water, Jefferson sought his curricular advice, and Franklin (a Lunar Society guest) called him an \"honest heretic.\""@en ;
+    rdfs:seeAlso <https://www.acs.org/content/acs/en/education/whatischemistry/landmarks/josephpriestleyoxygen.html>,
+        <https://www.britannica.com/biography/Joseph-Priestley>,
+        <https://www.uh.edu/engines/epi209.htm> ;
+    owl:sameAs wd:Q159636 ;
+    foaf:familyName "Priestley" ;
+    foaf:givenName "Joseph" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/joseph-priestley/> ;
+    foaf:knows <https://culturalcartography.net/names/alessandro-volta/#person>,
+        <https://culturalcartography.net/names/anna-laetitia-barbauld/#person>,
+        <https://culturalcartography.net/names/antoine-lavoisier/#person>,
+        <https://culturalcartography.net/names/arthur-young/#person>,
+        <https://culturalcartography.net/names/baron-dholbach/#person>,
+        <https://culturalcartography.net/names/benjamin-franklin/#person>,
+        <https://culturalcartography.net/names/benjamin-silliman-sr/#person>,
+        <https://culturalcartography.net/names/erasmus-darwin/#person>,
+        <https://culturalcartography.net/names/georg-christoph-lichtenberg/#person>,
+        <https://culturalcartography.net/names/henry-cavendish/#person>,
+        <https://culturalcartography.net/names/james-keir/#person>,
+        <https://culturalcartography.net/names/james-watt/#person>,
+        <https://culturalcartography.net/names/jeremy-bentham/#person>,
+        <https://culturalcartography.net/names/johann-reinhold-forster/#person>,
+        <https://culturalcartography.net/names/john-pringle/#person>,
+        <https://culturalcartography.net/names/john-wilkinson/#person>,
+        <https://culturalcartography.net/names/joseph-banks/#person>,
+        <https://culturalcartography.net/names/joseph-johnson/#person>,
+        <https://culturalcartography.net/names/joseph-wright/#person>,
+        <https://culturalcartography.net/names/josiah-wedgwood/#person>,
+        <https://culturalcartography.net/names/marie-anne-paulze/#person>,
+        <https://culturalcartography.net/names/matthew-boulton/#person>,
+        <https://culturalcartography.net/names/richard-price/#person>,
+        <https://culturalcartography.net/names/roger-joseph-boscovich/#person>,
+        <https://culturalcartography.net/names/thomas-jefferson/#person>,
+        <https://culturalcartography.net/names/thomas-paine/#person>,
+        <https://culturalcartography.net/names/thomas-wedgwood/#person>,
+        <https://culturalcartography.net/names/torbern-bergman/#person>,
+        <https://culturalcartography.net/names/william-blake/#person>,
+        <https://culturalcartography.net/names/william-godwin/#person>,
+        <https://culturalcartography.net/names/william-jones-philologist/#person> ;
+    foaf:name "Joseph Priestley" ;
+    wkw:birthPlaceText "Birstall, England" ;
+    wkw:datesText "1733 (Birstall, England) – 1804 (Northumberland, Pa.)" ;
+    wkw:deathPlaceText "Northumberland, Pa." ;
+    wkw:sortKey "Priestley, Joseph" ;
+    wkw:status "bio" ;
+    wkw:wordpressId 4044 ;
+    schema:birthDate "1733"^^xsd:gYear ;
+    schema:deathDate "1804"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/chemist/#concept>,
+        <https://culturalcartography.net/professions/inventor/#concept>,
+        <https://culturalcartography.net/professions/philosopher/#concept>,
+        <https://culturalcartography.net/professions/writer/#concept> .
 
 <https://culturalcartography.net/names/len-lye/#person> a foaf:Person ;
     rdfs:label "Len Lye" ;
@@ -83983,62 +83941,6 @@ wkw:wordpressId a rdf:Property ;
     schema:hasOccupation <https://culturalcartography.net/professions/poet/#concept>,
         <https://culturalcartography.net/professions/screenwriter/#concept> .
 
-<https://culturalcartography.net/names/joseph-priestley/#person> a foaf:Person ;
-    rdfs:label "Joseph Priestley" ;
-    dcterms:description "Josiah Wedgwood funded Priestley's experiments and was a fellow-member of the Lunar Society, as were Boulton, Watt, Darwin and Keir (who helped him with experiments). Wilkinson was his wife's brother, Hill helped run his Sunday school, Price preceded him in his Hackney ministry, and Banks offered to get him on one of Cook's voyages. He met and corresponded with Lavoisier, who took all the credit for the discovery of oxygen. Blake knew him through Johnson. Silliman was impressed by his discovery of soda water, Jefferson sought his curricular advice, and Franklin (a Lunar Society guest) called him an \"honest heretic.\""@en ;
-    rdfs:seeAlso <https://www.acs.org/content/acs/en/education/whatischemistry/landmarks/josephpriestleyoxygen.html>,
-        <https://www.britannica.com/biography/Joseph-Priestley>,
-        <https://www.uh.edu/engines/epi209.htm> ;
-    owl:sameAs wd:Q159636 ;
-    foaf:familyName "Priestley" ;
-    foaf:givenName "Joseph" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/joseph-priestley/> ;
-    foaf:knows <https://culturalcartography.net/names/alessandro-volta/#person>,
-        <https://culturalcartography.net/names/anna-laetitia-barbauld/#person>,
-        <https://culturalcartography.net/names/antoine-lavoisier/#person>,
-        <https://culturalcartography.net/names/arthur-young/#person>,
-        <https://culturalcartography.net/names/baron-dholbach/#person>,
-        <https://culturalcartography.net/names/benjamin-franklin/#person>,
-        <https://culturalcartography.net/names/benjamin-silliman-sr/#person>,
-        <https://culturalcartography.net/names/erasmus-darwin/#person>,
-        <https://culturalcartography.net/names/georg-christoph-lichtenberg/#person>,
-        <https://culturalcartography.net/names/henry-cavendish/#person>,
-        <https://culturalcartography.net/names/james-keir/#person>,
-        <https://culturalcartography.net/names/james-watt/#person>,
-        <https://culturalcartography.net/names/jeremy-bentham/#person>,
-        <https://culturalcartography.net/names/johann-reinhold-forster/#person>,
-        <https://culturalcartography.net/names/john-pringle/#person>,
-        <https://culturalcartography.net/names/john-wilkinson/#person>,
-        <https://culturalcartography.net/names/joseph-banks/#person>,
-        <https://culturalcartography.net/names/joseph-johnson/#person>,
-        <https://culturalcartography.net/names/joseph-wright/#person>,
-        <https://culturalcartography.net/names/josiah-wedgwood/#person>,
-        <https://culturalcartography.net/names/marie-anne-paulze/#person>,
-        <https://culturalcartography.net/names/matthew-boulton/#person>,
-        <https://culturalcartography.net/names/richard-price/#person>,
-        <https://culturalcartography.net/names/roger-joseph-boscovich/#person>,
-        <https://culturalcartography.net/names/rowland-hill/#person>,
-        <https://culturalcartography.net/names/thomas-jefferson/#person>,
-        <https://culturalcartography.net/names/thomas-paine/#person>,
-        <https://culturalcartography.net/names/thomas-wedgwood/#person>,
-        <https://culturalcartography.net/names/torbern-bergman/#person>,
-        <https://culturalcartography.net/names/william-blake/#person>,
-        <https://culturalcartography.net/names/william-godwin/#person>,
-        <https://culturalcartography.net/names/william-jones-philologist/#person> ;
-    foaf:name "Joseph Priestley" ;
-    wkw:birthPlaceText "Birstall, England" ;
-    wkw:datesText "1733 (Birstall, England) – 1804 (Northumberland, Pa.)" ;
-    wkw:deathPlaceText "Northumberland, Pa." ;
-    wkw:sortKey "Priestley, Joseph" ;
-    wkw:status "bio" ;
-    wkw:wordpressId 4044 ;
-    schema:birthDate "1733"^^xsd:gYear ;
-    schema:deathDate "1804"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/chemist/#concept>,
-        <https://culturalcartography.net/professions/inventor/#concept>,
-        <https://culturalcartography.net/professions/philosopher/#concept>,
-        <https://culturalcartography.net/professions/writer/#concept> .
-
 <https://culturalcartography.net/names/laszlo-moholy-nagy/#person> a foaf:Person ;
     rdfs:label "László Moholy-Nagy" ;
     dcterms:description "Moholy was linked to Schwitters' advertising business. Hausmann was a lifelong friend and sharer of cross-disciplinary ideas. Gropius appointed Moholy to the Bauhaus, making him his closest associate; Albers and Breuer were fellow teachers there, while Gropius, Breuer and he later lived in the same block of London flats. Kepes followed him from Berlin to Chicago as assistant, collaborator and colleague, while Eisenstein asked his students to help on a pioneering fly-through shot. Grierson, Read, Hepworth, Nicholson, Moore and Betjeman were among his London circle. Holidaying in France, he took photographs while Giedion wrote about them."@en ;
@@ -84434,7 +84336,6 @@ wkw:wordpressId a rdf:Property ;
     dcterms:description "Einstein wrote to Perrin enthusiastically about Brownian motion. Curie was a good long-term friend and correspondent, Valéry met him several times, Bose and Schrödinger were important collaborators, Zweig (whom he admired) hosted him in Austria and co-signed a petition for arms limitation. Chaplin took Einstein (a fan) to the première of 'City Lights', Bohr and he held a long-running debate (they differed about randomness), Mann was a New Jersey neighbour, and Born (a great friend) played Beethoven duets with him. His conversation with Tagore was advertised as \"two planets having a chat.\""@en ;
     rdfs:seeAlso <https://www-history.mcs.st-andrews.ac.uk/Biographies/Einstein.html> ;
     owl:sameAs wd:Q937 ;
-    skos:editorialNote "Dates were '1874 (Ulm, Germany) – 1955 (Princeton, N.J.)': Born 1879 not 1874"@en ;
     foaf:familyName "Einstein" ;
     foaf:givenName "Albert" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/albert-einstein/>,
@@ -84792,8 +84693,8 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/otl-aicher/#person>,
         <https://culturalcartography.net/names/paul-klee/#person>,
         <https://culturalcartography.net/names/philip-johnson/#person>,
-        <https://culturalcartography.net/names/r-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/ray-johnson/#person>,
+        <https://culturalcartography.net/names/richard-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/richard-serra/#person>,
         <https://culturalcartography.net/names/robert-motherwell/#person>,
         <https://culturalcartography.net/names/robert-rauschenberg/#person>,
@@ -84873,8 +84774,7 @@ wkw:wordpressId a rdf:Property ;
     dcterms:description "Feuchtwanger was a friend and mentor to Brecht, who sharpened his teeth in Reinhardt's and Piscator's theatres. Eisler (a lifelong friend) and Weill were among his most celebrated collaborators. Heartfield acknowledged his longtime friend's influence, while Herzfelde published his work, and joined in setting up an anti-fascist publishing house in New York. Hindemith collaborated and quarreled with him, Grosz and Döblin were friends, Lenya one of his performers, Tretyakov a translator and populariser of his work, and Chaplin and Auden among those he met in America. Weigel married him, and ran the Berliner Ensemble after his death."@en ;
     rdfs:seeAlso <https://authorscalendar.info/brecht.htm> ;
     owl:sameAs wd:Q38757 ;
-    skos:altLabel "Bertold Brecht;Berthold Brecht;Bertholt Brecht" ;
-    skos:editorialNote "Merged with Bertholt Brecht: Same person: Wikidata Q38757"@en ;
+    skos:altLabel "Bertold Brecht;Berthold Brecht" ;
     foaf:familyName "Brecht" ;
     foaf:givenName "Bertolt" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/bertolt-brecht/>,
@@ -84919,8 +84819,7 @@ wkw:wordpressId a rdf:Property ;
     wkw:deathPlaceText "Berlin" ;
     wkw:sortKey "Brecht, Bertolt" ;
     wkw:status "bio" ;
-    wkw:wordpressId 3241,
-        6197 ;
+    wkw:wordpressId 3241 ;
     schema:birthDate "1898"^^xsd:gYear ;
     schema:deathDate "1956"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/playwright/#concept>,
@@ -85266,7 +85165,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://authorscalendar.info/pvalery.htm>,
         <https://www.poets.org/poetsorg/poet/paul-valéry> ;
     owl:sameAs wd:Q200639 ;
-    skos:editorialNote "Removed the link between Michael Faraday and Paul Valéry: Faraday died in 1867; Valéry was born in 1871. Neither bio mentions the other"@en ;
     foaf:familyName "Valéry" ;
     foaf:givenName "Paul" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/paul-valery/>,
@@ -85812,7 +85710,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/marianne-moore/#person>,
         <https://culturalcartography.net/names/merce-cunningham/#person>,
         <https://culturalcartography.net/names/nam-june-paik/#person>,
-        <https://culturalcartography.net/names/r-buckminster-fuller/#person>,
+        <https://culturalcartography.net/names/richard-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/robert-motherwell/#person>,
         <https://culturalcartography.net/names/robert-rauschenberg/#person>,
         <https://culturalcartography.net/names/roy-lichtenstein/#person>,
@@ -86370,7 +86268,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/charles-lyell/#person>,
         <https://culturalcartography.net/names/charles-piazzi-smyth/#person>,
         <https://culturalcartography.net/names/david-brewster/#person>,
-        <https://culturalcartography.net/names/elisabeth-louise-vigee-le-brun/#person>,
+        <https://culturalcartography.net/names/elisabeth-vigee-le-brun/#person>,
         <https://culturalcartography.net/names/francis-galton/#person>,
         <https://culturalcartography.net/names/francois-arago/#person>,
         <https://culturalcartography.net/names/friedrich-bessel/#person>,
@@ -88191,7 +88089,7 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/norbert-wiener/#person>,
         <https://culturalcartography.net/names/pier-luigi-nervi/#person>,
         <https://culturalcartography.net/names/piet-mondrian/#person>,
-        <https://culturalcartography.net/names/r-buckminster-fuller/#person>,
+        <https://culturalcartography.net/names/richard-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/richard-neutra/#person>,
         <https://culturalcartography.net/names/robert-motherwell/#person>,
         <https://culturalcartography.net/names/rudolf-arnheim/#person>,
@@ -88726,8 +88624,8 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/paul-taylor/#person>,
         <https://culturalcartography.net/names/pauline-oliveiros/#person>,
         <https://culturalcartography.net/names/philip-guston/#person>,
-        <https://culturalcartography.net/names/r-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/ray-johnson/#person>,
+        <https://culturalcartography.net/names/richard-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/robert-rauschenberg/#person>,
         <https://culturalcartography.net/names/roy-lichtenstein/#person>,
         <https://culturalcartography.net/names/rudolf-nureyev/#person>,
@@ -88755,7 +88653,6 @@ wkw:wordpressId a rdf:Property ;
     rdfs:seeAlso <https://www-groups.dcs.st-and.ac.uk/history/Biographies/Faraday.html>,
         <https://www.britannica.com/biography/Michael-Faraday> ;
     owl:sameAs wd:Q8750 ;
-    skos:editorialNote "Removed the link between Michael Faraday and Paul Valéry: Faraday died in 1867; Valéry was born in 1871. Neither bio mentions the other"@en ;
     foaf:familyName "Faraday" ;
     foaf:givenName "Michael" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/michael-faraday/>,
@@ -90569,8 +90466,8 @@ wkw:wordpressId a rdf:Property ;
         <https://culturalcartography.net/names/philip-guston/#person>,
         <https://culturalcartography.net/names/pierre-boulez/#person>,
         <https://culturalcartography.net/names/pierre-schaeffer/#person>,
-        <https://culturalcartography.net/names/r-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/ray-johnson/#person>,
+        <https://culturalcartography.net/names/richard-buckminster-fuller/#person>,
         <https://culturalcartography.net/names/robert-morris/#person>,
         <https://culturalcartography.net/names/robert-motherwell/#person>,
         <https://culturalcartography.net/names/robert-rauschenberg/#person>,

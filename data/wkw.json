@@ -1278,12 +1278,12 @@
    "osip-mandelstam",
    "ilya-ehrenburg",
    "amedeo-modigliani",
-   "alexander-blok",
    "innokenty-annensky",
    "lev-gumilev",
    "nikolai-gumilyov",
    "robert-frost",
-   "alexandra-exter"
+   "alexandra-exter",
+   "alexander-blok"
   ],
   "disambiguation": [],
   "sources": [
@@ -1301,7 +1301,7 @@
   ],
   "mediawiki_id": "2075",
   "created": "2008-02-14 15:57:40",
-  "modified": "2018-07-09 16:34:08",
+  "modified": "2026-11-09 16:16:02",
   "corrections": []
  },
  {
@@ -1561,7 +1561,6 @@
    "meyer-schapiro",
    "philip-johnson",
    "charles-olson",
-   "r-buckminster-fuller",
    "walter-gropius",
    "paul-klee",
    "marcel-breuer",
@@ -1579,7 +1578,8 @@
    "kenneth-snelson",
    "oskar-schlemmer",
    "otl-aicher",
-   "richard-serra"
+   "richard-serra",
+   "richard-buckminster-fuller"
   ],
   "disambiguation": [],
   "sources": [
@@ -1605,7 +1605,7 @@
   ],
   "mediawiki_id": "2589",
   "created": "2010-07-05 10:34:31",
-  "modified": "2018-10-31 19:53:55",
+  "modified": "2026-11-12 14:43:43",
   "corrections": []
  },
  {
@@ -2432,7 +2432,7 @@
   "given_name": "Nathan",
   "family_name": "Altman",
   "sort_key": "Altman, Nathan",
-  "alt_name": "Natan Altman",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -2450,15 +2450,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4727,
-   4748
+   4727
   ],
   "mediawiki_id": "41994c4c61afff9d43e043e737f112f7",
   "created": "2018-03-27 00:04:47",
-  "modified": "2018-03-27 00:05:02",
-  "corrections": [
-   "Merged with Natan Altman: Same person: Wikidata Q1358816"
-  ]
+  "modified": "2018-03-27 00:04:47",
+  "corrections": []
  },
  {
   "id": "robert-altman",
@@ -3522,32 +3519,6 @@
   "corrections": []
  },
  {
-  "id": "antoine-de-jussieu",
-  "name": "Antoine de Jussieu",
-  "given_name": null,
-  "family_name": null,
-  "sort_key": null,
-  "alt_name": null,
-  "status": "stub",
-  "dates_text": null,
-  "birth": null,
-  "death": null,
-  "professions": [],
-  "bio": null,
-  "knows": [
-   "pierre-magnol"
-  ],
-  "disambiguation": [],
-  "sources": [],
-  "wordpress_ids": [],
-  "mediawiki_id": null,
-  "created": null,
-  "modified": null,
-  "corrections": [
-   "Linked Pierre Magnol and Antoine de Jussieu: Magnol's bio: 'Magnol's best-known students were Tournefort and Jussieu'"
-  ]
- },
- {
   "id": "antoine-de-saint-exupery",
   "name": "Antoine de Saint-Exupéry",
   "given_name": null,
@@ -3786,7 +3757,7 @@
   ],
   "mediawiki_id": "1675",
   "created": "2007-12-04 18:16:42",
-  "modified": "2018-11-06 10:45:46",
+  "modified": "2026-12-15 09:46:48",
   "corrections": []
  },
  {
@@ -4562,7 +4533,6 @@
   "knows": [
    "caspar-david-friedrich",
    "jean-paul",
-   "jacob-grimm",
    "ludwig-tieck",
    "heinrich-von-kleist",
    "bettina-von-arnim",
@@ -4576,7 +4546,8 @@
    "gisela-von-arnim",
    "joseph-gorres",
    "joseph-von-eichendorff",
-   "wilhelm-grimm"
+   "wilhelm-grimm",
+   "jacob-grimm"
   ],
   "disambiguation": [],
   "sources": [
@@ -4594,7 +4565,7 @@
   ],
   "mediawiki_id": "2415",
   "created": "2009-06-05 13:43:55",
-  "modified": "2018-07-03 14:00:30",
+  "modified": "2026-11-12 15:12:50",
   "corrections": []
  },
  {
@@ -4622,7 +4593,6 @@
    "achim-von-arnim",
    "wilhelm-grimm",
    "gisela-von-arnim",
-   "jacob-grimm",
    "felix-mendelssohn",
    "ludwig-tieck",
    "clemens-brentano",
@@ -4637,7 +4607,8 @@
    "johann-wolfgang-von-goethe",
    "franz-liszt",
    "fanny-mendelssohn",
-   "ivan-turgenev"
+   "ivan-turgenev",
+   "jacob-grimm"
   ],
   "disambiguation": [
    "achim-von-arnim"
@@ -4661,7 +4632,7 @@
   ],
   "mediawiki_id": "2414",
   "created": "2009-06-05 11:25:03",
-  "modified": "2018-07-13 15:17:53",
+  "modified": "2026-11-12 15:11:49",
   "corrections": []
  },
  {
@@ -5569,7 +5540,6 @@
    "edmond-halley",
    "isaac-newton",
    "thomas-hobbes",
-   "william-harvey",
    "john-locke",
    "robert-hooke",
    "seth-ward",
@@ -5581,7 +5551,8 @@
    "john-wilkins",
    "john-wallis",
    "thomas-willis",
-   "christopher-wren"
+   "christopher-wren",
+   "william-harvey-physician"
   ],
   "disambiguation": [],
   "sources": [
@@ -5603,7 +5574,7 @@
   ],
   "mediawiki_id": "2748",
   "created": "2018-06-12 16:05:36",
-  "modified": "2018-10-19 20:50:37",
+  "modified": "2026-11-17 17:06:33",
   "corrections": []
  },
  {
@@ -6552,7 +6523,7 @@
   "given_name": "Carl Philipp Emanuel",
   "family_name": "Bach",
   "sort_key": "Bach, Carl Philipp Emanuel",
-  "alt_name": "C. P. E. Bach;Carl Philipp Emmanuel Bach",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -6561,28 +6532,23 @@
   "bio": null,
   "knows": [
    "gotthold-ephraim-lessing",
+   "johann-joachim-quantz",
    "johann-sebastian-bach",
-   "ernst-wilhelm-wolf",
-   "joseph-haydn",
-   "denis-diderot",
-   "jan-ladislav-dussek",
    "johann-georg-sulzer",
-   "johann-joachim-quantz"
+   "jan-ladislav-dussek",
+   "ernst-wilhelm-wolf",
+   "denis-diderot",
+   "joseph-haydn"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5122,
-   4897,
-   5455
+   5122
   ],
   "mediawiki_id": "b51e4fa079c2fd9568e91d22c66f480b",
-  "created": "2018-03-27 00:06:49",
-  "modified": "2018-03-27 00:16:22",
-  "corrections": [
-   "Merged with C. P. E. Bach: Same person: Wikidata Q76428",
-   "Merged with Carl Philipp Emmanuel Bach: Same person: Wikidata Q76428"
-  ]
+  "created": "2018-03-27 00:10:13",
+  "modified": "2018-03-27 00:10:13",
+  "corrections": []
  },
  {
   "id": "johann-christian-bach",
@@ -6590,7 +6556,7 @@
   "given_name": "Johann Christian",
   "family_name": "Bach",
   "sort_key": "Bach, Johann Christian",
-  "alt_name": "J. C. Bach",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -6606,15 +6572,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5285,
-   4900
+   5285
   ],
   "mediawiki_id": "89aa9fc31e47bb20761a14e191eabfa2",
-  "created": "2018-03-27 00:06:50",
+  "created": "2018-03-27 00:12:59",
   "modified": "2018-03-27 00:12:59",
-  "corrections": [
-   "Merged with J. C. Bach: Same person: Wikidata Q106641"
-  ]
+  "corrections": []
  },
  {
   "id": "johann-sebastian-bach",
@@ -6642,14 +6605,14 @@
    "johann-joachim-quantz",
    "johann-adolph-hasse",
    "johann-christoph-gottsched",
-   "carl-philipp-emanuel-bach",
    "dieterich-buxtehude",
    "georg-philipp-telemann",
-   "johann-christian-bach",
    "jan-dismas-zelenka",
    "johann-adam-reincken",
    "johann-pachelbel",
-   "sylvius-leopold-weiss"
+   "carl-philipp-emanuel-bach",
+   "johann-christian-bach",
+   "silvius-leopold-weiss"
   ],
   "disambiguation": [],
   "sources": [
@@ -6671,7 +6634,7 @@
   ],
   "mediawiki_id": "2530",
   "created": "2010-01-14 14:01:58",
-  "modified": "2018-10-18 21:35:45",
+  "modified": "2026-11-13 15:18:54",
   "corrections": []
  },
  {
@@ -7144,20 +7107,12 @@
   "given_name": "Mily",
   "family_name": "Balakirev",
   "sort_key": "Balakirev, Mily",
-  "alt_name": "Mily Balakireff",
+  "alt_name": null,
   "status": "stub",
-  "dates_text": "1837 - 1910",
-  "birth": {
-   "year": 1837
-  },
-  "death": {
-   "year": 1910
-  },
-  "professions": [
-   "composer",
-   "pianist",
-   "conductor"
-  ],
+  "dates_text": null,
+  "birth": null,
+  "death": null,
+  "professions": [],
   "bio": null,
   "knows": [
    "alexander-glazunov",
@@ -7167,15 +7122,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5381,
-   6473
+   5381
   ],
   "mediawiki_id": "8f6a077a87e50bd1e1e65bce080191a8",
   "created": "2018-03-27 00:14:43",
-  "modified": "2018-06-01 20:55:08",
-  "corrections": [
-   "Merged with Mily Balakireff: Same person: Wikidata Q185040"
-  ]
+  "modified": "2018-03-27 00:14:43",
+  "corrections": []
  },
  {
   "id": "george-balanchine",
@@ -7302,13 +7254,13 @@
    "elia-kazan",
    "maya-angelou",
    "josephine-baker",
-   "frantz-fanon",
    "chinua-achebe",
    "joan-baez",
    "memphis-slim",
    "mary-mccarthy",
    "marguerite-yourcenar",
-   "ray-charles"
+   "ray-charles",
+   "frantz-fanon"
   ],
   "disambiguation": [],
   "sources": [
@@ -7326,7 +7278,7 @@
   ],
   "mediawiki_id": "2721",
   "created": "2018-06-12 14:39:37",
-  "modified": "2018-09-24 11:34:53",
+  "modified": "2026-11-10 17:45:39",
   "corrections": []
  },
  {
@@ -8213,11 +8165,10 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   7103,
-   7102
+   7103
   ],
   "mediawiki_id": null,
-  "created": "2018-07-10 17:51:26",
+  "created": "2018-07-10 17:54:35",
   "modified": "2018-07-10 17:54:35",
   "corrections": []
  },
@@ -9990,7 +9941,7 @@
   "given_name": "Henri",
   "family_name": "Becquerel",
   "sort_key": "Becquerel, Henri",
-  "alt_name": "Antoine Henri Becquerel",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -10005,15 +9956,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4956,
-   6986
+   4956
   ],
   "mediawiki_id": "f3a398289e1250b61fa6217f04467b3e",
   "created": "2018-03-27 00:07:41",
-  "modified": "2018-06-15 17:05:44",
-  "corrections": [
-   "Merged with Antoine Henri Becquerel: Same person: Wikidata Q41269"
-  ]
+  "modified": "2018-03-27 00:07:41",
+  "corrections": []
  },
  {
   "id": "thomas-beddoes",
@@ -10875,9 +10823,9 @@
    "ilya-ehrenburg",
    "vladimir-nabokov",
    "vladimir-mayakovsky",
-   "alexander-blok",
    "rudolph-steiner",
-   "valery-bryusov"
+   "valery-bryusov",
+   "alexander-blok"
   ],
   "disambiguation": [],
   "sources": [
@@ -10895,7 +10843,7 @@
   ],
   "mediawiki_id": "2070",
   "created": "2018-06-05 19:24:27",
-  "modified": "2018-07-09 15:30:37",
+  "modified": "2026-11-09 16:15:02",
   "corrections": []
  },
  {
@@ -13150,7 +13098,7 @@
    "john-keats",
    "john-james-audubon",
    "benjamin-haydon",
-   "william-harvey-engraver"
+   "william-harvey-illustrator"
   ],
   "disambiguation": [],
   "sources": [
@@ -13172,11 +13120,8 @@
   ],
   "mediawiki_id": "1400",
   "created": "2007-12-07 16:16:38",
-  "modified": "2018-12-27 20:06:00",
-  "corrections": [
-   "Removed the link between Thomas Bewick and William Harvey: Harvey the physician died a century before Bewick was born; Bewick's bio means Harvey the engraver",
-   "Linked Thomas Bewick and William Harvey, engraver: Bewick's bio: 'Harvey was his favourite pupil and assistant'"
-  ]
+  "modified": "2026-11-17 17:08:56",
+  "corrections": []
  },
  {
   "id": "friedrich-bidder",
@@ -13393,7 +13338,7 @@
   ],
   "mediawiki_id": "2651",
   "created": "2018-05-26 13:31:20",
-  "modified": "2019-01-02 19:41:06",
+  "modified": "2026-11-12 17:01:47",
   "corrections": []
  },
  {
@@ -14070,7 +14015,7 @@
   "given_name": "Alexander",
   "family_name": "Blok",
   "sort_key": "Blok, Alexander",
-  "alt_name": "Aleksandr Blok",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -14080,23 +14025,20 @@
   "knows": [
    "dmitri-mendeleev",
    "vsevolod-meyerhold",
+   "andrei-bely",
    "anna-akhmatova",
    "boris-pasternak",
-   "osip-mandelstam",
-   "andrei-bely"
+   "osip-mandelstam"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4981,
-   5591
+   4981
   ],
   "mediawiki_id": "1553c9f96591fda28b998b73b6b96dbe",
   "created": "2018-03-27 00:08:01",
-  "modified": "2018-03-27 00:19:26",
-  "corrections": [
-   "Merged with Aleksandr Blok: Same person: Wikidata Q164765"
-  ]
+  "modified": "2018-03-27 00:08:01",
+  "corrections": []
  },
  {
   "id": "leonard-bloomfield",
@@ -14268,7 +14210,6 @@
    "ruth-benedict",
    "roman-jakobson",
    "margaret-mead",
-   "w-e-b-du-bois",
    "zora-neale-hurston",
    "edward-sapir",
    "rudolf-virchow",
@@ -14279,7 +14220,8 @@
    "alfred-kroeber",
    "booker-t-washington",
    "gilberto-freyre",
-   "thorstein-veblen"
+   "thorstein-veblen",
+   "w-e-b-du-bois"
   ],
   "disambiguation": [],
   "sources": [
@@ -14297,7 +14239,7 @@
   ],
   "mediawiki_id": "1696",
   "created": "2007-12-03 14:35:13",
-  "modified": "2018-08-18 20:17:34",
+  "modified": "2026-11-09 16:22:17",
   "corrections": []
  },
  {
@@ -14601,10 +14543,8 @@
   ],
   "mediawiki_id": "2038",
   "created": "2007-12-02 21:28:52",
-  "modified": "2018-07-08 19:23:33",
-  "corrections": [
-   "Dates were '1640 (Turin) – 1994 (Rome)': Born 1940 not 1640"
-  ]
+  "modified": "2026-11-13 15:33:27",
+  "corrections": []
  },
  {
   "id": "niels-bohr",
@@ -14810,7 +14750,7 @@
   "given_name": "W. E. B. Du",
   "family_name": "Bois",
   "sort_key": "Bois, W. E. B. Du",
-  "alt_name": "W. E. B. DuBois",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -14820,21 +14760,18 @@
   "knows": [
    "william-james",
    "albert-einstein",
-   "h-g-wells",
-   "franz-boas"
+   "franz-boas",
+   "h-g-wells"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5375,
-   6047
+   5375
   ],
   "mediawiki_id": "f7e219b2818b5d0b2ec5e692d7265091",
   "created": "2018-03-27 00:14:32",
-  "modified": "2018-03-27 00:32:35",
-  "corrections": [
-   "Merged with W. E. B. DuBois: Same person: Wikidata Q158060"
-  ]
+  "modified": "2018-03-27 00:14:32",
+  "corrections": []
  },
  {
   "id": "emil-du-bois-reymond",
@@ -15641,9 +15578,9 @@
    "john-michell",
    "lazzaro-spallanzani",
    "nevile-maskelyne",
-   "pierre-andre-mechain",
    "comte-de-buffon",
-   "voltaire"
+   "voltaire",
+   "pierre-mechain"
   ],
   "disambiguation": [],
   "sources": [
@@ -15669,10 +15606,8 @@
   ],
   "mediawiki_id": "2543",
   "created": "2010-02-23 21:22:42",
-  "modified": "2018-12-13 19:11:01",
-  "corrections": [
-   "Removed the link between Roger Joseph Boscovich and Carl Jacobi: Boscovich died in 1787; Carl Jacobi was born in 1804. Perhaps Friedrich Heinrich Jacobi (1743–1819), who is in WKW: for Nat to decide"
-  ]
+  "modified": "2026-11-20 16:27:25",
+  "corrections": []
  },
  {
   "id": "buddhadeva-bose",
@@ -17635,7 +17570,7 @@
   "given_name": "Bertolt",
   "family_name": "Brecht",
   "sort_key": "Brecht, Bertolt",
-  "alt_name": "Bertold Brecht;Berthold Brecht;Bertholt Brecht",
+  "alt_name": "Bertold Brecht;Berthold Brecht",
   "status": "bio",
   "dates_text": "1898 (Augsburg, Germany) – 1956 (Berlin)",
   "birth": {
@@ -17701,15 +17636,12 @@
    }
   ],
   "wordpress_ids": [
-   3241,
-   6197
+   3241
   ],
   "mediawiki_id": "1679",
   "created": "2007-12-03 01:30:49",
   "modified": "2018-07-13 14:55:23",
-  "corrections": [
-   "Merged with Bertholt Brecht: Same person: Wikidata Q38757"
-  ]
+  "corrections": []
  },
  {
   "id": "george-brecht",
@@ -17920,7 +17852,6 @@
    "fanny-mendelssohn",
    "wilhelm-grimm",
    "joseph-gorres",
-   "jacob-grimm",
    "ludwig-tieck",
    "e-t-a-hoffmann",
    "friedrich-de-la-motte-fouque",
@@ -17931,7 +17862,8 @@
    "friedrich-schlegel",
    "karl-friedrich-schinkel",
    "johann-wolfgang-von-goethe",
-   "josef-von-eichendorff"
+   "josef-von-eichendorff",
+   "jacob-grimm"
   ],
   "disambiguation": [],
   "sources": [
@@ -17953,7 +17885,7 @@
   ],
   "mediawiki_id": "2405",
   "created": "2009-05-26 19:57:08",
-  "modified": "2018-07-19 14:36:46",
+  "modified": "2026-11-12 15:17:03",
   "corrections": []
  },
  {
@@ -19525,7 +19457,7 @@
   "given_name": "Ernst Wilhelm von",
   "family_name": "Brücke",
   "sort_key": "Brücke, Ernst Wilhelm von",
-  "alt_name": "Ernst von Brücke",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -19539,15 +19471,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5735,
-   5177
+   5735
   ],
   "mediawiki_id": "5ca506cb50c6fe67e086f7376f51c254",
-  "created": "2018-03-27 00:10:59",
+  "created": "2018-03-27 00:23:29",
   "modified": "2018-03-27 00:23:29",
-  "corrections": [
-   "Merged with Ernst von Brücke: Same person: Wikidata Q72374"
-  ]
+  "corrections": []
  },
  {
   "id": "leopold-von-buch",
@@ -20643,7 +20572,7 @@
   ],
   "mediawiki_id": "2574",
   "created": "2010-05-17 13:47:38",
-  "modified": "2018-07-26 15:34:05",
+  "modified": "2026-12-15 09:47:17",
   "corrections": []
  },
  {
@@ -20875,7 +20804,7 @@
    "mary-shelley",
    "william-godwin",
    "richard-brinsley-sheridan",
-   "elisabeth-louise-vigee-le-brun",
+   "elisabeth-vigee-le-brun",
    "william-hazlitt",
    "walter-scott",
    "samuel-taylor-coleridge",
@@ -21154,7 +21083,7 @@
    "louise-nevelson",
    "mark-tobey",
    "oskar-fischinger",
-   "r-buckminster-fuller",
+   "richard-buckminster-fuller",
    "jonas-mekas",
    "wilfredo-lam"
   ],
@@ -26188,7 +26117,7 @@
   "given_name": "Henri",
   "family_name": "Chopin",
   "sort_key": "Chopin, Henri",
-  "alt_name": "Henry Chopin",
+  "alt_name": null,
   "status": "bio",
   "dates_text": "1922 (Paris) – 2008 (Dereham, England)",
   "birth": {
@@ -26230,15 +26159,12 @@
    }
   ],
   "wordpress_ids": [
-   3315,
-   4481
+   3315
   ],
   "mediawiki_id": "1418",
   "created": "2007-12-03 17:15:09",
   "modified": "2018-09-19 14:57:56",
-  "corrections": [
-   "Merged with Henry Chopin: Same person: Henry Chopin's only link is Brion Gysin, Henri Chopin's collaborator"
-  ]
+  "corrections": []
  },
  {
   "id": "wen-chung-chou",
@@ -26444,7 +26370,8 @@
    "andy-warhol",
    "roy-lichtenstein",
    "marcel-duchamp",
-   "claes-oldenburg"
+   "claes-oldenburg",
+   "lucio-fontana"
   ],
   "disambiguation": [],
   "sources": [
@@ -26528,7 +26455,7 @@
   "given_name": "Korney",
   "family_name": "Chukovsky",
   "sort_key": "Chukovsky, Korney",
-  "alt_name": "Kornei Chukovsky",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -26542,15 +26469,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4464,
-   6552
+   4464
   ],
   "mediawiki_id": "79640b56c6b1a99450dc5fcd9d017620",
   "created": "2018-03-27 00:01:56",
-  "modified": "2018-06-05 20:10:19",
-  "corrections": [
-   "Merged with Kornei Chukovsky: Same person: Wikidata Q347685"
-  ]
+  "modified": "2018-03-27 00:01:56",
+  "corrections": []
  },
  {
   "id": "alonzo-church",
@@ -26647,37 +26571,6 @@
   "created": "2018-06-08 15:31:28",
   "modified": "2018-06-08 15:31:28",
   "corrections": []
- },
- {
-  "id": "emil-cioran",
-  "name": "Emil Cioran",
-  "given_name": "E. M.",
-  "family_name": "Cioran",
-  "sort_key": "Cioran, E. M.",
-  "alt_name": "E. M. Cioran",
-  "status": "stub",
-  "dates_text": null,
-  "birth": null,
-  "death": null,
-  "professions": [],
-  "bio": null,
-  "knows": [
-   "eugene-ionesco",
-   "octavio-paz",
-   "susan-sontag"
-  ],
-  "disambiguation": [],
-  "sources": [],
-  "wordpress_ids": [
-   6730,
-   5854
-  ],
-  "mediawiki_id": "1e280c294873a1862f71f98a6183420c",
-  "created": "2018-03-27 00:26:38",
-  "modified": "2018-06-09 15:25:57",
-  "corrections": [
-   "Merged with E. M. Cioran: Same person: Wikidata Q193405"
-  ]
  },
  {
   "id": "helene-cixous",
@@ -28197,10 +28090,8 @@
   ],
   "mediawiki_id": "2435",
   "created": "2009-06-30 19:07:52",
-  "modified": "2018-07-24 17:02:50",
-  "corrections": [
-   "Dates were '1715 (Grenoble, France) – 1780 (Beaugency)': Born 1714 not 1715"
-  ]
+  "modified": "2026-11-13 15:36:57",
+  "corrections": []
  },
  {
   "id": "marquis-de-condorcet",
@@ -30427,8 +30318,12 @@
   "disambiguation": [],
   "sources": [
    {
-    "url": "https://www.lib.rochester.edu/index.cfm?PAGE=2486",
+    "url": "https://en.wikipedia.org/wiki/George_Cruikshank",
     "text": "Wikipedia's biography"
+   },
+   {
+    "url": "https://www.lib.rochester.edu/index.cfm?PAGE=2486",
+    "text": "Good account from Rochester"
    },
    {
     "url": "https://www.victorianweb.org/art/illustration/cruikshank/bio.html",
@@ -30440,7 +30335,7 @@
   ],
   "mediawiki_id": "2327",
   "created": "2009-03-09 20:19:39",
-  "modified": "2018-08-21 19:05:06",
+  "modified": "2026-12-15 09:54:50",
   "corrections": []
  },
  {
@@ -30686,7 +30581,6 @@
    "mikhail-baryshnikov",
    "paul-taylor",
    "pauline-oliveiros",
-   "r-buckminster-fuller",
    "roy-lichtenstein",
    "rudolf-nureyev",
    "stan-vanderbeek",
@@ -30697,7 +30591,8 @@
    "diane-di-prima",
    "john-giorno",
    "len-lye",
-   "susan-sontag"
+   "susan-sontag",
+   "richard-buckminster-fuller"
   ],
   "disambiguation": [],
   "sources": [
@@ -30723,7 +30618,7 @@
   ],
   "mediawiki_id": "2633",
   "created": "2010-11-12 14:50:46",
-  "modified": "2018-11-24 18:59:09",
+  "modified": "2026-11-12 14:36:11",
   "corrections": []
  },
  {
@@ -30759,7 +30654,6 @@
    "paul-langevin",
    "henri-poincare",
    "ernest-rutherford",
-   "henri-becquerel",
    "max-planck",
    "emile-borel",
    "andre-debierne",
@@ -30767,7 +30661,8 @@
    "gabriel-lippmann",
    "auguste-rodin",
    "marcel-brillouin",
-   "satyendra-nath-bose"
+   "satyendra-nath-bose",
+   "henri-becquerel"
   ],
   "disambiguation": [],
   "sources": [
@@ -30793,10 +30688,8 @@
   ],
   "mediawiki_id": "1771",
   "created": "2018-06-15 17:09:42",
-  "modified": "2018-11-21 15:19:38",
-  "corrections": [
-   "Dates were '1897 (Warsaw) – 1934 (Sancellemoz, France)': Born 1867 not 1897"
-  ]
+  "modified": "2026-11-13 15:38:19",
+  "corrections": []
  },
  {
   "id": "pierre-curie",
@@ -32119,10 +32012,8 @@
   ],
   "mediawiki_id": "1431",
   "created": "2007-12-03 17:26:01",
-  "modified": "2018-09-20 16:29:56",
-  "corrections": [
-   "Dates were '1808 (Marseille) – 1979 (Valmondais, France)': Died 1879 not 1979"
-  ]
+  "modified": "2026-11-13 15:40:12",
+  "corrections": []
  },
  {
   "id": "david-foster-wallace",
@@ -33017,7 +32908,7 @@
   ],
   "mediawiki_id": "1774",
   "created": "2007-12-03 12:44:56",
-  "modified": "2018-07-21 17:04:11",
+  "modified": "2026-11-13 15:01:30",
   "corrections": []
  },
  {
@@ -33080,7 +32971,7 @@
    "james-schuyler",
    "frank-ohara",
    "fairfield-porter",
-   "r-buckminster-fuller",
+   "richard-buckminster-fuller",
    "clyfford-still",
    "rudy-burckhardt",
    "barnett-newman",
@@ -33389,7 +33280,7 @@
   ],
   "mediawiki_id": "2355",
   "created": "2009-03-31 10:14:39",
-  "modified": "2018-09-30 20:27:54",
+  "modified": "2026-11-13 12:17:16",
   "corrections": []
  },
  {
@@ -34714,7 +34605,7 @@
   ],
   "mediawiki_id": "2064",
   "created": "2008-02-01 21:30:19",
-  "modified": "2018-12-23 21:01:26",
+  "modified": "2026-11-12 15:03:46",
   "corrections": []
  },
  {
@@ -34926,14 +34817,14 @@
    "claude-adrien-helvetius",
    "friedrich-melchior-grimm",
    "edward-gibbon",
-   "carl-philipp-emanuel-bach",
    "comte-de-buffon",
    "voltaire",
    "albrecht-von-haller",
    "david-hume",
    "baron-dholbach",
    "david-garrick",
-   "charles-de-montesquieu"
+   "charles-de-montesquieu",
+   "carl-philipp-emanuel-bach"
   ],
   "disambiguation": [],
   "sources": [
@@ -34955,7 +34846,7 @@
   ],
   "mediawiki_id": "1614",
   "created": "2007-12-03 12:23:11",
-  "modified": "2018-07-20 17:38:30",
+  "modified": "2026-11-09 12:57:40",
   "corrections": []
  },
  {
@@ -36264,41 +36155,6 @@
   "corrections": []
  },
  {
-  "id": "h-d",
-  "name": "H. D.",
-  "given_name": "Hilda",
-  "family_name": "Doolittle",
-  "sort_key": "Doolittle, Hilda",
-  "alt_name": "Hilda Doolittle",
-  "status": "stub",
-  "dates_text": null,
-  "birth": null,
-  "death": null,
-  "professions": [],
-  "bio": null,
-  "knows": [
-   "denise-levertov",
-   "william-carlos-williams",
-   "ezra-pound",
-   "marianne-moore",
-   "robert-duncan",
-   "sigmund-freud",
-   "barbara-guest"
-  ],
-  "disambiguation": [],
-  "sources": [],
-  "wordpress_ids": [
-   6689,
-   6165
-  ],
-  "mediawiki_id": "54e859478e0aab1163574afb2d0e5b48",
-  "created": "2018-03-27 00:36:25",
-  "modified": "2018-06-13 12:14:03",
-  "corrections": [
-   "Merged with Hilda Doolittle: Same person: Wikidata Q236469"
-  ]
- },
- {
   "id": "alcide-dorbigny",
   "name": "Alcide d'Orbigny",
   "given_name": "Alcide",
@@ -37513,12 +37369,14 @@
   "sort_key": "Duhamel, Marcel",
   "alt_name": null,
   "status": "bio",
-  "dates_text": "1900 – 1977",
+  "dates_text": "1900 (Paris) – 1977 (Saint-Laurent-du-Var, France)",
   "birth": {
-   "year": 1900
+   "year": 1900,
+   "place": "Paris"
   },
   "death": {
-   "year": 1977
+   "year": 1977,
+   "place": "Saint-Laurent-du-Var, France"
   },
   "professions": [
    "poet",
@@ -37558,10 +37416,8 @@
   ],
   "mediawiki_id": "1440",
   "created": "2007-12-04 19:50:25",
-  "modified": "2018-11-19 21:07:02",
-  "corrections": [
-   "Dates were '1900 – 1966': Died 1977 not 1966"
-  ]
+  "modified": "2026-11-13 15:47:07",
+  "corrections": []
  },
  {
   "id": "pierre-duhem",
@@ -37592,8 +37448,8 @@
    "ernst-mach",
    "henri-poincare",
    "jacques-hadamard",
-   "jean-baptiste-perrin",
-   "paul-painleve"
+   "paul-painleve",
+   "jean-baptiste-perrin"
   ],
   "disambiguation": [],
   "sources": [
@@ -37619,7 +37475,7 @@
   ],
   "mediawiki_id": "2341",
   "created": "2009-03-26 11:34:13",
-  "modified": "2018-12-06 15:00:26",
+  "modified": "2026-11-13 13:24:36",
   "corrections": []
  },
  {
@@ -38323,10 +38179,10 @@
    "muzio-clementi",
    "lorenzo-da-ponte",
    "johann-wolfgang-von-goethe",
-   "carl-philipp-emanuel-bach",
    "george-onslow",
    "john-broadwood",
-   "marie-bigot"
+   "marie-bigot",
+   "carl-philipp-emanuel-bach"
   ],
   "disambiguation": [],
   "sources": [
@@ -38348,7 +38204,7 @@
   ],
   "mediawiki_id": "2631",
   "created": "2018-06-12 14:49:00",
-  "modified": "2018-09-24 20:23:32",
+  "modified": "2026-11-09 12:55:37",
   "corrections": []
  },
  {
@@ -39667,8 +39523,8 @@
    "oskar-kokoschka",
    "alfred-doblin",
    "tristan-tzara",
-   "bertolt-brecht",
-   "arthur-schnitzler"
+   "arthur-schnitzler",
+   "bertolt-brecht"
   ],
   "disambiguation": [],
   "sources": [
@@ -39686,7 +39542,7 @@
   ],
   "mediawiki_id": "1734",
   "created": "2007-12-02 20:31:24",
-  "modified": "2018-07-03 17:31:28",
+  "modified": "2026-11-17 17:54:00",
   "corrections": []
  },
  {
@@ -39942,10 +39798,8 @@
   ],
   "mediawiki_id": "1769",
   "created": "2007-12-02 20:32:52",
-  "modified": "2018-05-24 22:40:11",
-  "corrections": [
-   "Dates were '1874 (Ulm, Germany) – 1955 (Princeton, N.J.)': Born 1879 not 1874"
-  ]
+  "modified": "2026-11-13 15:31:52",
+  "corrections": []
  },
  {
   "id": "ferdinand-eisenstein",
@@ -40896,6 +40750,34 @@
   "mediawiki_id": "2225",
   "created": "2008-11-12 19:16:29",
   "modified": "2018-12-07 15:48:22",
+  "corrections": []
+ },
+ {
+  "id": "emil-cioran",
+  "name": "Emil Cioran",
+  "given_name": null,
+  "family_name": null,
+  "sort_key": null,
+  "alt_name": null,
+  "status": "stub",
+  "dates_text": null,
+  "birth": null,
+  "death": null,
+  "professions": [],
+  "bio": null,
+  "knows": [
+   "eugene-ionesco",
+   "susan-sontag",
+   "octavio-paz"
+  ],
+  "disambiguation": [],
+  "sources": [],
+  "wordpress_ids": [
+   6730
+  ],
+  "mediawiki_id": null,
+  "created": "2018-06-09 15:25:57",
+  "modified": "2018-06-09 15:25:57",
   "corrections": []
  },
  {
@@ -42170,7 +42052,7 @@
   "given_name": "Frantz",
   "family_name": "Fanon",
   "sort_key": "Fanon, Frantz",
-  "alt_name": "Franz Fanon",
+  "alt_name": null,
   "status": "bio",
   "dates_text": "1925 (Fort-de-France, Martinique) – 1961 (Bethesda, Md.)",
   "birth": {
@@ -42213,15 +42095,12 @@
    }
   ],
   "wordpress_ids": [
-   3473,
-   6844
+   3473
   ],
   "mediawiki_id": "2058",
   "created": "2008-01-21 12:06:44",
   "modified": "2018-08-18 20:15:35",
-  "corrections": [
-   "Merged with Franz Fanon: Same person: Wikidata Q193670"
-  ]
+  "corrections": []
  },
  {
   "id": "michael-faraday",
@@ -42313,10 +42192,8 @@
   ],
   "mediawiki_id": "1315",
   "created": "2007-12-04 20:10:53",
-  "modified": "2018-11-24 19:44:27",
-  "corrections": [
-   "Removed the link between Michael Faraday and Paul Valéry: Faraday died in 1867; Valéry was born in 1871. Neither bio mentions the other"
-  ]
+  "modified": "2026-11-20 17:35:15",
+  "corrections": []
  },
  {
   "id": "leon-paul-fargue",
@@ -43691,7 +43568,7 @@
   "given_name": "F. Scott",
   "family_name": "Fitzgerald",
   "sort_key": "Fitzgerald, F. Scott",
-  "alt_name": "Scott Fitzgerald",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -43707,15 +43584,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5357,
-   6074
+   5357
   ],
   "mediawiki_id": "f81f9ed61a4f35789f6e0bc26df6e168",
   "created": "2018-03-27 00:14:17",
-  "modified": "2018-03-27 00:33:28",
-  "corrections": [
-   "Merged with Scott Fitzgerald: Same person: Wikidata Q93354"
-  ]
+  "modified": "2018-03-27 00:14:17",
+  "corrections": []
  },
  {
   "id": "george-fitzgerald",
@@ -43953,6 +43827,10 @@
     "text": "Concise bio from Scienceworld"
    },
    {
+    "url": "https://www.britannica.com/biography/John-Flamsteed",
+    "text": "Overview bio from Britannica"
+   },
+   {
     "url": "https://en.wikipedia.org/wiki/John_Flamsteed",
     "text": "Wikipedia's entry"
    },
@@ -43966,7 +43844,7 @@
   ],
   "mediawiki_id": "2742",
   "created": "2018-06-12 16:43:58",
-  "modified": "2018-10-21 20:38:58",
+  "modified": "2026-12-15 09:51:38",
   "corrections": []
  },
  {
@@ -45558,7 +45436,7 @@
   "given_name": "Joseph von",
   "family_name": "Fraunhofer",
   "sort_key": "Fraunhofer, Joseph von",
-  "alt_name": "Joseph Fraunhofer",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -45573,15 +45451,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4969,
-   5121
+   4969
   ],
   "mediawiki_id": "a7dfde08e8de1d3267e5bb956532cedf",
   "created": "2018-03-27 00:07:50",
-  "modified": "2018-03-27 00:10:12",
-  "corrections": [
-   "Merged with Joseph Fraunhofer: Same person: Wikidata Q43948"
-  ]
+  "modified": "2018-03-27 00:07:50",
+  "corrections": []
  },
  {
   "id": "james-george-frazer",
@@ -46535,12 +46410,12 @@
   "corrections": []
  },
  {
-  "id": "r-buckminster-fuller",
-  "name": "R. Buckminster Fuller",
-  "given_name": "R. Buckminster",
+  "id": "richard-buckminster-fuller",
+  "name": "Richard Buckminster Fuller",
+  "given_name": "Richard Buckminster",
   "family_name": "Fuller",
-  "sort_key": "Fuller, R. Buckminster",
-  "alt_name": "Richard Buckminster Fuller",
+  "sort_key": "Fuller, Richard Buckminster",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -46548,26 +46423,23 @@
   "professions": [],
   "bio": null,
   "knows": [
-   "merce-cunningham",
-   "ray-johnson",
-   "gyorgy-kepes",
-   "josef-albers",
-   "marshall-mcluhan",
    "john-cage",
-   "elaine-de-kooning"
+   "elaine-de-kooning",
+   "merce-cunningham",
+   "gyorgy-kepes",
+   "ray-johnson",
+   "josef-albers",
+   "marshall-mcluhan"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4435,
    6003
   ],
-  "mediawiki_id": "a71fcb79f2dd55ace426e17fdcb909fa",
-  "created": "2018-03-27 00:01:39",
+  "mediawiki_id": "a57d78d7b94cef12e594ae47262e10fd",
+  "created": "2018-03-27 00:30:41",
   "modified": "2018-03-27 00:30:41",
-  "corrections": [
-   "Merged with Richard Buckminster Fuller: Same person: Wikidata Q102289"
-  ]
+  "corrections": []
  },
  {
   "id": "robert-fulton",
@@ -46866,10 +46738,10 @@
    "antoine-pevsner",
    "berthold-lubetkin",
    "lewis-mumford",
-   "nathan-altman",
    "olga-rozanova",
    "ben-nicholson",
-   "viking-eggeling"
+   "viking-eggeling",
+   "nathan-altman"
   ],
   "disambiguation": [],
   "sources": [
@@ -46891,7 +46763,7 @@
   ],
   "mediawiki_id": "2577",
   "created": "2010-05-21 13:34:12",
-  "modified": "2018-11-27 11:27:12",
+  "modified": "2026-11-09 13:04:01",
   "corrections": []
  },
  {
@@ -47376,7 +47248,7 @@
   ],
   "mediawiki_id": "1325",
   "created": "2007-12-08 01:52:34",
-  "modified": "2018-07-24 17:37:31",
+  "modified": "2026-12-15 09:47:49",
   "corrections": []
  },
  {
@@ -49571,7 +49443,7 @@
   ],
   "mediawiki_id": "2030",
   "created": "2007-12-03 12:24:19",
-  "modified": "2018-07-20 19:22:53",
+  "modified": "2026-12-15 09:48:15",
   "corrections": []
  },
  {
@@ -50921,7 +50793,6 @@
    "wilhelm-von-humboldt",
    "thomas-carlyle",
    "ludwig-van-beethoven",
-   "christoph-wilhelm-hufeland",
    "jan-ladislav-dussek",
    "fanny-mendelssohn",
    "novalis",
@@ -50934,7 +50805,8 @@
    "georg-forster",
    "friedrich-schiller",
    "friedrich-klopstock",
-   "ferdinand-hiller"
+   "ferdinand-hiller",
+   "christoph-wilhelm-hufeland"
   ],
   "disambiguation": [],
   "sources": [
@@ -51288,7 +51160,7 @@
   "given_name": "Natalia",
   "family_name": "Goncharova",
   "sort_key": "Goncharova, Natalia",
-  "alt_name": "Natalya Goncharova",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -51309,15 +51181,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5596,
-   4741
+   5596
   ],
   "mediawiki_id": "c5acbff53492f4480499f48d4665c8c0",
-  "created": "2018-03-27 00:04:56",
+  "created": "2018-03-27 00:19:31",
   "modified": "2018-03-27 00:19:31",
-  "corrections": [
-   "Merged with Natalya Goncharova: Same person: Wikidata Q232391"
-  ]
+  "corrections": []
  },
  {
   "id": "edmond-de-goncourt",
@@ -51678,10 +51547,10 @@
    "anton-chekhov",
    "ilya-repin",
    "mark-twain",
-   "konstantin-stanislavski",
    "jean-sibelius",
    "yevgeny-zamyatin",
-   "vsevolod-ivanov"
+   "vsevolod-ivanov",
+   "konstantin-stanislavski"
   ],
   "disambiguation": [],
   "sources": [
@@ -51707,7 +51576,7 @@
   ],
   "mediawiki_id": "2077",
   "created": "2018-06-15 20:19:23",
-  "modified": "2018-11-23 21:16:38",
+  "modified": "2026-11-10 17:08:03",
   "corrections": []
  },
  {
@@ -51871,7 +51740,7 @@
   "knows": [
    "johann-christoph-gottsched",
    "friedrich-melchior-grimm",
-   "sylvius-leopold-weiss"
+   "silvius-leopold-weiss"
   ],
   "disambiguation": [],
   "sources": [
@@ -51893,10 +51762,8 @@
   ],
   "mediawiki_id": "2527",
   "created": "2018-06-15 16:44:39",
-  "modified": "2018-11-16 18:42:56",
-  "corrections": [
-   "Dates were '1713 (Danzig, now Gdańsk, Poland) – 1870 (Leipzig, Germany)': Died 1762 not 1870"
-  ]
+  "modified": "2026-11-13 15:49:32",
+  "corrections": []
  },
  {
   "id": "john-gough",
@@ -53038,7 +52905,7 @@
   "bio": "Diderot described the work of Greuze — his favourite contemporary artist — as \"morality in paint\" (the friendship later crumbled.) Vigée-Le Brun studied under him, and made several copies of his work. He grumbled to Fragonard that fame and fortune had deserted him.",
   "knows": [
    "jean-honore-fragonard",
-   "elisabeth-louise-vigee-le-brun",
+   "elisabeth-vigee-le-brun",
    "denis-diderot"
   ],
   "disambiguation": [],
@@ -53389,7 +53256,7 @@
   "given_name": "Jacob",
   "family_name": "Grimm",
   "sort_key": "Grimm, Jacob",
-  "alt_name": "Jakob Grimm",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -53398,23 +53265,20 @@
   "bio": null,
   "knows": [
    "arthur-schopenhauer",
-   "august-von-platen",
-   "achim-von-arnim",
    "bettina-von-arnim",
-   "clemens-brentano"
+   "achim-von-arnim",
+   "clemens-brentano",
+   "august-von-platen"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5463,
-   5080
+   5463
   ],
   "mediawiki_id": "5db47a895f2a6d442f3f9d2175a95022",
-  "created": "2018-03-27 00:09:29",
+  "created": "2018-03-27 00:16:36",
   "modified": "2018-03-27 00:16:36",
-  "corrections": [
-   "Merged with Jakob Grimm: Same person: Wikidata Q6701"
-  ]
+  "corrections": []
  },
  {
   "id": "wilhelm-grimm",
@@ -53718,7 +53582,7 @@
    "jean-auguste-dominique-ingres",
    "eugene-delacroix",
    "thomas-couture",
-   "elisabeth-louise-vigee-le-brun"
+   "elisabeth-vigee-le-brun"
   ],
   "disambiguation": [],
   "sources": [
@@ -53732,7 +53596,7 @@
   ],
   "mediawiki_id": "2462",
   "created": "2009-09-14 20:03:31",
-  "modified": "2018-07-09 18:12:55",
+  "modified": "2026-11-09 17:17:44",
   "corrections": []
  },
  {
@@ -53839,7 +53703,7 @@
     "text": "Brief image-less biography from Wikipedia"
    },
    {
-    "url": "https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1223&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio",
+    "url": "https://www.tate.org.uk/art/artists/george-grosz-1223",
     "text": "Bio from the Tate, with image link"
    }
   ],
@@ -53848,7 +53712,7 @@
   ],
   "mediawiki_id": "1465",
   "created": "2007-12-03 15:49:12",
-  "modified": "2018-05-24 22:39:05",
+  "modified": "2026-12-15 10:09:50",
   "corrections": []
  },
  {
@@ -54077,7 +53941,7 @@
   "professions": [
    "poet"
   ],
-  "bio": "Miller suggested she move to New York (bedbugs and all). O'Hara was a particularly close and supportive friend among the poets of the so-called New York School; Schuyler, Ashbery and Koch were other friends on this scene. Both Schuyler and O'Hara had been met while she was writing for Art News. H. D. (Doolittle) became the subject of a much-praised biography, after they'd met at a party — Guest's husband however had known her much better. Frankenthaler, Hartigan and Brainard were all friends and collaborators (she was strongly drawn to Hartigan's painting). Riding commented on the sense of ease she created.",
+  "bio": "Miller suggested she move to New York (bedbugs and all). O'Hara was a particularly close and supportive friend among the poets of the so-called New York School; Schuyler, Ashbery and Koch were other friends on this scene. Both Schuyler and O'Hara had been met while she was writing for Art News. H. D. became the subject of a much-praised biography, after they'd met at a party — Guest's husband however had known her much better. Frankenthaler, Hartigan and Brainard were all friends and collaborators (she was strongly drawn to Hartigan's painting). Riding commented on the sense of ease she created.",
   "knows": [
    "grace-hartigan",
    "charles-bernstein",
@@ -54106,7 +53970,7 @@
   ],
   "mediawiki_id": "2046",
   "created": "2007-12-03 01:20:26",
-  "modified": "2018-07-10 15:49:03",
+  "modified": "2026-11-10 17:15:16",
   "corrections": []
  },
  {
@@ -54556,11 +54420,11 @@
    "william-s-burroughs",
    "paul-bowles",
    "allen-ginsberg",
-   "henri-chopin",
    "keith-haring",
    "mohamed-choukri",
    "gregory-corso",
-   "ornette-coleman"
+   "ornette-coleman",
+   "henri-chopin"
   ],
   "disambiguation": [],
   "sources": [
@@ -54578,7 +54442,7 @@
   ],
   "mediawiki_id": "2619",
   "created": "2010-10-07 14:42:23",
-  "modified": "2018-07-13 19:46:23",
+  "modified": "2026-11-13 15:26:00",
   "corrections": []
  },
  {
@@ -54695,6 +54559,38 @@
   "mediawiki_id": "9ec2e003353608d6a7661782a7e965b4",
   "created": "2018-03-27 00:10:16",
   "modified": "2018-03-27 00:10:16",
+  "corrections": []
+ },
+ {
+  "id": "h-d",
+  "name": "H. D.",
+  "given_name": null,
+  "family_name": null,
+  "sort_key": null,
+  "alt_name": null,
+  "status": "stub",
+  "dates_text": null,
+  "birth": null,
+  "death": null,
+  "professions": [],
+  "bio": null,
+  "knows": [
+   "denise-levertov",
+   "william-carlos-williams",
+   "ezra-pound",
+   "marianne-moore",
+   "robert-duncan",
+   "sigmund-freud",
+   "barbara-guest"
+  ],
+  "disambiguation": [],
+  "sources": [],
+  "wordpress_ids": [
+   6689
+  ],
+  "mediawiki_id": null,
+  "created": "2018-06-13 12:14:03",
+  "modified": "2018-06-13 12:14:03",
   "corrections": []
  },
  {
@@ -56075,11 +55971,38 @@
   "corrections": []
  },
  {
-  "id": "william-harvey",
-  "name": "William Harvey",
-  "given_name": "William",
-  "family_name": "Harvey",
-  "sort_key": "Harvey, William",
+  "id": "william-harvey-illustrator",
+  "name": "William Harvey, illustrator",
+  "given_name": "Harvey",
+  "family_name": "William",
+  "sort_key": "Harvey, Williamillustrator",
+  "alt_name": null,
+  "status": "stub",
+  "dates_text": null,
+  "birth": null,
+  "death": null,
+  "professions": [],
+  "bio": null,
+  "knows": [
+   "thomas-bewick",
+   "benjamin-haydon"
+  ],
+  "disambiguation": [],
+  "sources": [],
+  "wordpress_ids": [
+   7649
+  ],
+  "mediawiki_id": null,
+  "created": "2026-11-17 16:50:16",
+  "modified": "2026-11-17 17:21:03",
+  "corrections": []
+ },
+ {
+  "id": "william-harvey-physician",
+  "name": "William Harvey, physician",
+  "given_name": "Harvey",
+  "family_name": "William",
+  "sort_key": "Harvey, Williamphysician",
   "alt_name": null,
   "status": "stub",
   "dates_text": null,
@@ -56093,14 +56016,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5718
+   7646
   ],
-  "mediawiki_id": "3d468022693d042734e3e2a62eddd5fd",
-  "created": "2018-03-27 00:22:53",
-  "modified": "2018-03-27 00:22:53",
-  "corrections": [
-   "Removed the link between Thomas Bewick and William Harvey: Harvey the physician died a century before Bewick was born; Bewick's bio means Harvey the engraver"
-  ]
+  "mediawiki_id": null,
+  "created": "2026-11-17 16:46:59",
+  "modified": "2026-11-17 17:21:52",
+  "corrections": []
  },
  {
   "id": "johann-adolph-hasse",
@@ -56129,14 +56050,14 @@
    "johann-gottlieb-naumann",
    "farinelli",
    "carl-friedrich-abel",
-   "sylvius-leopold-weiss",
    "giovanni-battista-martini",
    "wolfgang-amadeus-mozart",
    "pietro-metastasio",
    "nicola-porpora",
    "johann-adam-hiller",
    "alessandro-scarlatti",
-   "quantz-johann-joachim"
+   "quantz-johann-joachim",
+   "silvius-leopold-weiss"
   ],
   "disambiguation": [],
   "sources": [
@@ -56158,7 +56079,7 @@
   ],
   "mediawiki_id": "2132",
   "created": "2008-04-24 00:49:48",
-  "modified": "2018-10-11 16:03:08",
+  "modified": "2026-11-13 15:19:30",
   "corrections": []
  },
  {
@@ -56539,7 +56460,6 @@
    "emanuel-aloys-forster",
    "jan-ladislav-dussek",
    "william-herschel",
-   "carl-philipp-emanuel-bach",
    "sigismund-von-neukomm",
    "anton-reicha",
    "christoph-willibald-von-gluck",
@@ -56557,7 +56477,8 @@
    "johann-nepomuk-hummel",
    "johann-georg-albrechtsberger",
    "antonio-salieri",
-   "joseph-weigl"
+   "joseph-weigl",
+   "carl-philipp-emanuel-bach"
   ],
   "disambiguation": [],
   "sources": [
@@ -56579,7 +56500,7 @@
   ],
   "mediawiki_id": "1468",
   "created": "2008-04-24 13:15:02",
-  "modified": "2018-11-01 16:02:27",
+  "modified": "2026-11-17 17:47:01",
   "corrections": []
  },
  {
@@ -56669,7 +56590,8 @@
    "john-constable",
    "edwin-landseer",
    "charles-lamb",
-   "henry-fuseli"
+   "henry-fuseli",
+   "william-harvey-illustrator"
   ],
   "disambiguation": [],
   "sources": [
@@ -56678,7 +56600,7 @@
     "text": "Wikipedia's rather long-winded bio"
    },
    {
-    "url": "https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=243&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio",
+    "url": "https://www.tate.org.uk/art/artists/benjamin-robert-haydon-243",
     "text": "Useful one from the Tate"
    }
   ],
@@ -56687,7 +56609,7 @@
   ],
   "mediawiki_id": "1470",
   "created": "2007-12-03 01:25:17",
-  "modified": "2018-07-12 18:14:27",
+  "modified": "2026-12-15 10:08:56",
   "corrections": []
  },
  {
@@ -56880,9 +56802,9 @@
    "gary-snyder",
    "paul-muldoon",
    "les-murray",
-   "wislawa-szymborska",
    "elizabeth-bishop",
-   "brian-friel"
+   "brian-friel",
+   "wislawa-szymborska"
   ],
   "disambiguation": [],
   "sources": [
@@ -56908,7 +56830,7 @@
   ],
   "mediawiki_id": "2658",
   "created": "2018-05-28 23:55:05",
-  "modified": "2018-12-20 20:08:50",
+  "modified": "2026-11-13 15:09:39",
   "corrections": []
  },
  {
@@ -57567,12 +57489,12 @@
    "george-stokes",
    "alfred-stieglitz",
    "adolf-menzel",
-   "albert-michelson",
    "arthur-konig",
-   "ernst-wilhelm-von-brucke",
    "eugenio-beltrami",
    "heinrich-rose",
-   "johannes-peter-muller"
+   "johannes-peter-muller",
+   "ernst-wilhelm-von-brucke",
+   "albert-michelson"
   ],
   "disambiguation": [],
   "sources": [
@@ -57590,7 +57512,7 @@
   ],
   "mediawiki_id": "2386",
   "created": "2009-05-06 17:05:37",
-  "modified": "2018-09-20 15:31:46",
+  "modified": "2026-11-12 17:51:26",
   "corrections": []
  },
  {
@@ -58245,9 +58167,9 @@
    "friedrich-schiller",
    "friedrich-klopstock",
    "denis-diderot",
-   "christoph-wilhelm-hufeland",
    "johann-georg-hamann",
-   "immanuel-kant"
+   "immanuel-kant",
+   "christoph-wilhelm-hufeland"
   ],
   "disambiguation": [],
   "sources": [
@@ -58623,7 +58545,7 @@
    "adam-sedgwick",
    "georges-cuvier",
    "johann-heinrich-von-madler",
-   "elisabeth-louise-vigee-le-brun",
+   "elisabeth-vigee-le-brun",
    "pierre-simon-laplace",
    "michael-faraday",
    "jean-baptiste-biot",
@@ -59293,13 +59215,12 @@
    "postal reformer",
    "educationalist"
   ],
-  "bio": "Hill gave the world a modern postal system. His friends Priestley, Paine and Price helped inspire his radical educational ideas. He was persuaded by Bentham to move his school to London – de Quincey visited it. He joined Mill and Playfair in discussing economics, and declined Owen's offer of involvement in living communally. An analysis of postal costs by Babbage (whose sons attended Hill's school) probably informed his ideas, which Martineau supported tirelessly. He met Turner socially, visited Edgeworth in Ireland, knew Leigh Hunt, Roget, Airy, Lyell and Wheatstone, and found Trollope a challenging colleague.",
+  "bio": "Hill gave the world a modern postal system, and as a radical educationalist, was inspired by the ideas of his father's friends Joseph Priestley, Thomas Paine and Richard Price. Bentham persuaded him to move his school to London – de Quincey visited it. Hill joined Mill and Playfair in discussing economics, but declined Owen's offer of living communally. An analysis of postal costs by Babbage (whose sons attended Hill's school) probably informed his ideas, which Martineau supported tirelessly. He met Turner socially, visited Edgeworth in Ireland, knew Leigh Hunt, Roget, Airy, Lyell and Wheatstone, and found Trollope a challenging colleague.",
   "knows": [
    "maria-edgeworth",
    "j-m-w-turner",
    "george-airy",
    "john-herschel",
-   "thomas-paine",
    "john-stuart-mill",
    "charles-lyell",
    "charles-babbage",
@@ -59307,7 +59228,6 @@
    "thomas-de-quincey",
    "peter-mark-roget",
    "james-leigh-hunt",
-   "joseph-priestley",
    "jeremy-bentham",
    "charles-wheatstone",
    "anthony-trollope",
@@ -59334,10 +59254,8 @@
   ],
   "mediawiki_id": "2545",
   "created": "2010-02-24 19:52:27",
-  "modified": "2018-12-15 19:12:57",
-  "corrections": [
-   "Removed the link between Rowland Hill and Richard Price: Price died in 1791, four years before Hill was born. Hill's bio names Priestley, Paine and Price as his friends: probably his father's"
-  ]
+  "modified": "2026-11-20 17:06:54",
+  "corrections": []
  },
  {
   "id": "ferdinand-hiller",
@@ -59828,7 +59746,7 @@
   ],
   "mediawiki_id": "1479",
   "created": "2007-12-03 16:37:48",
-  "modified": "2018-09-18 15:10:29",
+  "modified": "2026-12-15 09:48:53",
   "corrections": []
  },
  {
@@ -60709,7 +60627,7 @@
   "professions": [
    "botanist"
   ],
-  "bio": "William Hooker was his father (and predecessor at Kew), Henslow his father-in-law. He went on Ross's Antarctic expedition, and catalogued plants from the Galápagos Islands for his hero Darwin, becoming his lifelong best friend and confidant, later advising him on the most diplomatic way to present his theory of natural selection and establish his primacy over Wallace. Huxley (another close friend of Hooker's ) was, with him, Darwin's strongest supporter. Fitch illustrated his work (until a dispute over pay ended the relationship), while Gray (a professional colleague) and Galton were both close friends.",
+  "bio": "William Hooker was his father (and predecessor at Kew), Henslow his father-in-law. He went on Ross's Antarctic expedition, and catalogued plants from the Galápagos Islands for his hero Darwin, becoming his lifelong best friend and confidant, later advising him on the most diplomatic way to present his theory of natural selection and establish his primacy over Wallace. Huxley (another close friend of Hooker's) was, with him, Darwin's strongest supporter. Fitch illustrated his work (until a dispute over pay ended the relationship), while Gray (a professional colleague) and Galton were both close friends.",
   "knows": [
    "john-tyndall",
    "edward-frankland",
@@ -60752,7 +60670,7 @@
   ],
   "mediawiki_id": "2262",
   "created": "2008-12-18 15:07:04",
-  "modified": "2018-11-01 15:52:08",
+  "modified": "2026-10-28 16:10:01",
   "corrections": []
  },
  {
@@ -61347,32 +61265,37 @@
   "name": "Christoph Wilhelm Hufeland",
   "given_name": "Christoph Wilhelm",
   "family_name": "Hufeland",
-  "sort_key": "Hufeland, Christoph Wilhelm",
+  "sort_key": "Hufeland, Christophwilhelm",
   "alt_name": "Christoph Wilhelm Friedrich Hufeland",
   "status": "stub",
-  "dates_text": null,
-  "birth": null,
-  "death": null,
-  "professions": [],
+  "dates_text": "1762 (Langensalza, Germany) - 1836 (Berlin)",
+  "birth": {
+   "year": 1762,
+   "place": "Langensalza, Germany"
+  },
+  "death": {
+   "year": 1836,
+   "place": "Berlin"
+  },
+  "professions": [
+   "physician"
+  ],
   "bio": null,
   "knows": [
-   "johann-gottfried-herder",
+   "christoph-martin-wieland",
    "johann-wolfgang-von-goethe",
    "friedrich-schiller",
-   "christoph-martin-wieland"
+   "johann-gottfried-herder"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5459,
-   5434
+   7655
   ],
-  "mediawiki_id": "47804befb2fb063c130b5e93b1ef93e6",
-  "created": "2018-03-27 00:15:46",
-  "modified": "2018-03-27 00:16:29",
-  "corrections": [
-   "Merged with Christoph Wilhelm Friedrich Hufeland: Same person: Wikidata Q32257"
-  ]
+  "mediawiki_id": null,
+  "created": "2026-11-19 16:59:40",
+  "modified": "2026-11-19 16:59:40",
+  "corrections": []
  },
  {
   "id": "langston-hughes",
@@ -64120,9 +64043,7 @@
   "mediawiki_id": "2392",
   "created": "2009-05-12 19:00:12",
   "modified": "2018-07-14 11:24:36",
-  "corrections": [
-   "Removed the link between Roger Joseph Boscovich and Carl Jacobi: Boscovich died in 1787; Carl Jacobi was born in 1804. Perhaps Friedrich Heinrich Jacobi (1743–1819), who is in WKW: for Nat to decide"
-  ]
+  "corrections": []
  },
  {
   "id": "friedrich-heinrich-jacobi",
@@ -64586,7 +64507,6 @@
    "john-dewey",
    "oliver-wendell-holmes",
    "charles-sanders-peirce",
-   "carl-jung",
    "sigmund-freud",
    "louis-agassiz",
    "h-g-wells",
@@ -64601,7 +64521,8 @@
    "james-george-frazer",
    "jean-charcot",
    "josiah-royce",
-   "w-e-b-du-bois"
+   "w-e-b-du-bois",
+   "carl-jung"
   ],
   "disambiguation": [],
   "sources": [
@@ -64623,7 +64544,7 @@
   ],
   "mediawiki_id": "2218",
   "created": "2008-10-31 16:15:35",
-  "modified": "2019-01-06 15:34:12",
+  "modified": "2026-11-12 17:00:18",
   "corrections": []
  },
  {
@@ -66328,7 +66249,6 @@
    "christo",
    "diane-di-prima",
    "roy-lichtenstein",
-   "r-buckminster-fuller",
    "judith-malina",
    "marianne-moore",
    "nam-june-paik",
@@ -66355,7 +66275,8 @@
    "cy-twombly",
    "james-rosenquist",
    "joseph-cornell",
-   "vito-acconci"
+   "vito-acconci",
+   "richard-buckminster-fuller"
   ],
   "disambiguation": [],
   "sources": [
@@ -66377,7 +66298,7 @@
   ],
   "mediawiki_id": "2604",
   "created": "2010-07-25 21:23:26",
-  "modified": "2018-12-07 20:07:06",
+  "modified": "2026-11-12 14:41:41",
   "corrections": []
  },
  {
@@ -66497,7 +66418,7 @@
   "given_name": "Niccolò",
   "family_name": "Jommelli",
   "sort_key": "Jommelli, Niccolò",
-  "alt_name": "Niccolò Jomelli",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -66511,15 +66432,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5464,
-   5471
+   5464
   ],
   "mediawiki_id": "38da77d75d8178516c05c4c8aba97745",
   "created": "2018-03-27 00:16:38",
-  "modified": "2018-03-27 00:16:48",
-  "corrections": [
-   "Merged with Niccolò Jomelli: Same person: Wikidata Q312891"
-  ]
+  "modified": "2018-03-27 00:16:38",
+  "corrections": []
  },
  {
   "id": "joan-jonas",
@@ -66885,10 +66803,8 @@
   ],
   "mediawiki_id": "2199",
   "created": "2008-09-09 15:50:53",
-  "modified": "2018-10-10 20:44:43",
-  "corrections": [
-   "Dates were '1819 (Lattrop, Netherlands) – 1981 (La Côte-Saint-André, France)': Died 1891 not 1981"
-  ]
+  "modified": "2026-11-13 15:51:43",
+  "corrections": []
  },
  {
   "id": "jorge-amado",
@@ -67272,7 +67188,7 @@
   "given_name": "Carl",
   "family_name": "Jung",
   "sort_key": "Jung, Carl",
-  "alt_name": "Carl Gustav Jung;C. G. Jung",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -67283,24 +67199,19 @@
    "james-joyce",
    "sigmund-freud",
    "herbert-read",
+   "h-g-wells",
    "william-james",
-   "wilfred-bion",
-   "h-g-wells"
+   "wilfred-bion"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5620,
-   4640,
-   6040
+   5620
   ],
   "mediawiki_id": "83e503c77dd215d548f6caa67ba9e01b",
-  "created": "2018-03-27 00:03:50",
-  "modified": "2018-03-27 00:32:31",
-  "corrections": [
-   "Merged with C. G. Jung: Same person: Wikidata Q41532",
-   "Merged with Carl Gustav Jung: Same person: Wikidata Q41532"
-  ]
+  "created": "2018-03-27 00:20:08",
+  "modified": "2018-03-27 00:20:08",
+  "corrections": []
  },
  {
   "id": "franz-jung",
@@ -67358,6 +67269,74 @@
   "corrections": []
  },
  {
+  "id": "adrien-henri-de-jussieu",
+  "name": "Adrien-Henri de Jussieu",
+  "given_name": "Adrien-Henri de",
+  "family_name": "Jussieu",
+  "sort_key": "Jussieu, Adrienhenride",
+  "alt_name": null,
+  "status": "stub",
+  "dates_text": "1797 (Paris) - 1853",
+  "birth": {
+   "year": 1797,
+   "place": "Paris"
+  },
+  "death": {
+   "year": 1853
+  },
+  "professions": [
+   "botanist"
+  ],
+  "bio": null,
+  "knows": [
+   "antoine-laurent-de-jussieu"
+  ],
+  "disambiguation": [],
+  "sources": [],
+  "wordpress_ids": [
+   7659
+  ],
+  "mediawiki_id": null,
+  "created": "2026-11-20 15:49:33",
+  "modified": "2026-11-20 15:52:28",
+  "corrections": []
+ },
+ {
+  "id": "antoine-de-jussieu",
+  "name": "Antoine de Jussieu",
+  "given_name": "Antoine de",
+  "family_name": "Jussieu",
+  "sort_key": "Jussieu, Antoinede",
+  "alt_name": null,
+  "status": "stub",
+  "dates_text": "1686 - 1758",
+  "birth": {
+   "year": 1686
+  },
+  "death": {
+   "year": 1758
+  },
+  "professions": [
+   "physician",
+   "botanist"
+  ],
+  "bio": null,
+  "knows": [
+   "pierre-magnol",
+   "bernard-de-jussieu",
+   "hans-sloane"
+  ],
+  "disambiguation": [],
+  "sources": [],
+  "wordpress_ids": [
+   7663
+  ],
+  "mediawiki_id": null,
+  "created": "2026-11-20 16:04:16",
+  "modified": "2026-11-20 16:11:07",
+  "corrections": []
+ },
+ {
   "id": "antoine-laurent-de-jussieu",
   "name": "Antoine Laurent de Jussieu",
   "given_name": "Antoine Laurent de",
@@ -67377,7 +67356,7 @@
   "professions": [
    "botanist"
   ],
-  "bio": "Much of Jussieu's classification of flowering plants is still in use. Bernard de Jussieu was an uncle and an important influence. Jussieu was godfather to one of Lamarck's sons; Lamarck and Fourcroy were colleagues of Jussieu at the Jardin des Plantes, while Berthollet and Fourcroy were with Jussieu fellow-members of a project led by Lavoisier to better understand the role of vegetation in the natural cycle. Hooker and Owen were met on visits to England. De Candolle was an early supporter of Jussieu's system, Banks and Ampère correspondents, and Bonpland a student then friend.",
+  "bio": "Much of Jussieu's classification of flowering plants is still in use. Bernard de Jussieu was an uncle and an important influence and Adrien-Henri de Jussieu his son. Jussieu was godfather to one of Lamarck's sons; Lamarck and Fourcroy were colleagues of Jussieu at the Jardin des Plantes, while Berthollet and Fourcroy were with Jussieu fellow-members of a project led by Lavoisier to better understand the role of vegetation in the natural cycle. Hooker and Owen were met on visits to England. De Candolle was an early supporter of Jussieu's system, Banks and Ampère correspondents, and Bonpland a student then friend.",
   "knows": [
    "aime-bonpland",
    "bernard-germain-de-lacepede",
@@ -67390,7 +67369,8 @@
    "joseph-banks",
    "richard-owen",
    "william-hooker",
-   "claude-louis-berthollet"
+   "claude-louis-berthollet",
+   "adrien-henri-de-jussieu"
   ],
   "disambiguation": [],
   "sources": [
@@ -67408,10 +67388,8 @@
   ],
   "mediawiki_id": "2422",
   "created": "2009-06-19 20:32:25",
-  "modified": "2018-07-09 17:16:22",
-  "corrections": [
-   "Removed the link between Pierre Magnol and Antoine Laurent de Jussieu: Magnol died in 1715; Antoine-Laurent de Jussieu was born in 1748"
-  ]
+  "modified": "2026-11-20 15:56:12",
+  "corrections": []
  },
  {
   "id": "bernard-de-jussieu",
@@ -67444,7 +67422,8 @@
    "antoine-laurent-de-jussieu",
    "hans-sloane",
    "henri-louis-duhamel-du-monceau",
-   "pierre-nicolas-d-incarville"
+   "pierre-nicolas-d-incarville",
+   "antoine-de-jussieu"
   ],
   "disambiguation": [
    "antoine-laurent-de-jussieu"
@@ -67727,12 +67706,12 @@
    "marianne-brandt",
    "marsden-hartley",
    "mikhail-larionov",
-   "natalia-goncharova",
    "varvara-stepanova",
    "vladimir-tatlin",
    "arnold-schoenberg",
    "leonide-massine",
-   "alexandra-exter"
+   "alexandra-exter",
+   "natalia-goncharova"
   ],
   "disambiguation": [],
   "sources": [
@@ -67754,7 +67733,7 @@
   ],
   "mediawiki_id": "2578",
   "created": "2010-06-01 12:35:48",
-  "modified": "2019-01-01 12:07:48",
+  "modified": "2026-11-12 14:56:41",
   "corrections": []
  },
  {
@@ -68245,7 +68224,7 @@
   "bio": "Her adult life reads Italy, London, Italy, her father in attendance until she was over 40. She painted Garrick, Winckelmann (who taught her about ancient art, and was introduced by Mengs) and West (future founding member of London's Royal Academy) during her first Italian stay. In London, Fuseli purportedly proposed to her, and Reynolds helped her out of a dodgy marriage. In Rome, Herder became infatuated, and Goethe rejected her portrait of him as effeminate. Her old friend Canova directed her funeral. Vigée-Le Brun was not electrified by her, but they went to the opera in Rome, and burst out laughing.",
   "knows": [
    "robert-adam",
-   "elisabeth-louise-vigee-le-brun",
+   "elisabeth-vigee-le-brun",
    "johann-gottfried-herder",
    "joshua-reynolds",
    "johann-wolfgang-von-goethe",
@@ -68790,7 +68769,6 @@
    "piet-mondrian",
    "marshall-mcluhan",
    "hans-hofmann",
-   "r-buckminster-fuller",
    "isamu-noguchi",
    "jonas-salk",
    "norbert-wiener",
@@ -68825,7 +68803,8 @@
    "rudolf-arnheim",
    "saul-bass",
    "tony-smith",
-   "zoltan-kodaly"
+   "zoltan-kodaly",
+   "richard-buckminster-fuller"
   ],
   "disambiguation": [],
   "sources": [
@@ -68847,7 +68826,7 @@
   ],
   "mediawiki_id": "2590",
   "created": "2010-07-05 13:52:06",
-  "modified": "2018-09-18 14:59:34",
+  "modified": "2026-11-12 14:39:55",
   "corrections": []
  },
  {
@@ -69258,8 +69237,8 @@
    "robert-ridgway",
    "louis-agassiz",
    "albert-bierstadt",
-   "carleton-watkins",
-   "james-dwight-dana"
+   "james-dwight-dana",
+   "carleton-watkins"
   ],
   "disambiguation": [],
   "sources": [
@@ -69281,7 +69260,7 @@
   ],
   "mediawiki_id": "2277",
   "created": "2009-01-03 16:13:04",
-  "modified": "2018-07-19 12:24:23",
+  "modified": "2026-11-13 15:14:11",
   "corrections": []
  },
  {
@@ -71493,7 +71472,7 @@
   "given_name": "Aleksei",
   "family_name": "Kruchenykh",
   "sort_key": "Kruchenykh, Aleksei",
-  "alt_name": "Aleksei Yeliseyevich Kruchonykh;Alexei Kruchenykh",
+  "alt_name": "Aleksei Yeliseyevich Kruchonykh",
   "status": "stub",
   "dates_text": "1886 (Olevka) - 1968 (Moscow)",
   "birth": {
@@ -71515,15 +71494,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   6356,
-   6093
+   6356
   ],
-  "mediawiki_id": "34ba50ebf91002ea6637554c6ca3ed63",
-  "created": "2018-03-27 00:34:17",
+  "mediawiki_id": null,
+  "created": "2018-05-28 08:19:19",
   "modified": "2018-05-28 08:19:19",
-  "corrections": [
-   "Merged with Alexei Kruchenykh: Same person: Wikidata Q721962"
-  ]
+  "corrections": []
  },
  {
   "id": "germaine-krull",
@@ -72072,7 +72048,7 @@
   ],
   "mediawiki_id": "2533",
   "created": "2010-01-21 17:27:13",
-  "modified": "2018-07-13 13:28:48",
+  "modified": "2026-12-15 09:49:26",
   "corrections": []
  },
  {
@@ -75769,6 +75745,10 @@
    {
     "url": "https://www.poets.org/poetsorg/poet/denise-levertov",
     "text": "More from Poets.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Denise_Levertov",
+    "text": "Longish Wikipedia biography"
    }
   ],
   "wordpress_ids": [
@@ -75776,7 +75756,7 @@
   ],
   "mediawiki_id": "2698",
   "created": "2018-06-08 16:13:57",
-  "modified": "2018-07-20 17:40:55",
+  "modified": "2026-12-15 09:52:53",
   "corrections": []
  },
  {
@@ -76266,7 +76246,7 @@
   "given_name": "Anders Johan",
   "family_name": "Lexell",
   "sort_key": "Lexell, Andersjohan",
-  "alt_name": "Andrei Ivanovich Leksel;Anders Johan Leksel;Anders Lexell",
+  "alt_name": "Andrei Ivanovich Leksel;Anders Johan Leksel",
   "status": "bio",
   "dates_text": "1740 (Åbo, Sweden, now Turku, Finland) – 1784 (St Petersburg)",
   "birth": {
@@ -76298,15 +76278,12 @@
    }
   ],
   "wordpress_ids": [
-   3794,
-   4917
+   3794
   ],
   "mediawiki_id": "2503",
   "created": "2009-11-25 20:50:16",
   "modified": "2018-07-09 11:32:40",
-  "corrections": [
-   "Merged with Anders Lexell: Same person: Wikidata Q447071"
-  ]
+  "corrections": []
  },
  {
   "id": "stanislaw-lesniewski",
@@ -76850,12 +76827,12 @@
    "erasmus-darwin",
    "joseph-banks",
    "hans-sloane",
-   "anders-johan-lexell",
    "johann-amman",
    "johann-georg-gmelin",
    "peter-artedi",
    "peter-simon-pallas",
    "philip-miller",
+   "anders-johan-lexell",
    "anders-celsius"
   ],
   "disambiguation": [],
@@ -76874,7 +76851,7 @@
   ],
   "mediawiki_id": "2518",
   "created": "2010-01-02 22:10:16",
-  "modified": "2018-07-14 11:31:37",
+  "modified": "2026-11-12 17:33:52",
   "corrections": []
  },
  {
@@ -77445,7 +77422,7 @@
   "given_name": "Pietro",
   "family_name": "Locatelli",
   "sort_key": "Locatelli, Pietro",
-  "alt_name": "Pietro Antonio Locatelli",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -77459,15 +77436,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5448,
-   5472
+   5448
   ],
   "mediawiki_id": "8988b35e2de5e177ca5f66650d3765b3",
   "created": "2018-03-27 00:16:08",
-  "modified": "2018-03-27 00:16:48",
-  "corrections": [
-   "Merged with Pietro Antonio Locatelli: Same person: Wikidata Q124772"
-  ]
+  "modified": "2018-03-27 00:16:08",
+  "corrections": []
  },
  {
   "id": "john-locke",
@@ -78504,6 +78478,32 @@
   "corrections": []
  },
  {
+  "id": "lucio-fontana",
+  "name": "Lucio Fontana",
+  "given_name": "Lucio",
+  "family_name": "Fontana",
+  "sort_key": null,
+  "alt_name": null,
+  "status": "stub",
+  "dates_text": null,
+  "birth": null,
+  "death": null,
+  "professions": [],
+  "bio": null,
+  "knows": [
+   "christo"
+  ],
+  "disambiguation": [],
+  "sources": [],
+  "wordpress_ids": [
+   7631
+  ],
+  "mediawiki_id": null,
+  "created": "2026-12-15 09:46:12",
+  "modified": "2026-12-15 09:46:12",
+  "corrections": []
+ },
+ {
   "id": "ludwig-von-bertalanffy",
   "name": "Ludwig von Bertalanffy",
   "given_name": null,
@@ -79115,7 +79115,7 @@
   "given_name": "Thomas Babington",
   "family_name": "Macaulay",
   "sort_key": "Macaulay, Thomas Babington",
-  "alt_name": "Thomas Babbington Macaulay",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -79130,15 +79130,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5052,
-   4970
+   5052
   ],
   "mediawiki_id": "40487a285b6bdd6271bd63e20e5e400c",
-  "created": "2018-03-27 00:07:50",
+  "created": "2018-03-27 00:08:58",
   "modified": "2018-03-27 00:08:58",
-  "corrections": [
-   "Merged with Thomas Babbington Macaulay: Same person: Wikidata Q315989"
-  ]
+  "corrections": []
  },
  {
   "id": "hugh-macdiarmid",
@@ -80074,10 +80071,7 @@
   "mediawiki_id": "2760",
   "created": "2018-06-01 21:30:44",
   "modified": "2018-12-06 18:37:29",
-  "corrections": [
-   "Removed the link between Pierre Magnol and Antoine Laurent de Jussieu: Magnol died in 1715; Antoine-Laurent de Jussieu was born in 1748",
-   "Linked Pierre Magnol and Antoine de Jussieu: Magnol's bio: 'Magnol's best-known students were Tournefort and Jussieu'"
-  ]
+  "corrections": []
  },
  {
   "id": "gustav-magnus",
@@ -80870,13 +80864,13 @@
    "marina-tsvetaeva",
    "boris-pasternak",
    "nikolai-gumilyov",
-   "alexander-blok",
    "vladimir-mayakovsky",
    "andrei-bely",
    "isaac-babel",
    "ilya-ehrenburg",
    "nadezhda-mandelstam",
-   "alexandra-exter"
+   "alexandra-exter",
+   "alexander-blok"
   ],
   "disambiguation": [],
   "sources": [
@@ -80898,7 +80892,7 @@
   ],
   "mediawiki_id": "2071",
   "created": "2008-02-12 20:52:34",
-  "modified": "2018-11-28 11:48:24",
+  "modified": "2026-11-09 16:18:15",
   "corrections": []
  },
  {
@@ -81797,15 +81791,15 @@
    "carlo-carra",
    "luigi-russolo",
    "mina-loy",
-   "natalia-goncharova",
    "umberto-boccioni",
    "vsevolod-meyerhold",
    "alfred-doblin",
    "tristan-tzara",
    "ezra-pound",
-   "aleksei-kruchenykh",
    "antonio-sant-elia",
-   "alexandra-exter"
+   "alexandra-exter",
+   "natalia-goncharova",
+   "aleksei-kruchenykh"
   ],
   "disambiguation": [],
   "sources": [
@@ -81831,7 +81825,7 @@
   ],
   "mediawiki_id": "1739",
   "created": "2007-12-03 14:26:17",
-  "modified": "2018-07-26 20:48:54",
+  "modified": "2026-11-12 17:07:36",
   "corrections": []
  },
  {
@@ -82343,12 +82337,12 @@
    "johann-gottlieb-naumann",
    "josef-myslivecek",
    "maksym-berezovsky",
-   "niccolo-jommelli",
-   "pietro-locatelli",
    "johann-adolph-hasse",
    "charles-burney",
    "leopold-mozart",
-   "christoph-willibald-von-gluck"
+   "christoph-willibald-von-gluck",
+   "niccolo-jommelli",
+   "pietro-locatelli"
   ],
   "disambiguation": [],
   "sources": [
@@ -82366,7 +82360,7 @@
   ],
   "mediawiki_id": "2133",
   "created": "2008-04-24 11:51:18",
-  "modified": "2018-09-16 18:22:17",
+  "modified": "2026-11-12 17:39:20",
   "corrections": []
  },
  {
@@ -82391,7 +82385,7 @@
   ],
   "bio": "Martín y Soler was taught by Martini. Da Ponte collaborated with him in Vienna, and again — after having to flee Vienna on 24 hours' notice — in London. He knew Haydn, Salieri, Mozart and Kelly from his time as one of three court composers in Vienna.",
   "knows": [
-   "elisabeth-louise-vigee-le-brun",
+   "elisabeth-vigee-le-brun",
    "joseph-haydn",
    "giovanni-battista-martini",
    "wolfgang-amadeus-mozart",
@@ -82470,10 +82464,8 @@
   ],
   "mediawiki_id": "2250",
   "created": "2008-12-12 21:28:40",
-  "modified": "2018-07-14 11:16:53",
-  "corrections": [
-   "Dates were '1814 (Erlangen, Germany) – 1868 (Munich)': Born 1794 not 1814"
-  ]
+  "modified": "2026-11-13 15:55:37",
+  "corrections": []
  },
  {
   "id": "martin-van-marum",
@@ -82757,9 +82749,7 @@
   "mediawiki_id": "b90cd6d93acff49c91fe07c572171d34",
   "created": "2018-03-27 00:35:13",
   "modified": "2018-03-27 00:35:13",
-  "corrections": [
-   "Removed the link between Fanny Mendelssohn and Jules Massenet: Fanny Mendelssohn's bio says she met Massenet in Italy (1839–40), but he was born in 1842"
-  ]
+  "corrections": []
  },
  {
   "id": "leonide-massine",
@@ -84416,11 +84406,11 @@
    "i-a-richards",
    "woody-allen",
    "wyndham-lewis",
-   "r-buckminster-fuller",
    "margaret-atwood",
    "robertson-davies",
    "karel-appel",
-   "pierre-teilhard-de-chardin"
+   "pierre-teilhard-de-chardin",
+   "richard-buckminster-fuller"
   ],
   "disambiguation": [],
   "sources": [
@@ -84442,7 +84432,7 @@
   ],
   "mediawiki_id": "2733",
   "created": "2018-06-15 17:25:56",
-  "modified": "2018-11-21 20:20:31",
+  "modified": "2026-11-12 14:54:15",
   "corrections": []
  },
  {
@@ -85088,7 +85078,7 @@
   "given_name": "Fanny",
   "family_name": "Mendelssohn",
   "sort_key": "Mendelssohn, Fanny",
-  "alt_name": "Fanny Mendelson;Fanny Mendelsohn",
+  "alt_name": "Fanny Mendelson;Fanny Mendelsohn;Fanny Hensel",
   "status": "bio",
   "dates_text": "1805 (Hamburg, Germany) – 1847 (Berlin)",
   "birth": {
@@ -85102,7 +85092,7 @@
   "professions": [
    "composer"
   ],
-  "bio": "Her younger brother Felix had a close if not fully supportive relationship with her, thought her a better pianist, but overshadowed her. She met Berlioz, Massenet, Ingres and Gounod in Italy: Ingres played violin with her, while Gounod urged her to publish under her own name (he mentioned the fire in her eyes and her extraordinary energy). Hegel, the Humboldts, Liszt, Clara Schumann, Arnim and Paganini all attended her famous 'Sonntagsmusiken'. She expressed contempt for Heine as a person, while setting his poetry to music. Goethe, impressed by her songs, wrote a poem for her when she was 15.",
+  "bio": "Her younger brother Felix had a close if not fully supportive relationship with her, thought her a better pianist, but overshadowed her. She met Berlioz, Ingres and Gounod in Italy: Ingres played violin with her, while Gounod urged her to publish under her own name (he mentioned the fire in her eyes and her extraordinary energy). Hegel, the Humboldts, Liszt, Clara Schumann, Arnim and Paganini all attended her famous 'Sonntagsmusiken'. She expressed contempt for Heine as a person, while setting his poetry to music. Goethe, impressed by her songs, wrote a poem for her when she was 15.",
   "knows": [
    "bettina-von-arnim",
    "clemens-brentano",
@@ -85147,10 +85137,8 @@
   ],
   "mediawiki_id": "2120",
   "created": "2018-06-09 17:15:00",
-  "modified": "2018-07-24 17:45:04",
-  "corrections": [
-   "Removed the link between Fanny Mendelssohn and Jules Massenet: Fanny Mendelssohn's bio says she met Massenet in Italy (1839–40), but he was born in 1842"
-  ]
+  "modified": "2026-11-20 17:53:26",
+  "corrections": []
  },
  {
   "id": "felix-mendelssohn",
@@ -86268,7 +86256,7 @@
   "given_name": "Albert",
   "family_name": "Michelson",
   "sort_key": "Michelson, Albert",
-  "alt_name": "Albert Abraham Michelson",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -86282,15 +86270,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5024,
-   5175
+   5024
   ],
   "mediawiki_id": "6df95dfc23a72e8bd04c543d6a803457",
   "created": "2018-03-27 00:08:34",
-  "modified": "2018-03-27 00:10:58",
-  "corrections": [
-   "Merged with Albert Abraham Michelson: Same person: Wikidata Q127234"
-  ]
+  "modified": "2018-03-27 00:08:34",
+  "corrections": []
  },
  {
   "id": "mick-jones",
@@ -87888,7 +87873,7 @@
   "given_name": "Amedeo",
   "family_name": "Modigliani",
   "sort_key": "Modigliani, Amedeo",
-  "alt_name": "Amadeo Modigliani",
+  "alt_name": null,
   "status": "bio",
   "dates_text": "1884 (Livorno, Italy) – 1920 (Paris)",
   "birth": {
@@ -87952,15 +87937,12 @@
    }
   ],
   "wordpress_ids": [
-   3898,
-   6075
+   3898
   ],
   "mediawiki_id": "1685",
   "created": "2007-12-02 21:32:08",
   "modified": "2018-07-09 11:06:54",
-  "corrections": [
-   "Merged with Amadeo Modigliani: Same person: Wikidata Q120993"
-  ]
+  "corrections": []
  },
  {
   "id": "tina-modotti",
@@ -90570,11 +90552,9 @@
    6415
   ],
   "mediawiki_id": null,
-  "created": "2018-05-28 23:48:12",
-  "modified": "2018-05-28 23:48:12",
-  "corrections": [
-   "Dates were '1952': Born 1951 not 1952"
-  ]
+  "created": "2026-11-13 15:59:57",
+  "modified": "2026-11-13 15:59:57",
+  "corrections": []
  },
  {
   "id": "gerhard-friedrich-muller",
@@ -91244,36 +91224,6 @@
   "given_name": "Pierre",
   "family_name": "Méchain",
   "sort_key": "Méchain, Pierre",
-  "alt_name": "Pierre Francois-André Méchain",
-  "status": "stub",
-  "dates_text": null,
-  "birth": null,
-  "death": null,
-  "professions": [],
-  "bio": null,
-  "knows": [
-   "jerome-lalande",
-   "jean-baptiste-delambre"
-  ],
-  "disambiguation": [],
-  "sources": [],
-  "wordpress_ids": [
-   4933,
-   5224
-  ],
-  "mediawiki_id": "d0ec42d1cef574183742a50f5dcd8334",
-  "created": "2018-03-27 00:07:19",
-  "modified": "2018-03-27 00:11:43",
-  "corrections": [
-   "Merged with Pierre Francois-André Méchain: Same person: Wikidata Q311022"
-  ]
- },
- {
-  "id": "pierre-andre-mechain",
-  "name": "Pierre-André Méchain",
-  "given_name": "Pierre-André",
-  "family_name": "Méchain",
-  "sort_key": "Méchain, Pierre-André",
   "alt_name": null,
   "status": "stub",
   "dates_text": null,
@@ -91282,16 +91232,18 @@
   "professions": [],
   "bio": null,
   "knows": [
+   "jerome-lalande",
+   "jean-baptiste-delambre",
    "roger-joseph-boscovich"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4879
+   4933
   ],
-  "mediawiki_id": "0ac21bb4e5785c7d6bf4433972bc1898",
-  "created": "2018-03-27 00:06:32",
-  "modified": "2018-03-27 00:06:32",
+  "mediawiki_id": "d0ec42d1cef574183742a50f5dcd8334",
+  "created": "2018-03-27 00:07:19",
+  "modified": "2018-03-27 00:07:19",
   "corrections": []
  },
  {
@@ -96767,7 +96719,6 @@
   ],
   "bio": "Paine was a member of the radical dissident group around Johnson, also including Godwin, Wollstonecraft, Blake, Price, Priestley and Franklin (who encouraged his first visit to America). Priestley's and Paine's fortunes were intertwined, both being burned in effigy in England and ending as eminent yet half-forgotten refugees in America, former members of Jefferson's intellectual circle. Paine left Godwin and others to see his 'Rights of Man' published while on Blake's advice he fled to France. Condorcet was among his French 'philosophe' friends. Paine met Fulton in Paris, and gave a model of his iron bridge design to Peale.",
   "knows": [
-   "rowland-hill",
    "robert-fulton",
    "joseph-johnson",
    "richard-price",
@@ -96906,7 +96857,7 @@
   ],
   "bio": "Durante taught Paisiello, and da Ponte provided him with a libretto. He met Mozart in Vienna; Michael Kelly recounted how he dined with both at Mozart's house, 'and often afterwards enjoyed their company together.' Vigée le Brun painted his portrait.",
   "knows": [
-   "elisabeth-louise-vigee-le-brun",
+   "elisabeth-vigee-le-brun",
    "francesco-durante",
    "wolfgang-amadeus-mozart",
    "lorenzo-da-ponte",
@@ -97029,7 +96980,7 @@
   ],
   "mediawiki_id": "2333",
   "created": "2009-03-19 11:33:21",
-  "modified": "2018-12-19 19:23:51",
+  "modified": "2026-12-15 09:49:56",
   "corrections": []
  },
  {
@@ -97226,7 +97177,7 @@
   ],
   "mediawiki_id": "1794",
   "created": "2007-12-03 12:01:15",
-  "modified": "2018-07-19 14:18:59",
+  "modified": "2026-12-15 10:05:08",
   "corrections": []
  },
  {
@@ -97652,7 +97603,6 @@
    "stephen-spender",
    "anna-akhmatova",
    "marina-tsvetaeva",
-   "alexander-blok",
    "leo-tolstoy",
    "denise-levertov",
    "yevgeny-yevtushenko",
@@ -97664,7 +97614,8 @@
    "roman-jakobson",
    "rainer-maria-rilke",
    "andrei-voznesensky",
-   "vsevolod-meyerhold"
+   "vsevolod-meyerhold",
+   "alexander-blok"
   ],
   "disambiguation": [],
   "sources": [
@@ -97686,7 +97637,7 @@
   ],
   "mediawiki_id": "2073",
   "created": "2008-02-14 14:27:27",
-  "modified": "2018-07-13 18:12:42",
+  "modified": "2026-11-09 16:17:05",
   "corrections": []
  },
  {
@@ -98221,10 +98172,10 @@
    "andre-gide",
    "andre-breton",
    "cornelius-castoriadis",
-   "emil-cioran",
    "eduardo-sanguinetti",
    "gabriel-garcia-marquez",
-   "mario-vargas-llosa"
+   "mario-vargas-llosa",
+   "emil-cioran"
   ],
   "disambiguation": [],
   "sources": [
@@ -98246,7 +98197,7 @@
   ],
   "mediawiki_id": "1755",
   "created": "2007-12-05 18:58:23",
-  "modified": "2018-11-27 18:52:02",
+  "modified": "2026-11-09 17:46:30",
   "corrections": []
  },
  {
@@ -98433,7 +98384,7 @@
    "artist",
    "naturalist"
   ],
-  "bio": "Charles Willson Peale was his father, who passed many skills on to him, and inducted him into the family museological enterprise. Maclure, Say and Titian Peale were colleagues on an expedition to Georgia and Florida, and Say a colleague on a subsequent expedition up the Missouri and to the Rocky Mountains, Peale later illustrating Say's seminal work on American entomology.",
+  "bio": "Peale was known as a naturalist and scientific illustrator. Charles Willson Peale was his father, who passed many skills on to him, and inducted him into the family museological enterprise. Maclure, Say and Titian Peale were colleagues on an expedition to Georgia and Florida, and Say a colleague on a subsequent expedition up the Missouri and to the Rocky Mountains, Peale later illustrating Say's seminal work on American entomology.",
   "knows": [
    "thomas-say",
    "william-maclure",
@@ -98459,10 +98410,8 @@
   ],
   "mediawiki_id": "2289",
   "created": "2009-01-22 14:38:23",
-  "modified": "2018-12-28 20:32:00",
-  "corrections": [
-   "Dates were '1799 (Philadelphia) – 1855 (Philadelphia)': Died 1885 not 1855"
-  ]
+  "modified": "2026-11-13 16:08:00",
+  "corrections": []
  },
  {
   "id": "philip-pearlstein",
@@ -99168,7 +99117,7 @@
   "given_name": "Jean Baptiste",
   "family_name": "Perrin",
   "sort_key": "Perrin, Jeanbaptiste",
-  "alt_name": "Jean Perrin;Jean-Baptiste Perrin",
+  "alt_name": null,
   "status": "bio",
   "dates_text": "1870 (Lille, France) – 1942 (New York)",
   "birth": {
@@ -99203,16 +99152,12 @@
    }
   ],
   "wordpress_ids": [
-   4007,
-   5246,
-   6192
+   4007
   ],
   "mediawiki_id": "1692",
   "created": "2007-12-03 18:32:30",
-  "modified": "2018-09-25 16:57:13",
-  "corrections": [
-   "Merged with Jean Perrin: Same person: Wikidata Q134085"
-  ]
+  "modified": "2026-11-13 13:23:00",
+  "corrections": []
  },
  {
   "id": "saint-john-perse",
@@ -99508,6 +99453,10 @@
     "text": "Concise summary from Factmonster"
    },
    {
+    "url": "https://en.wikipedia.org/wiki/Roland_Petit",
+    "text": "Little bit more from Wikipedia"
+   },
+   {
     "url": "https://www.theguardian.com/stage/2011/jul/11/roland-petit-obituary",
     "text": "The Guardian's obituary"
    }
@@ -99517,7 +99466,7 @@
   ],
   "mediawiki_id": "2032",
   "created": "2007-12-07 13:24:32",
-  "modified": "2018-12-14 20:09:22",
+  "modified": "2026-12-15 09:53:58",
   "corrections": []
  },
  {
@@ -100955,7 +100904,7 @@
   ],
   "mediawiki_id": "2364",
   "created": "2009-07-30 15:47:44",
-  "modified": "2018-07-10 15:07:41",
+  "modified": "2026-11-12 15:21:31",
   "corrections": []
  },
  {
@@ -102566,8 +102515,8 @@
    "e-e-cummings",
    "theodore-dreiser",
    "henry-miller",
-   "dorothy-richardson",
-   "isadora-duncan"
+   "isadora-duncan",
+   "dorothy-richardson"
   ],
   "disambiguation": [],
   "sources": [
@@ -102589,7 +102538,7 @@
   ],
   "mediawiki_id": "1853",
   "created": "2007-12-04 00:48:07",
-  "modified": "2018-10-21 17:06:22",
+  "modified": "2026-11-13 14:57:59",
   "corrections": []
  },
  {
@@ -102866,9 +102815,7 @@
   "mediawiki_id": "2334",
   "created": "2009-03-19 12:07:50",
   "modified": "2018-12-09 14:54:44",
-  "corrections": [
-   "Removed the link between Rowland Hill and Richard Price: Price died in 1791, four years before Hill was born. Hill's bio names Priestley, Paine and Price as his friends: probably his father's"
-  ]
+  "corrections": []
  },
  {
   "id": "jean-price-mars",
@@ -102950,7 +102897,6 @@
    "james-keir",
    "arthur-young",
    "john-wilkinson",
-   "rowland-hill",
    "roger-joseph-boscovich",
    "torbern-bergman",
    "john-pringle",
@@ -103676,10 +103622,10 @@
    "domenico-scarlatti",
    "alessandro-scarlatti",
    "antonio-vivaldi",
-   "carl-philipp-emanuel-bach",
    "johann-joseph-fux",
-   "sylvius-leopold-weiss",
-   "farinelli"
+   "silvius-leopold-weiss",
+   "farinelli",
+   "carl-philipp-emanuel-bach"
   ],
   "disambiguation": [],
   "sources": [
@@ -103701,7 +103647,7 @@
   ],
   "mediawiki_id": "2145",
   "created": "2008-05-06 17:53:09",
-  "modified": "2018-10-17 21:39:37",
+  "modified": "2026-11-09 12:42:16",
   "corrections": []
  },
  {
@@ -105140,7 +105086,6 @@
    "andre-breton",
    "ben-nicholson",
    "barbara-hepworth",
-   "carl-jung",
    "ernst-gombrich",
    "john-berger",
    "oskar-kokoschka",
@@ -105148,7 +105093,8 @@
    "wyndham-lewis",
    "denise-levertov",
    "graham-greene",
-   "karel-appel"
+   "karel-appel",
+   "carl-jung"
   ],
   "disambiguation": [],
   "sources": [
@@ -105166,7 +105112,7 @@
   ],
   "mediawiki_id": "2595",
   "created": "2010-07-14 10:17:36",
-  "modified": "2018-09-20 15:01:43",
+  "modified": "2026-11-12 16:56:37",
   "corrections": []
  },
  {
@@ -106594,7 +106540,7 @@
    "oliver-goldsmith",
    "samuel-johnson",
    "richard-brinsley-sheridan",
-   "elisabeth-louise-vigee-le-brun",
+   "elisabeth-vigee-le-brun",
    "william-jones-philologist",
    "henry-fuseli",
    "francois-boucher",
@@ -106929,7 +106875,7 @@
   "given_name": "Dorothy",
   "family_name": "Richardson",
   "sort_key": "Richardson, Dorothy",
-  "alt_name": "Dorothy M. Richardson",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -106943,15 +106889,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   6041,
-   5992
+   6041
   ],
   "mediawiki_id": "bfe9b7526446d6190ae7fe41c7d419b2",
-  "created": "2018-03-27 00:30:30",
+  "created": "2018-03-27 00:32:32",
   "modified": "2018-03-27 00:32:32",
-  "corrections": [
-   "Merged with Dorothy M. Richardson: Same person: Wikidata Q447268"
-  ]
+  "corrections": []
  },
  {
   "id": "samuel-richardson",
@@ -112528,7 +112471,7 @@
   ],
   "mediawiki_id": "1716",
   "created": "2007-12-03 14:15:03",
-  "modified": "2018-07-23 17:47:57",
+  "modified": "2026-12-15 09:50:19",
   "corrections": []
  },
  {
@@ -113338,8 +113281,8 @@
    "johann-nepomuk-hummel",
    "johann-christian-reinhart",
    "johann-adam-hiller",
-   "christoph-wilhelm-hufeland",
-   "novalis"
+   "novalis",
+   "christoph-wilhelm-hufeland"
   ],
   "disambiguation": [],
   "sources": [
@@ -114234,7 +114177,7 @@
     "text": "Wikipedia's Schönbein bio"
    },
    {
-    "url": "https://www.epsomandewellhistoryexplorer.org.uk/Schonbein.html",
+    "url": "https://eehe.org.uk/25696/schonbein/",
     "text": "Good detail from Epsom"
    }
   ],
@@ -114243,10 +114186,8 @@
   ],
   "mediawiki_id": "2487",
   "created": "2018-06-08 13:45:48",
-  "modified": "2018-07-15 20:52:08",
-  "corrections": [
-   "Dates were '1799 (Metzingen, Germany) – 1866 (Baden-Baden)': Died 1868 not 1866"
-  ]
+  "modified": "2026-11-13 16:13:04",
+  "corrections": []
  },
  {
   "id": "arthur-schopenhauer",
@@ -116860,7 +116801,7 @@
   "given_name": "Walter",
   "family_name": "Sickert",
   "sort_key": "Sickert, Walter",
-  "alt_name": "Walter Richard Sickert",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -116875,15 +116816,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5070,
-   6128
+   5070
   ],
   "mediawiki_id": "589b6067897a5be0023035f240840a98",
   "created": "2018-03-27 00:09:17",
-  "modified": "2018-03-27 00:35:18",
-  "corrections": [
-   "Merged with Walter Richard Sickert: Same person: Wikidata Q703369"
-  ]
+  "modified": "2018-03-27 00:09:17",
+  "corrections": []
  },
  {
   "id": "boris-sidis",
@@ -117757,7 +117695,8 @@
    "john-ray",
    "pierre-magnol",
    "robert-boyle",
-   "gottfried-wilhelm-leibniz"
+   "gottfried-wilhelm-leibniz",
+   "antoine-de-jussieu"
   ],
   "disambiguation": [],
   "sources": [
@@ -119186,7 +119125,7 @@
   ],
   "mediawiki_id": "2419",
   "created": "2009-06-10 14:39:21",
-  "modified": "2018-12-19 21:02:11",
+  "modified": "2026-11-12 14:24:00",
   "corrections": []
  },
  {
@@ -119321,7 +119260,6 @@
    "joseph-brodsky",
    "juan-goytisolo",
    "jean-luc-godard",
-   "emil-cioran",
    "noam-chomsky",
    "richard-avedon",
    "mary-mccarthy",
@@ -119340,7 +119278,8 @@
    "oliver-sacks",
    "ivan-illich",
    "arthur-c-danto",
-   "danilo-kis"
+   "danilo-kis",
+   "emil-cioran"
   ],
   "disambiguation": [],
   "sources": [
@@ -119362,7 +119301,7 @@
   ],
   "mediawiki_id": "2673",
   "created": "2018-05-28 10:03:59",
-  "modified": "2018-12-26 19:02:17",
+  "modified": "2026-11-09 17:44:26",
   "corrections": []
  },
  {
@@ -120486,7 +120425,7 @@
   "given_name": "Konstantin",
   "family_name": "Stanislavski",
   "sort_key": "Stanislavski, KonstantinSergeievich",
-  "alt_name": "Konstantin Sergeievich Stanislavski;Constantin Stanislavski",
+  "alt_name": "Konstantin Sergeievich Stanislavski",
   "status": "stub",
   "dates_text": "1863 (Moscow) - 1938 (Moscow)",
   "birth": {
@@ -120509,15 +120448,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   6346,
-   7013
+   6346
   ],
   "mediawiki_id": null,
   "created": "2018-05-27 08:56:05",
-  "modified": "2018-06-15 20:17:03",
-  "corrections": [
-   "Merged with Constantin Stanislavski: Same person: Wikidata Q49484"
-  ]
+  "modified": "2018-05-27 08:56:05",
+  "corrections": []
  },
  {
   "id": "stanley-morison",
@@ -120840,8 +120776,8 @@
    "alfred-north-whitehead",
    "bernard-berenson",
    "dashiell-hammett",
-   "f-scott-fitzgerald",
-   "joseph-stella"
+   "joseph-stella",
+   "f-scott-fitzgerald"
   ],
   "disambiguation": [],
   "sources": [
@@ -120859,7 +120795,7 @@
   ],
   "mediawiki_id": "1742",
   "created": "2007-12-03 16:21:26",
-  "modified": "2018-09-13 20:08:52",
+  "modified": "2026-11-10 17:53:14",
   "corrections": []
  },
  {
@@ -123235,7 +123171,7 @@
   ],
   "mediawiki_id": "2515",
   "created": "2010-01-02 13:22:37",
-  "modified": "2018-10-16 18:54:17",
+  "modified": "2026-11-09 12:53:30",
   "corrections": []
  },
  {
@@ -123572,7 +123508,7 @@
     "text": "And another from the Authors' Calendar"
    },
    {
-    "url": "https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745",
+    "url": "https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745/",
     "text": "Good detail from Swift's alma mater"
    }
   ],
@@ -123581,7 +123517,7 @@
   ],
   "mediawiki_id": "1584",
   "created": "2007-12-04 01:11:00",
-  "modified": "2018-10-30 20:16:46",
+  "modified": "2026-12-15 10:06:13",
   "corrections": []
  },
  {
@@ -123811,22 +123747,12 @@
   "given_name": "Wisława",
   "family_name": "Szymborska",
   "sort_key": "Szymborska, Wisława",
-  "alt_name": "Maria Wisława Anna Szymborska;Wysława Szymborska",
+  "alt_name": null,
   "status": "stub",
-  "dates_text": "1923 (Kórnik, Poland) - 2012 (Kraków, Poland)",
-  "birth": {
-   "year": 1923,
-   "place": "Kórnik, Poland"
-  },
-  "death": {
-   "year": 2012,
-   "place": "Kraków, Poland"
-  },
-  "professions": [
-   "poet",
-   "translator",
-   "essayist"
-  ],
+  "dates_text": null,
+  "birth": null,
+  "death": null,
+  "professions": [],
   "bio": null,
   "knows": [
    "czeslaw-milosz",
@@ -123835,15 +123761,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5092,
-   6417
+   5092
   ],
   "mediawiki_id": "d8debb89ba235d5f0bdbe747f3ead33c",
   "created": "2018-03-27 00:09:41",
-  "modified": "2018-05-28 23:51:41",
-  "corrections": [
-   "Merged with Wysława Szymborska: Same person: Wikidata Q42552"
-  ]
+  "modified": "2018-03-27 00:09:41",
+  "corrections": []
  },
  {
   "id": "jean-senebier",
@@ -124075,8 +123998,8 @@
    "erik-satie",
    "darius-milhaud",
    "arthur-honegger",
-   "amedeo-modigliani",
-   "charles-koechlin"
+   "charles-koechlin",
+   "amedeo-modigliani"
   ],
   "disambiguation": [],
   "sources": [
@@ -124098,7 +124021,7 @@
   ],
   "mediawiki_id": "1764",
   "created": "2007-12-03 16:20:32",
-  "modified": "2018-09-13 19:57:54",
+  "modified": "2026-11-13 12:04:00",
   "corrections": []
  },
  {
@@ -124297,9 +124220,9 @@
    "edward-hincks",
    "james-edward-smith",
    "joseph-von-fraunhofer",
-   "thomas-babington-macaulay",
    "warren-de-la-rue",
-   "william-robert-grove"
+   "william-robert-grove",
+   "thomas-babington-macaulay"
   ],
   "disambiguation": [],
   "sources": [
@@ -124321,7 +124244,7 @@
   ],
   "mediawiki_id": "2494",
   "created": "2009-11-10 20:16:35",
-  "modified": "2019-01-06 13:59:25",
+  "modified": "2026-11-12 17:45:38",
   "corrections": []
  },
  {
@@ -124742,7 +124665,7 @@
   "professions": [
    "composer"
   ],
-  "bio": "Tchaikovsky was initially influenced by the ideas of Rimsky-Korsakov, Mussorgsky, Borodin and Balakirev (who offered him useful criticism), but kept a certain distance while staying cordial. He met his revered Berlioz when Berlioz visited Russia, and on tours of western Europe met Brahms and Grieg (taking to both on the spot), Gounod, and Dvořák (who maintained a warm correspondence, though they kept on just missing each other afterwards). He met Liszt in Bayreuth, but was snubbed by Wagner. He met the 13-year-old Rachmaninoff at his friend Zverev's, and enthusiastically encouraged him as a composer.",
+  "bio": "Tchaikovsky was initially influenced by the ideas of Rimsky-Korsakov, Mussorgsky, Borodin and Balakirev (who offered him useful criticism), but kept a certain distance while staying cordial. He met his revered Berlioz when Berlioz visited Russia, and on tours of western Europe met Brahms and Grieg (taking to both on the spot), Gounod, and Dvořák (who maintained a warm correspondence, though they kept on just missing each other thereafter). He met Liszt in Bayreuth, but was snubbed by Wagner. He met the 13-year-old Rachmaninoff at his friend Zverev's, and enthusiastically encouraged him as a composer.",
   "knows": [
    "ferruccio-busoni",
    "sergei-rachmaninoff",
@@ -124762,8 +124685,8 @@
    "charles-gounod",
    "leo-tolstoy",
    "alexandre-benois",
-   "mily-balakirev",
-   "fyodor-dostoevsky"
+   "fyodor-dostoevsky",
+   "mily-balakirev"
   ],
   "disambiguation": [],
   "sources": [
@@ -124785,7 +124708,7 @@
   ],
   "mediawiki_id": "2210",
   "created": "2018-06-01 20:58:45",
-  "modified": "2018-12-07 14:05:14",
+  "modified": "2026-11-09 13:06:51",
   "corrections": []
  },
  {
@@ -128575,13 +128498,11 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   7265,
-   7261,
-   7262
+   7265
   ],
   "mediawiki_id": null,
-  "created": "2018-10-31 19:19:51",
-  "modified": "2018-12-28 19:55:25",
+  "created": "2026-11-17 17:27:06",
+  "modified": "2026-11-17 17:27:06",
   "corrections": []
  },
  {
@@ -128923,10 +128844,8 @@
   ],
   "mediawiki_id": "1594",
   "created": "2007-12-05 19:11:26",
-  "modified": "2018-12-02 17:31:00",
-  "corrections": [
-   "Removed the link between Michael Faraday and Paul Valéry: Faraday died in 1867; Valéry was born in 1871. Neither bio mentions the other"
-  ]
+  "modified": "2026-11-20 17:36:09",
+  "corrections": []
  },
  {
   "id": "valie-export",
@@ -130413,12 +130332,12 @@
   "corrections": []
  },
  {
-  "id": "elisabeth-louise-vigee-le-brun",
-  "name": "Élisabeth-Louise Vigée-Le Brun",
+  "id": "elisabeth-vigee-le-brun",
+  "name": "Élisabeth Vigée Le Brun",
   "given_name": "Élisabeth Louise",
-  "family_name": "Vigée LeBrun",
-  "sort_key": "Vigeelebrun, ElisabethLouise",
-  "alt_name": "Madame leBrun;Elisabeth-Louise Vigée-leBrun;Élisabeth Vigée-Le Brun",
+  "family_name": "Vigée Le Brun",
+  "sort_key": "Vigeelebrun, Elisabeth",
+  "alt_name": "Madame Le Brun;Elisabeth-Louise Vigée Le Brun",
   "status": "bio",
   "dates_text": "1755 (Paris) – 1842 (Paris)",
   "birth": {
@@ -130450,20 +130369,17 @@
     "text": "Good concise account from NMWA"
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Élisabeth-Louise_Vigée-Le_Brun",
+    "url": "https://en.wikipedia.org/wiki/Élisabeth_Vigée_Le_Brun",
     "text": "Wikipedia's biography"
    }
   ],
   "wordpress_ids": [
-   4291,
-   5058
+   4291
   ],
   "mediawiki_id": "2164",
   "created": "2008-06-19 10:11:48",
-  "modified": "2018-07-22 15:36:35",
-  "corrections": [
-   "Merged with Élisabeth Vigée-Le Brun: Same person: Wikidata Q213163"
-  ]
+  "modified": "2026-11-17 18:01:43",
+  "corrections": []
  },
  {
   "id": "alfred-de-vigny",
@@ -131552,13 +131468,13 @@
    "robert-rozhdestvensky",
    "bella-akhmadulina",
    "bulat-okudzhava",
-   "korney-chukovsky",
    "vladimir-vysotsky",
    "aleksandr-solzhenytsin",
    "francisco-clemente",
    "boris-slutsky",
    "alfred-schnittke",
-   "andrei-tarkovsky"
+   "andrei-tarkovsky",
+   "korney-chukovsky"
   ],
   "disambiguation": [],
   "sources": [
@@ -131580,7 +131496,7 @@
   ],
   "mediawiki_id": "2704",
   "created": "2018-06-05 20:15:51",
-  "modified": "2018-07-09 15:35:31",
+  "modified": "2026-11-09 17:27:47",
   "corrections": []
  },
  {
@@ -132582,7 +132498,7 @@
   "given_name": "Carleton",
   "family_name": "Watkins",
   "sort_key": "Watkins, Carleton",
-  "alt_name": "Carleton E. Watkins",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -132596,15 +132512,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5326,
-   5298
+   5326
   ],
   "mediawiki_id": "32beb112c56cffc0bcfd2b63d989f570",
-  "created": "2018-03-27 00:13:16",
+  "created": "2018-03-27 00:13:46",
   "modified": "2018-03-27 00:13:46",
-  "corrections": [
-   "Merged with Carleton E. Watkins: Same person: Wikidata Q2939083"
-  ]
+  "corrections": []
  },
  {
   "id": "james-watson",
@@ -133612,12 +133525,12 @@
   "corrections": []
  },
  {
-  "id": "sylvius-leopold-weiss",
-  "name": "Sylvius Leopold Weiss",
-  "given_name": "Sylvius Leopold",
+  "id": "silvius-leopold-weiss",
+  "name": "Silvius Leopold Weiss",
+  "given_name": "Silvius Leopold",
   "family_name": "Weiss",
-  "sort_key": "Weiss, Sylvius Leopold",
-  "alt_name": "Silvius Leopold Weiss",
+  "sort_key": "Weiss, Silvius Leopold",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -133625,23 +133538,20 @@
   "professions": [],
   "bio": null,
   "knows": [
+   "johann-joachim-quantz",
    "johann-sebastian-bach",
    "johann-adolph-hasse",
-   "luise-gottsched",
-   "johann-joachim-quantz"
+   "luise-gottsched"
   ],
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4904,
    5457
   ],
-  "mediawiki_id": "f36c6db493b4b0f3f2ed22e61c8eb333",
-  "created": "2018-03-27 00:06:52",
+  "mediawiki_id": "7730c6df4b9abfab93075887c207a720",
+  "created": "2018-03-27 00:16:24",
   "modified": "2018-03-27 00:16:24",
-  "corrections": [
-   "Merged with Silvius Leopold Weiss: Same person: Wikidata Q379571"
-  ]
+  "corrections": []
  },
  {
   "id": "christian-felix-weisse",
@@ -133840,14 +133750,14 @@
    "frank-harris",
    "aldous-huxley",
    "beatrice-webb",
-   "carl-jung",
    "dorothy-richardson",
    "george-gissing",
    "jerome-k-jerome",
    "martha-gellhorn",
    "rebecca-west",
    "sidney-webb",
-   "w-e-b-du-bois"
+   "w-e-b-du-bois",
+   "carl-jung"
   ],
   "disambiguation": [],
   "sources": [
@@ -133865,7 +133775,7 @@
   ],
   "mediawiki_id": "1740",
   "created": "2007-12-03 17:23:57",
-  "modified": "2018-09-18 15:00:49",
+  "modified": "2026-11-12 16:57:49",
   "corrections": []
  },
  {
@@ -135047,7 +134957,7 @@
   ],
   "mediawiki_id": "2168",
   "created": "2008-06-17 19:22:48",
-  "modified": "2018-07-16 11:41:10",
+  "modified": "2026-11-12 15:47:09",
   "corrections": []
  },
  {
@@ -135468,32 +135378,6 @@
   "created": "2018-06-12 16:20:59",
   "modified": "2018-06-12 16:20:59",
   "corrections": []
- },
- {
-  "id": "william-harvey-engraver",
-  "name": "William Harvey, engraver",
-  "given_name": null,
-  "family_name": null,
-  "sort_key": null,
-  "alt_name": null,
-  "status": "stub",
-  "dates_text": null,
-  "birth": null,
-  "death": null,
-  "professions": [],
-  "bio": null,
-  "knows": [
-   "thomas-bewick"
-  ],
-  "disambiguation": [],
-  "sources": [],
-  "wordpress_ids": [],
-  "mediawiki_id": null,
-  "created": null,
-  "modified": null,
-  "corrections": [
-   "Linked Thomas Bewick and William Harvey, engraver: Bewick's bio: 'Harvey was his favourite pupil and assistant'"
-  ]
  },
  {
   "id": "william-stukeley",
@@ -136238,8 +136122,8 @@
   ],
   "bio": "Wolf studied with Hiller, but said that his aesthetic compass was set by the happy hours he spent with C. P. E. Bach. It's unclear what exactly were the relations between the now little-known Wolf and Hasse, or with those including Herder, Wieland and Kotzebue that he met at Weimar, where he was attached to the court for 30 years, the last 20 as kapellmeister: certainly Goethe took against him, trying unsuccessfully to have him removed from his court position.",
   "knows": [
-   "carl-philipp-emanuel-bach",
-   "johann-adam-hiller"
+   "johann-adam-hiller",
+   "carl-philipp-emanuel-bach"
   ],
   "disambiguation": [],
   "sources": [
@@ -136257,7 +136141,7 @@
   ],
   "mediawiki_id": "2189",
   "created": "2008-08-29 16:57:24",
-  "modified": "2018-07-23 20:52:20",
+  "modified": "2026-11-09 12:56:39",
   "corrections": []
  },
  {
@@ -136798,10 +136682,8 @@
   ],
   "mediawiki_id": "1606",
   "created": "2007-12-07 21:12:10",
-  "modified": "2019-01-09 11:37:19",
-  "corrections": [
-   "Dates were '1770 (Cockermouth, England) – 1950 (Rydal Mount)': Died 1850 not 1950"
-  ]
+  "modified": "2026-11-02 16:30:51",
+  "corrections": []
  },
  {
   "id": "wilhelm-worringer",

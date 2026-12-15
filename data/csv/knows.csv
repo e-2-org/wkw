@@ -131,8 +131,8 @@ josef-albers,oskar-schlemmer
 josef-albers,otl-aicher
 josef-albers,paul-klee
 josef-albers,philip-johnson
-josef-albers,r-buckminster-fuller
 josef-albers,ray-johnson
+josef-albers,richard-buckminster-fuller
 josef-albers,richard-serra
 josef-albers,robert-motherwell
 josef-albers,robert-rauschenberg
@@ -296,7 +296,6 @@ george-antheil,thomas-macgreevy
 george-antheil,virgil-thomson
 george-antheil,william-butler-yeats
 antoine-arnauld,gottfried-wilhelm-leibniz
-antoine-de-jussieu,pierre-magnol
 antoine-de-saint-exupery,gaston-gallimard
 anton-chekhov,maxim-gorky
 michelangelo-antonioni,sergio-leone
@@ -582,7 +581,7 @@ john-aubrey,thomas-hobbes
 john-aubrey,thomas-shadwell
 john-aubrey,thomas-willis
 john-aubrey,wenceslaus-hollar
-john-aubrey,william-harvey
+john-aubrey,william-harvey-physician
 john-james-audubon,spencer-fullerton-baird
 john-james-audubon,thomas-bewick
 john-james-audubon,thomas-lawrence
@@ -748,7 +747,7 @@ carl-philipp-emanuel-bach,joseph-haydn
 johann-christian-bach,johann-sebastian-bach
 johann-christian-bach,thomas-gainsborough
 johann-christian-bach,wolfgang-amadeus-mozart
-johann-sebastian-bach,sylvius-leopold-weiss
+johann-sebastian-bach,silvius-leopold-weiss
 burt-bacharach,darius-milhaud
 burt-bacharach,nadia-boulanger
 gaston-bachelard,georges-canguilhem
@@ -1321,7 +1320,7 @@ joseph-beuys,nam-june-paik
 joseph-beuys,robert-morris
 joseph-beuys,wolf-vostell
 joseph-beuys,yvonne-rainer
-thomas-bewick,william-harvey-engraver
+thomas-bewick,william-harvey-illustrator
 thomas-bewick,william-hazlitt
 albert-bierstadt,clarence-king
 big-joe-williams,bob-dylan
@@ -2116,8 +2115,8 @@ john-cage,oskar-fischinger
 john-cage,philip-guston
 john-cage,pierre-boulez
 john-cage,pierre-schaeffer
-john-cage,r-buckminster-fuller
 john-cage,ray-johnson
+john-cage,richard-buckminster-fuller
 john-cage,robert-morris
 john-cage,robert-motherwell
 john-cage,robert-rauschenberg
@@ -2632,6 +2631,7 @@ christo,george-maciunas
 christo,jean-tinguely
 christo,jeanne-claude
 christo,karlheinz-stockhausen
+christo,lucio-fontana
 christo,marcel-duchamp
 christo,nam-june-paik
 christo,niki-de-saint-phalle
@@ -2643,9 +2643,6 @@ chuck-berry,keith-richards
 chuck-berry,mick-jagger
 alonzo-church,willard-van-orman-quine
 cindy-sherman,david-byrne
-emil-cioran,eugene-ionesco
-emil-cioran,octavio-paz
-emil-cioran,susan-sontag
 helene-cixous,jacques-derrida
 alexis-clairaut,anders-celsius
 alexis-clairaut,charles-bossut
@@ -3029,8 +3026,8 @@ merce-cunningham,paul-bowles
 merce-cunningham,paul-taylor
 merce-cunningham,pauline-oliveiros
 merce-cunningham,philip-guston
-merce-cunningham,r-buckminster-fuller
 merce-cunningham,ray-johnson
+merce-cunningham,richard-buckminster-fuller
 merce-cunningham,robert-rauschenberg
 merce-cunningham,roy-lichtenstein
 merce-cunningham,rudolf-nureyev
@@ -3308,8 +3305,8 @@ elaine-de-kooning,john-cage
 elaine-de-kooning,mark-rothko
 elaine-de-kooning,merce-cunningham
 elaine-de-kooning,meyer-schapiro
-elaine-de-kooning,r-buckminster-fuller
 elaine-de-kooning,ray-johnson
+elaine-de-kooning,richard-buckminster-fuller
 elaine-de-kooning,robert-motherwell
 elaine-de-kooning,rudy-burckhardt
 elaine-de-kooning,saul-steinberg
@@ -3632,10 +3629,6 @@ j-p-donleavy,patrick-kavanagh
 j-p-donleavy,robert-redford
 j-p-donleavy,shane-mcgowan
 alfred-donne,leon-foucault
-h-d,marianne-moore
-h-d,robert-duncan
-h-d,sigmund-freud
-h-d,william-carlos-williams
 alcide-dorbigny,alexander-von-humboldt
 alcide-dorbigny,charles-darwin
 alcide-dorbigny,esprit-requien
@@ -4077,6 +4070,9 @@ ralph-waldo-emerson,walt-whitman
 ralph-waldo-emerson,william-dean-howells
 ralph-waldo-emerson,william-james
 ralph-waldo-emerson,william-wordsworth
+emil-cioran,eugene-ionesco
+emil-cioran,octavio-paz
+emil-cioran,susan-sontag
 johann-franz-encke,johann-gottfried-galle
 johann-franz-encke,johann-heinrich-von-madler
 johann-franz-encke,john-herschel
@@ -4525,7 +4521,6 @@ carlos-fuentes,susan-sontag
 carlos-fuentes,william-styron
 athol-fugard,peter-brook
 margaret-fuller,ralph-waldo-emerson
-r-buckminster-fuller,ray-johnson
 robert-fulton,robert-owen
 robert-fulton,samuel-taylor-coleridge
 robert-fulton,thomas-paine
@@ -5045,7 +5040,7 @@ adolph-gottlieb,robert-motherwell
 johann-christoph-gottsched,johann-sebastian-bach
 johann-christoph-gottsched,johann-wolfgang-von-goethe
 johann-christoph-gottsched,luise-gottsched
-luise-gottsched,sylvius-leopold-weiss
+luise-gottsched,silvius-leopold-weiss
 john-gough,william-whewell
 elizabeth-gould,john-gould
 john-gould,joseph-wolf
@@ -5171,7 +5166,7 @@ juan-gris,sergei-diaghilev
 juan-gris,sonia-delaunay
 red-grooms,rudy-burckhardt
 walter-gropius,wilhelm-wagenfeld
-antoine-jean-gros,elisabeth-louise-vigee-le-brun
+antoine-jean-gros,elisabeth-vigee-le-brun
 antoine-jean-gros,eugene-delacroix
 antoine-jean-gros,jacques-louis-david
 antoine-jean-gros,jean-auguste-dominique-ingres
@@ -5247,6 +5242,10 @@ gyorgy-kurtag,olivier-messiaen
 gerard-grisey,iannis-xenakis
 gerard-grisey,olivier-messiaen
 kurt-godel,willard-van-orman-quine
+h-d,marianne-moore
+h-d,robert-duncan
+h-d,sigmund-freud
+h-d,william-carlos-williams
 hans-haacke,pierre-bourdieu
 jurgen-habermas,theodor-adorno
 jean-nicolas-pierre-hachette,jean-victor-poncelet
@@ -5355,7 +5354,7 @@ johann-adolph-hasse,johann-sebastian-bach
 johann-adolph-hasse,nicola-porpora
 johann-adolph-hasse,pietro-metastasio
 johann-adolph-hasse,quantz-johann-joachim
-johann-adolph-hasse,sylvius-leopold-weiss
+johann-adolph-hasse,silvius-leopold-weiss
 johann-adolph-hasse,wolfgang-amadeus-mozart
 gerhart-hauptmann,kathe-kollwitz
 raoul-hausmann,richard-huelsenbeck
@@ -5398,6 +5397,7 @@ benjamin-haydon,john-keats
 benjamin-haydon,samuel-morse
 benjamin-haydon,thomas-bewick
 benjamin-haydon,thomas-clarkson
+benjamin-haydon,william-harvey-illustrator
 benjamin-haydon,william-hazlitt
 benjamin-haydon,william-wordsworth
 william-hazlitt,william-nicholson-chemist
@@ -5666,7 +5666,6 @@ dick-higgins,wolf-vostell
 dick-higgins,yoko-ono
 nazim-hikmet,pablo-neruda
 rowland-hill,thomas-de-quincey
-rowland-hill,thomas-paine
 ferdinand-hiller,franz-liszt
 ferdinand-hiller,frederic-chopin
 ferdinand-hiller,hector-berlioz
@@ -6313,6 +6312,7 @@ joseph-johnson,william-godwin
 joseph-johnson,william-nicholson-chemist
 joseph-johnson,william-wordsworth
 philip-johnson,sigfried-giedion
+ray-johnson,richard-buckminster-fuller
 ray-johnson,robert-motherwell
 ray-johnson,robert-rauschenberg
 ray-johnson,roy-lichtenstein
@@ -6411,6 +6411,10 @@ franz-jung,richard-huelsenbeck
 franz-jung,walter-mehring
 franz-jung,walter-serner
 franz-jung,wieland-herzfelde
+adrien-henri-de-jussieu,antoine-laurent-de-jussieu
+antoine-de-jussieu,bernard-de-jussieu
+antoine-de-jussieu,hans-sloane
+antoine-de-jussieu,pierre-magnol
 antoine-laurent-de-jussieu,antoine-lavoisier
 antoine-laurent-de-jussieu,bernard-de-jussieu
 antoine-laurent-de-jussieu,bernard-germain-de-lacepede
@@ -6522,7 +6526,7 @@ angelica-kauffman,anton-raphael-mengs
 angelica-kauffman,antonio-canova
 angelica-kauffman,benjamin-west
 angelica-kauffman,david-garrick
-angelica-kauffman,elisabeth-louise-vigee-le-brun
+angelica-kauffman,elisabeth-vigee-le-brun
 angelica-kauffman,friedrich-klopstock
 angelica-kauffman,henry-fuseli
 angelica-kauffman,johann-gottfried-herder
@@ -6611,7 +6615,7 @@ gyorgy-kepes,naum-gabo
 gyorgy-kepes,norbert-wiener
 gyorgy-kepes,pier-luigi-nervi
 gyorgy-kepes,piet-mondrian
-gyorgy-kepes,r-buckminster-fuller
+gyorgy-kepes,richard-buckminster-fuller
 gyorgy-kepes,richard-neutra
 gyorgy-kepes,robert-motherwell
 gyorgy-kepes,rudolf-arnheim
@@ -7908,7 +7912,7 @@ norman-mclaren,richard-wright
 archibald-mcleish,vladimir-nabokov
 marshall-mcluhan,norbert-wiener
 marshall-mcluhan,pierre-teilhard-de-chardin
-marshall-mcluhan,r-buckminster-fuller
+marshall-mcluhan,richard-buckminster-fuller
 marshall-mcluhan,robertson-davies
 marshall-mcluhan,roland-barthes
 marshall-mcluhan,sigfried-giedion
@@ -8623,7 +8627,7 @@ gabriel-garcia-marquez,graham-greene
 gabriel-garcia-marquez,octavio-paz
 gabriel-garcia-marquez,william-styron
 gabriel-garcia-marquez,yevgeny-yevtushenko
-pierre-andre-mechain,roger-joseph-boscovich
+pierre-mechain,roger-joseph-boscovich
 heiner-muller,robert-wilson
 vladimir-nabokov,w-h-auden
 nadar,paul-cezanne
@@ -9505,7 +9509,6 @@ joseph-priestley,marie-anne-paulze
 joseph-priestley,matthew-boulton
 joseph-priestley,richard-price
 joseph-priestley,roger-joseph-boscovich
-joseph-priestley,rowland-hill
 joseph-priestley,thomas-jefferson
 joseph-priestley,thomas-paine
 joseph-priestley,thomas-wedgwood
@@ -9549,7 +9552,7 @@ hilary-putnam,willard-van-orman-quine
 arvo-part,philip-glass
 johann-joachim-quantz,johann-joseph-fux
 johann-joachim-quantz,johann-sebastian-bach
-johann-joachim-quantz,sylvius-leopold-weiss
+johann-joachim-quantz,silvius-leopold-weiss
 johann-joachim-quantz,voltaire
 raymond-queneau,silvio-ceccato
 raymond-queneau,simone-de-beauvoir
@@ -11777,12 +11780,12 @@ gore-vidal,saul-bellow
 gore-vidal,tennessee-williams
 gore-vidal,truman-capote
 gore-vidal,w-h-auden
-elisabeth-louise-vigee-le-brun,giovanni-paisiello
-elisabeth-louise-vigee-le-brun,jean-baptiste-greuze
-elisabeth-louise-vigee-le-brun,john-herschel
-elisabeth-louise-vigee-le-brun,joshua-reynolds
-elisabeth-louise-vigee-le-brun,lord-byron
-elisabeth-louise-vigee-le-brun,vicente-martin-y-soler
+elisabeth-vigee-le-brun,giovanni-paisiello
+elisabeth-vigee-le-brun,jean-baptiste-greuze
+elisabeth-vigee-le-brun,john-herschel
+elisabeth-vigee-le-brun,joshua-reynolds
+elisabeth-vigee-le-brun,lord-byron
+elisabeth-vigee-le-brun,vicente-martin-y-soler
 alfred-de-vigny,alphonse-de-lamartine
 alfred-de-vigny,benjamin-disraeli
 alfred-de-vigny,charles-augustin-sainte-beuve

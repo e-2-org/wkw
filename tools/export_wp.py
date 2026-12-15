@@ -1,8 +1,8 @@
 """
 Export Who Knew Whom names from the WordPress database into clean, standard data.
 
-Reads the wkwname posts, their ACF fields and professions from a MariaDB copy of
-ng_culturalcartography_net.sql, cleans them, and writes:
+Reads the wkwname posts, their ACF fields and professions from a MariaDB copy of a dump of
+ng_culturalcartography_net (see tools/README.md), cleans them, and writes:
 
   data/wkw.json            every person as one cleaned record (the pipeline's working copy)
   data/csv/*.csv           the same data as spreadsheet-friendly tables

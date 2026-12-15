@@ -1,113 +1,104 @@
 # Export from WordPress
 
-- **People:** 3416 (1295 with a bio, 2121 stubs: people linked to but not yet written up)
-- **Acquaintanceships:** 12394
-- **With dates:** 1493
-- **Sources:** 3592 links to outside sources
+- **People:** 3417 (1295 with a bio, 2122 stubs: people linked to but not yet written up)
+- **Acquaintanceships:** 12397
+- **With dates:** 1494
+- **Sources:** 3596 links to outside sources
 
 ## One-way links made two-way (0)
 
 WordPress's save hook keeps links two-way; this checks that it did. Any found are listed in `one-way-links.csv` and now run both ways.
 
-## Corrections from corrections.csv (62)
+## Corrections from corrections.csv (0)
 
 Each person's record lists the corrections that apply to it, in `corrections`.
 
-- Added **William Harvey, engraver** (`william-harvey-engraver`): Bewick's pupil (1796–1866), Wikidata Q8010985. WKW linked Bewick to William Harvey the physician (1578–1657)
-- Added **Antoine de Jussieu** (`antoine-de-jussieu`): Magnol's pupil (1686–1758), Wikidata Q435674. WKW linked Magnol to his nephew Antoine-Laurent (born 1748, after Magnol died)
-- Merged Natan Altman (`natan-altman`) into **Nathan Altman** (`nathan-altman`): Same person: Wikidata Q1358816
-- Merged Antoine Henri Becquerel (`antoine-henri-becquerel`) into **Henri Becquerel** (`henri-becquerel`): Same person: Wikidata Q41269
-- Merged C. P. E. Bach (`c-p-e-bach`) into **Carl Philipp Emanuel Bach** (`carl-philipp-emanuel-bach`): Same person: Wikidata Q76428
-- Merged Carl Philipp Emmanuel Bach (`carl-philipp-emmanuel-bach`) into **Carl Philipp Emanuel Bach** (`carl-philipp-emanuel-bach`): Same person: Wikidata Q76428
-- Merged J. C. Bach (`j-c-bach`) into **Johann Christian Bach** (`johann-christian-bach`): Same person: Wikidata Q106641
-- Merged Mily Balakireff (`mily-balakireff`) into **Mily Balakirev** (`mily-balakirev`): Same person: Wikidata Q185040
-- Merged Aleksandr Blok (`aleksandr-blok`) into **Alexander Blok** (`alexander-blok`): Same person: Wikidata Q164765
-- Merged W. E. B. DuBois (`w-e-b-dubois`) into **W. E. B. Du Bois** (`w-e-b-du-bois`): Same person: Wikidata Q158060
-- Merged Bertholt Brecht (`bertholt-brecht`) into **Bertolt Brecht** (`bertolt-brecht`): Same person: Wikidata Q38757
-- Merged Élisabeth Vigée-Le Brun (`elisabeth-vigee-le-brun`) into **Élisabeth-Louise Vigée-Le Brun** (`elisabeth-louise-vigee-le-brun`): Same person: Wikidata Q213163
-- Merged Ernst von Brücke (`ernst-von-brucke`) into **Ernst Wilhelm von Brücke** (`ernst-wilhelm-von-brucke`): Same person: Wikidata Q72374
-- Merged Kornei Chukovsky (`kornei-chukovsky`) into **Korney Chukovsky** (`korney-chukovsky`): Same person: Wikidata Q347685
-- Merged E. M. Cioran (`e-m-cioran`) into **Emil Cioran** (`emil-cioran`): Same person: Wikidata Q193405
-- Merged Constantin Stanislavski (`constantin-stanislavski`) into **Konstantin Stanislavski** (`konstantin-stanislavski`): Same person: Wikidata Q49484
-- Merged Hilda Doolittle (`hilda-doolittle`) into **H. D.** (`h-d`): Same person: Wikidata Q236469
-- Merged Franz Fanon (`franz-fanon`) into **Frantz Fanon** (`frantz-fanon`): Same person: Wikidata Q193670
-- Merged Scott Fitzgerald (`scott-fitzgerald`) into **F. Scott Fitzgerald** (`f-scott-fitzgerald`): Same person: Wikidata Q93354
-- Merged Joseph Fraunhofer (`joseph-fraunhofer`) into **Joseph von Fraunhofer** (`joseph-von-fraunhofer`): Same person: Wikidata Q43948
-- Merged Richard Buckminster Fuller (`richard-buckminster-fuller`) into **R. Buckminster Fuller** (`r-buckminster-fuller`): Same person: Wikidata Q102289
-- Merged Natalya Goncharova (`natalya-goncharova`) into **Natalia Goncharova** (`natalia-goncharova`): Same person: Wikidata Q232391
-- Merged Jakob Grimm (`jakob-grimm`) into **Jacob Grimm** (`jacob-grimm`): Same person: Wikidata Q6701
-- Merged Christoph Wilhelm Friedrich Hufeland (`christoph-wilhelm-friedrich-hufeland`) into **Christoph Wilhelm Hufeland** (`christoph-wilhelm-hufeland`): Same person: Wikidata Q32257
-- Merged Niccolò Jomelli (`niccolo-jomelli`) into **Niccolò Jommelli** (`niccolo-jommelli`): Same person: Wikidata Q312891
-- Merged C. G. Jung (`c-g-jung`) into **Carl Jung** (`carl-jung`): Same person: Wikidata Q41532
-- Merged Carl Gustav Jung (`carl-gustav-jung`) into **Carl Jung** (`carl-jung`): Same person: Wikidata Q41532
-- Merged Alexei Kruchenykh (`alexei-kruchenykh`) into **Aleksei Kruchenykh** (`aleksei-kruchenykh`): Same person: Wikidata Q721962
-- Merged Anders Lexell (`anders-lexell`) into **Anders Johan Lexell** (`anders-johan-lexell`): Same person: Wikidata Q447071
-- Merged Pietro Antonio Locatelli (`pietro-antonio-locatelli`) into **Pietro Locatelli** (`pietro-locatelli`): Same person: Wikidata Q124772
-- Merged Thomas Babbington Macaulay (`thomas-babbington-macaulay`) into **Thomas Babington Macaulay** (`thomas-babington-macaulay`): Same person: Wikidata Q315989
-- Merged Albert Abraham Michelson (`albert-abraham-michelson`) into **Albert Michelson** (`albert-michelson`): Same person: Wikidata Q127234
-- Merged Amadeo Modigliani (`amadeo-modigliani`) into **Amedeo Modigliani** (`amedeo-modigliani`): Same person: Wikidata Q120993
-- Merged Pierre Francois-André Méchain (`pierre-francois-andre-mechain`) into **Pierre Méchain** (`pierre-mechain`): Same person: Wikidata Q311022
-- Merged Jean Perrin (`jean-perrin`) into **Jean Baptiste Perrin** (`jean-baptiste-perrin`): Same person: Wikidata Q134085
-- Merged Dorothy M. Richardson (`dorothy-m-richardson`) into **Dorothy Richardson** (`dorothy-richardson`): Same person: Wikidata Q447268
-- Merged Walter Richard Sickert (`walter-richard-sickert`) into **Walter Sickert** (`walter-sickert`): Same person: Wikidata Q703369
-- Merged Wysława Szymborska (`wyslawa-szymborska`) into **Wisława Szymborska** (`wislawa-szymborska`): Same person: Wikidata Q42552
-- Merged Carleton E. Watkins (`carleton-e-watkins`) into **Carleton Watkins** (`carleton-watkins`): Same person: Wikidata Q2939083
-- Merged Silvius Leopold Weiss (`silvius-leopold-weiss`) into **Sylvius Leopold Weiss** (`sylvius-leopold-weiss`): Same person: Wikidata Q379571
-- Merged Henry Chopin (`henry-chopin`) into **Henri Chopin** (`henri-chopin`): Same person: Henry Chopin's only link is Brion Gysin, Henri Chopin's collaborator
-- Removed the link between Thomas Bewick and William Harvey: Harvey the physician died a century before Bewick was born; Bewick's bio means Harvey the engraver
-- Linked Thomas Bewick and William Harvey, engraver: Bewick's bio: 'Harvey was his favourite pupil and assistant'
-- Removed the link between Pierre Magnol and Antoine Laurent de Jussieu: Magnol died in 1715; Antoine-Laurent de Jussieu was born in 1748
-- Linked Pierre Magnol and Antoine de Jussieu: Magnol's bio: 'Magnol's best-known students were Tournefort and Jussieu'
-- Removed the link between Roger Joseph Boscovich and Carl Jacobi: Boscovich died in 1787; Carl Jacobi was born in 1804. Perhaps Friedrich Heinrich Jacobi (1743–1819), who is in WKW: for Nat to decide
-- Removed the link between Rowland Hill and Richard Price: Price died in 1791, four years before Hill was born. Hill's bio names Priestley, Paine and Price as his friends: probably his father's
-- Removed the link between Michael Faraday and Paul Valéry: Faraday died in 1867; Valéry was born in 1871. Neither bio mentions the other
-- Removed the link between Fanny Mendelssohn and Jules Massenet: Fanny Mendelssohn's bio says she met Massenet in Italy (1839–40), but he was born in 1842
-- Alighiero Boetti: dates `1640 (Turin) – 1994 (Rome)` → `1940 (Turin) – 1994 (Rome)`: Born 1940 not 1640
-- Étienne Bonnot de Condillac: dates `1715 (Grenoble, France) – 1780 (Beaugency)` → `1714 (Grenoble, France) – 1780 (Beaugency)`: Born 1714 not 1715
-- Honoré Daumier: dates `1808 (Marseille) – 1979 (Valmondais, France)` → `1808 (Marseille) – 1879 (Valmondais, France)`: Died 1879 not 1979
-- Marcel Duhamel: dates `1900 – 1966` → `1900 – 1977`: Died 1977 not 1966
-- Albert Einstein: dates `1874 (Ulm, Germany) – 1955 (Princeton, N.J.)` → `1879 (Ulm, Germany) – 1955 (Princeton, N.J.)`: Born 1879 not 1874
-- Johan Barthold Jongkind: dates `1819 (Lattrop, Netherlands) – 1981 (La Côte-Saint-André, France)` → `1819 (Lattrop, Netherlands) – 1891 (La Côte-Saint-André, France)`: Died 1891 not 1981
-- Carl Friedrich von Martius: dates `1814 (Erlangen, Germany) – 1868 (Munich)` → `1794 (Erlangen, Germany) – 1868 (Munich)`: Born 1794 not 1814
-- Titian Peale: dates `1799 (Philadelphia) – 1855 (Philadelphia)` → `1799 (Philadelphia) – 1885 (Philadelphia)`: Died 1885 not 1855
-- William Wordsworth: dates `1770 (Cockermouth, England) – 1950 (Rydal Mount)` → `1770 (Cockermouth, England) – 1850 (Rydal Mount)`: Died 1850 not 1950
-- Christian Friedrich Schönbein: dates `1799 (Metzingen, Germany) – 1866 (Baden-Baden)` → `1799 (Metzingen, Germany) – 1868 (Baden-Baden)`: Died 1868 not 1866
-- Marie Curie: dates `1897 (Warsaw) – 1934 (Sancellemoz, France)` → `1867 (Warsaw) – 1934 (Sancellemoz, France)`: Born 1867 not 1897
-- Luise Gottsched: dates `1713 (Danzig, now Gdańsk, Poland) – 1870 (Leipzig, Germany)` → `1713 (Danzig, now Gdańsk, Poland) – 1762 (Leipzig, Germany)`: Died 1762 not 1870
-- Paul Muldoon: dates `1952` → `1951`: Born 1951 not 1952
+None.
 
-## Links to deleted names, dropped (8)
+## Links to deleted names, dropped (14)
 
 - Alexander Calder → WordPress 4609
-- Albert Einstein → WordPress 6194
 - Albert Gleizes → WordPress 4609
+- Johann Wolfgang von Goethe → WordPress 5459
+- Johann Wolfgang von Goethe → WordPress 7654
 - Barbara Hepworth → WordPress 4609
+- Johann Gottfried Herder → WordPress 5459
+- Johann Gottfried Herder → WordPress 7654
+- Ray Johnson → WordPress 4435
 - Antonio Salieri → WordPress 6166
-- Christo → WordPress 7631
-- John Flamsteed → WordPress 6889
+- Friedrich Schiller → WordPress 5459
+- Friedrich Schiller → WordPress 7654
+- Christoph Martin Wieland → WordPress 5459
+- Christoph Martin Wieland → WordPress 7654
 - Alexandra Exter → WordPress 4609
 
 ## Links to self, dropped (0)
 
 None.
 
-## Records dropped (1)
+## Records dropped (50)
 
-- Lucio Fontana (WordPress 7631, status draft)
+- R. Buckminster Fuller (WordPress 4435, status trash)
+- Henry Chopin (WordPress 4481, status trash)
+- Carl Gustav Jung (WordPress 4640, status trash)
+- Natalya Goncharova (WordPress 4741, status trash)
+- Natan Altman (WordPress 4748, status trash)
+- Pierre-André Méchain (WordPress 4879, status trash)
+- C. P. E. Bach (WordPress 4897, status trash)
+- J. C. Bach (WordPress 4900, status trash)
+- Sylvius Leopold Weiss (WordPress 4904, status trash)
+- Anders Lexell (WordPress 4917, status trash)
+- Thomas Babbington Macaulay (WordPress 4970, status trash)
+- Élisabeth Vigée-Le Brun (WordPress 5058, status trash)
+- Jakob Grimm (WordPress 5080, status trash)
+- Joseph Fraunhofer (WordPress 5121, status trash)
+- Albert Abraham Michelson (WordPress 5175, status trash)
+- Ernst von Brücke (WordPress 5177, status trash)
+- Pierre Francois-André Méchain (WordPress 5224, status trash)
+- Jean Perrin (WordPress 5246, status trash)
+- Carleton E. Watkins (WordPress 5298, status trash)
+- Christoph Wilhelm Friedrich Hufeland (WordPress 5434, status trash)
+- Carl Philipp Emmanuel Bach (WordPress 5455, status trash)
+- Christoph Wilhelm Hufeland (WordPress 5459, status trash)
+- Niccolò Jomelli (WordPress 5471, status trash)
+- Pietro Antonio Locatelli (WordPress 5472, status trash)
+- Aleksandr Blok (WordPress 5591, status trash)
+- William Harvey (WordPress 5718, status trash)
+- E. M. Cioran (WordPress 5854, status trash)
+- Dorothy M. Richardson (WordPress 5992, status trash)
+- C. G. Jung (WordPress 6040, status trash)
+- W. E. B. DuBois (WordPress 6047, status trash)
+- Scott Fitzgerald (WordPress 6074, status trash)
+- Amadeo Modigliani (WordPress 6075, status trash)
+- Alexei Kruchenykh (WordPress 6093, status trash)
+- Walter Richard Sickert (WordPress 6128, status trash)
+- Hilda Doolittle (WordPress 6165, status trash)
+- Jean-Baptiste Perrin (WordPress 6192, status trash)
+- Bertholt Brecht (WordPress 6197, status trash)
+- Wysława Szymborska (WordPress 6417, status trash)
+- Mily Balakireff (WordPress 6473, status trash)
+- Kornei Chukovsky (WordPress 6552, status trash)
+- Franz Fanon (WordPress 6844, status trash)
+- Antoine Henri Becquerel (WordPress 6986, status trash)
+- Constantin Stanislavski (WordPress 7013, status trash)
+-  (WordPress 7102, status trash)
+-  (WordPress 7261, status trash)
+-  (WordPress 7262, status trash)
+-  (WordPress 7642, status draft)
+- Christoph Wilhelm Hufeland (WordPress 7654, status trash)
+- Adrien-Henri de Jussieu (WordPress 7656, status trash)
+- Adrien-Henri de Jussieu (WordPress 7657, status trash)
 
-## Records with no title, named from their first and last names (3)
+## Records with no title, named from their first and last names (0)
 
-- J. M. Barrie (WordPress 7102)
-- Jørn Utzon (WordPress 7261)
-- Jørn Utzon (WordPress 7262)
+None.
 
-## Duplicate records merged (26)
+## Duplicate records merged (23)
 
 Names that match once accents and case are ignored. The first record is kept and the others' links, sources, dates and professions are added to it.
 
 - **Maxime du Camp** (WordPress 3424, publish) ← Maxime Du Camp (5356, pending)
 - **Thomas Mann** (WordPress 3838, publish) ← Thomas Mann (6589, pending)
-- **Jean Baptiste Perrin** (WordPress 4007, publish) ← Jean-Baptiste Perrin (6192, pending)
 - **Henri-Victor Regnault** (WordPress 4067, publish) ← Henri Victor Regnault (5011, pending)
 - **Louis Jacques Thénard** (WordPress 4246, publish) ← Louis-Jacques Thénard (5273, pending)
 - **Lou Harrison** (WordPress 4429, pending) ← Lou Harrison (6582, pending)
@@ -129,8 +120,6 @@ Names that match once accents and case are ignored. The first record is kept and
 - **Earl Hines** (WordPress 6142, pending) ← Earl Hines (6724, pending)
 - **Melvyn Bragg** (WordPress 6291, pending) ← Melvyn Bragg (6573, pending)
 - **Chinua Achebe** (WordPress 6845, pending) ← Chinua Achebe (6962, pending)
-- **J. M. Barrie** (WordPress 7103, pending) ← J. M. Barrie (7102, pending)
-- **Jørn Utzon** (WordPress 7265, pending) ← Jørn Utzon (7261, pending), Jørn Utzon (7262, pending)
 
 ## Dates that couldn't be parsed (0)
 
@@ -138,13 +127,9 @@ Names that match once accents and case are ignored. The first record is kept and
 
 None.
 
-## Repeated source links, dropped (5)
+## Repeated source links, dropped (0)
 
-- George Cruikshank: https://www.lib.rochester.edu/index.cfm?PAGE=2486
-- Claude Parent: https://www.wallpaper.com/design/remembering-the-life-of-the-provocative-architect-claude-parent
-- Roland Petit: https://www.factmonster.com/ce6/people/A0838616.html
-- Denise Levertov: https://www.poets.org/poetsorg/poet/denise-levertov
-- John Flamsteed: https://scienceworld.wolfram.com/biography/Flamsteed.html
+None.
 
 ## Different people with the same name (0)
 
