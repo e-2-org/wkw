@@ -24,7 +24,7 @@ scripts:
 				<h2 class="entry-title">Examples</h2>
 				<ul class="wkw-sparql-examples">
 				{%- for ex in site.data.sparql_examples %}
-					<li><button type="button" class="wkw-sparql-example" data-query="{{ ex.query | escape }}">{{ ex.title }}</button>: {{ ex.description }}</li>
+					<li><a href="#sparql-query" role="button" class="wkw-sparql-example" data-query="{{ ex.query | escape }}">{{ ex.title }}</a>: {{ ex.description }}</li>
 				{%- endfor %}
 				</ul>
 				<h2 class="entry-title">Query</h2>
