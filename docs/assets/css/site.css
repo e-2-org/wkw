@@ -46,3 +46,21 @@
 .wkw-network-page .wkwpanel .wkwpanel-content { background-color: #178f4c; }
 /* clicking a level 2 name makes them the focus */
 .wkw-field-page .texts.level2 { cursor: pointer; }
+
+/* phones and small tablets */
+/* the controls and help at the foot of the field and network stay inside the screen */
+.wkw-field-controls, .wkw-field-page .wkw-field-help { right: 1.5em; }
+#wkw-field-name { min-width: 0; }
+@media (max-width: 1023px) {
+    /* the bio panel: less margin round it, and sized to the visible screen (dvh leaves out the
+       browser's address bar, which 100vh counts) */
+    .wkwpanel .wkwpanel-content { margin: .75em; padding: 1.25em; border-radius: 1.25em; }
+    .wkwpanel .wkwpanel-content h1 { font-size: 2.5em; padding-right: 1em; }
+    .wkwpanel .wkwpanel-content .wkwpanel-content-bio { height: calc(100vh - 9em); height: calc(100dvh - 9em); }
+    .wkwpanel button.wkwpanel-close { right: 1em; top: 1em; }
+}
+@media (max-width: 600px) {
+    .wkw-field-controls, .wkw-field-page .wkw-field-help { left: 1em; right: 1em; bottom: .75em; }
+    .wkw-field-page .wkw-field-help, .wkw-field-controls .wkw-field-help { font-size: 75%; }
+    #wkw-field-layout { padding: .4em .9em; }
+}

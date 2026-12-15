@@ -118,7 +118,9 @@
     editor.addEventListener('keydown', e => {
         if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); run(); }
     });
-    document.querySelectorAll('.wkw-sparql-example').forEach(b => b.addEventListener('click', () => {
+    /* the examples are links, not buttons, so a long title wraps like the text after it */
+    document.querySelectorAll('.wkw-sparql-example').forEach(b => b.addEventListener('click', e => {
+        e.preventDefault();
         editor.value = withPrefixes(b.dataset.query);
         run();
         editor.scrollIntoView({ behavior: 'smooth', block: 'start' });

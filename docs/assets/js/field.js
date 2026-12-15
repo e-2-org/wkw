@@ -23,8 +23,9 @@
     const gl = zoomLayer.append('g').attr('class', 'links');
     const gn = zoomLayer.append('g').attr('class', 'nodes');
     const gt = zoomLayer.append('g').attr('class', 'labels');
-    svg.call(d3.zoom().scaleExtent([0.2, 4]).filter(e => e.type === 'wheel' || e.target === bg.node() || e.touches)
-        .on('zoom', e => zoomLayer.attr('transform', e.transform)))
+    const zoom = d3.zoom().scaleExtent([0.2, 4]).filter(e => e.type === 'wheel' || e.target === bg.node() || e.touches)
+        .on('zoom', e => zoomLayer.attr('transform', e.transform));
+    svg.call(zoom)
         .on('dblclick.zoom', null);
 
     function size() {
@@ -96,7 +97,9 @@
                 text.attr('x', d => d.x).attr('y', d => d.y);
             });
         setCentre(centre());
-        if (byId.get(id)[2]) showBio(id); else hideBio();
+        /* below the breakpoint the panel covers the whole field, so on a phone the field shows first
+           and tapping the name in the middle opens the bio */
+        if (byId.get(id)[2] && width >= breakpoint) showBio(id); else hideBio();
     }
 
     function dragstarted(e, d) {
@@ -158,5 +161,10 @@
         const fromHash = () => decodeURIComponent(location.hash.slice(1)) || el.dataset.start;
         window.addEventListener('hashchange', () => show(fromHash()));
         show(fromHash());
+        /* the field is laid out for a desktop window, so a phone starts zoomed out round the middle */
+        if (width < 600) {
+            const k = 0.7;
+            svg.call(zoom.transform, d3.zoomIdentity.translate(width / 2 * (1 - k), height / 2 * (1 - k)).scale(k));
+        }
     });
 })();
