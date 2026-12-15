@@ -1,3 +1,8 @@
 person,qid,note
-william-harvey-engraver,Q8010985,added in corrections.csv
-antoine-de-jussieu,Q435674,added in corrections.csv
+william-harvey-illustrator,Q8010985,"Bewick's pupil, the engraver (1796–1866)"
+william-harvey-physician,Q93128,"The physician (1578–1657), as matched in October before WordPress renamed the record"
+antoine-de-jussieu,Q435674,"Magnol's pupil (1686–1758)"
+erich-fromm,Q57085,"The psychoanalyst (1900–1980), matched in October; in December Wikidata's English label read ""Erick Fromm"""
+kenneth-clark,Q371258,"The art historian (1903–1983), matched in October; a search now also finds the American psychologist"
+saul-bass,Q536884,"The graphic designer (1920–1996), matched in October; in December Wikidata's English label read ""Saul Basura"""
+thomas-babington-macaulay,Q315989,"The historian (1800–1859), matched in October; a search now also finds two later namesakes"

@@ -12,14 +12,24 @@ one reads the previous one's output from `data/`.
 
 ## 1. Load the WordPress database
 
-`export_wp.py` reads `_dump/ng_culturalcartography_net.sql` from a throwaway MariaDB container.
-`_dump/` holds the original WordPress and MediaWiki install and the database dump. It isn't in
-git, because it contains passwords and users' details.
+`export_wp.py` reads a dump of the site's database, `ng_culturalcartography_net`, loaded into a
+throwaway MariaDB container. The dumps are in `_dump/`, with the original WordPress and MediaWiki
+install. It isn't in git, because the dumps contain passwords and users' details.
+
+| Dump | Taken |
+|---|---|
+| `ng_culturalcartography_net.sql` | 19 October 2026, with phpMyAdmin, from MariaDB 10.3 |
+| `ng_culturalcartography_net-2026-12-15.sql` | 15 December 2026, from the nightly Borg backup, MariaDB 11.8 |
+
+Use the latest. A newer one can be extracted from the server's Borg backup
+(`server-config/scripts/borgmatic/README.md`, "The dump file, without restoring it"), or made on
+the server with `mariadb-dump --single-transaction ng_culturalcartography_net`. Dumps from the
+current server need MariaDB 11.8 to load: they start with a line older versions reject.
 
 ```bash
 docker run -d --rm --name wkw-db -e MARIADB_ALLOW_EMPTY_ROOT_PASSWORD=1 -e MARIADB_DATABASE=wkw \
-  -v "$PWD/_dump/ng_culturalcartography_net.sql:/docker-entrypoint-initdb.d/wkw.sql:ro,Z" \
-  docker.io/library/mariadb:10.11
+  -v "$PWD/_dump/ng_culturalcartography_net-2026-12-15.sql:/docker-entrypoint-initdb.d/wkw.sql:ro,Z" \
+  docker.io/library/mariadb:11.8.6
 # wait until this prints a number (about a minute), then run the export
 docker exec wkw-db mariadb -uroot wkw -e "select count(*) from wp_posts"
 python3 -I tools/export_wp.py

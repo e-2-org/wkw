@@ -73,6 +73,8 @@
     schema:deathDate "1876-02-18"^^xsd:date ;
     schema:deathPlace wd:Q90 .
 
+<https://culturalcartography.net/names/adrien-henri-de-jussieu/#person> schema:deathPlace wd:Q90 .
+
 <https://culturalcartography.net/names/agnes-varda/#person> schema:birthDate "1928-05-30"^^xsd:date ;
     schema:birthPlace wd:Q208713 ;
     schema:deathDate "2019-03-29"^^xsd:date ;
@@ -84,14 +86,12 @@
     schema:deathPlace wd:Q1794 .
 
 <https://culturalcartography.net/names/akira-kurosawa/#person> schema:birthDate "1910-03-23"^^xsd:date ;
-    schema:birthPlace wd:Q11432209 ;
     schema:deathDate "1998-09-06"^^xsd:date ;
     schema:deathPlace wd:Q11251371 .
 
 <https://culturalcartography.net/names/alan-lomax/#person> schema:birthDate "1915-01-31"^^xsd:date ;
     schema:birthPlace wd:Q16559 ;
-    schema:deathDate "2002-07-19"^^xsd:date ;
-    schema:deathPlace wd:Q952992 .
+    schema:deathDate "2002-07-19"^^xsd:date .
 
 <https://culturalcartography.net/names/alban-berg/#person> schema:birthDate "1885-02-09"^^xsd:date ;
     schema:birthPlace wd:Q1741 ;
@@ -249,7 +249,7 @@
     schema:deathPlace wd:Q49111 .
 
 <https://culturalcartography.net/names/alfred-polgar/#person> schema:birthDate "1873-10-17"^^xsd:date ;
-    schema:birthPlace wd:Q1741 ;
+    schema:birthPlace wd:Q259120 ;
     schema:deathDate "1955-04-24"^^xsd:date ;
     schema:deathPlace wd:Q72 .
 
@@ -260,8 +260,7 @@
 
 <https://culturalcartography.net/names/algernon-charles-swinburne/#person> schema:birthDate "1837-04-05"^^xsd:date ;
     schema:birthPlace wd:Q84 ;
-    schema:deathDate "1909-04-10"^^xsd:date ;
-    schema:deathPlace wd:Q2465220 .
+    schema:deathDate "1909-04-10"^^xsd:date .
 
 <https://culturalcartography.net/names/alison-lurie/#person> schema:birthDate "1926-09-03"^^xsd:date ;
     schema:birthPlace wd:Q1297 ;
@@ -296,8 +295,8 @@
 
 <https://culturalcartography.net/names/amelia-earhart/#person> schema:birthDate "1897-07-24"^^xsd:date ;
     schema:birthPlace wd:Q753949 ;
-    schema:deathDate "1939-01-05"^^xsd:date ;
-    schema:deathPlace wd:Q131305 .
+    schema:deathDate "1937-07-02"^^xsd:date ;
+    schema:deathPlace wd:Q98 .
 
 <https://culturalcartography.net/names/ami-argand/#person> schema:birthDate "1750-07-05"^^xsd:date ;
     schema:birthPlace wd:Q71 ;
@@ -427,9 +426,7 @@
     schema:deathDate "1878-01-18"^^xsd:date ;
     schema:deathPlace wd:Q238723 .
 
-<https://culturalcartography.net/names/antoine-de-jussieu/#person> schema:birthDate "1686-07-06"^^xsd:date ;
-    schema:birthPlace wd:Q456 ;
-    schema:deathDate "1758-04-22"^^xsd:date ;
+<https://culturalcartography.net/names/antoine-de-jussieu/#person> schema:birthPlace wd:Q456 ;
     schema:deathPlace wd:Q90 .
 
 <https://culturalcartography.net/names/anton-chekhov/#person> schema:birthDate "1860-01-29"^^xsd:date ;
@@ -510,8 +507,7 @@
     schema:deathPlace wd:Q84 .
 
 <https://culturalcartography.net/names/arnold-bennett/#person> schema:birthDate "1867-05-27"^^xsd:date ;
-    schema:deathDate "1931-03-27"^^xsd:date ;
-    schema:deathPlace wd:Q179351 .
+    schema:deathDate "1931-03-27"^^xsd:date .
 
 <https://culturalcartography.net/names/arnold-zweig/#person> schema:birthDate "1887-11-10"^^xsd:date ;
     schema:birthPlace wd:Q66013 ;
@@ -531,10 +527,9 @@
 <https://culturalcartography.net/names/art-blakey/#person> schema:birthDate "1919-10-11"^^xsd:date ;
     schema:birthPlace wd:Q1342 ;
     schema:deathDate "1990-10-16"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathPlace wd:Q11299 .
 
-<https://culturalcartography.net/names/art-tatum/#person> schema:birthDate "1909-10-13"^^xsd:date ;
-    schema:birthPlace wd:Q49239 ;
+<https://culturalcartography.net/names/art-tatum/#person> schema:birthPlace wd:Q49239 ;
     schema:deathDate "1956-11-05"^^xsd:date ;
     schema:deathPlace wd:Q65 .
 
@@ -549,7 +544,6 @@
     schema:deathPlace wd:Q35381 .
 
 <https://culturalcartography.net/names/arthur-cayley/#person> schema:birthDate "1821-08-16"^^xsd:date ;
-    schema:birthPlace wd:Q2500974 ;
     schema:deathDate "1895-01-26"^^xsd:date ;
     schema:deathPlace wd:Q350 .
 
@@ -584,7 +578,6 @@
     schema:deathPlace wd:Q11299 .
 
 <https://culturalcartography.net/names/arthur-rimbaud/#person> schema:birthDate "1854-10-20"^^xsd:date ;
-    schema:birthPlace wd:Q2960786 ;
     schema:deathDate "1891-11-10"^^xsd:date ;
     schema:deathPlace wd:Q23482 .
 
@@ -862,8 +855,7 @@
 <https://culturalcartography.net/names/brian-ferneyhough/#person> schema:birthDate "1943-01-16"^^xsd:date ;
     schema:birthPlace wd:Q6225 .
 
-<https://culturalcartography.net/names/brian-houghton-hodgson/#person> schema:birthDate "1800-02-01"^^xsd:date ;
-    schema:birthPlace wd:Q2715192 ;
+<https://culturalcartography.net/names/brian-houghton-hodgson/#person> schema:birthPlace wd:Q2715192 ;
     schema:deathDate "1894-05-23"^^xsd:date ;
     schema:deathPlace wd:Q84 .
 
@@ -901,7 +893,7 @@
 <https://culturalcartography.net/names/bud-powell/#person> schema:birthDate "1924-09-27"^^xsd:date ;
     schema:birthPlace wd:Q189074 ;
     schema:deathDate "1966-07-31"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathPlace wd:Q18419 .
 
 <https://culturalcartography.net/names/burt-bacharach/#person> schema:birthDate "1928-05-12"^^xsd:date ;
     schema:deathDate "2023-02-08"^^xsd:date ;
@@ -949,8 +941,7 @@
 
 <https://culturalcartography.net/names/carl-jung/#person> schema:birthDate "1875-07-26"^^xsd:date ;
     schema:birthPlace wd:Q69413 ;
-    schema:deathDate "1961-06-06"^^xsd:date ;
-    schema:deathPlace wd:Q69216 .
+    schema:deathDate "1961-06-06"^^xsd:date .
 
 <https://culturalcartography.net/names/carl-nielsen/#person> schema:birthDate "1865-06-09"^^xsd:date ;
     schema:birthPlace wd:Q7563774 ;
@@ -964,7 +955,8 @@
 
 <https://culturalcartography.net/names/carl-rakosi/#person> schema:birthDate "1903-11-06"^^xsd:date ;
     schema:birthPlace wd:Q30 ;
-    schema:deathDate "2004-06-25"^^xsd:date .
+    schema:deathDate "2004-06-25"^^xsd:date ;
+    schema:deathPlace wd:Q62 .
 
 <https://culturalcartography.net/names/carl-ritter/#person> schema:birthDate "1779-08-07"^^xsd:date ;
     schema:birthPlace wd:Q40623 ;
@@ -1018,8 +1010,7 @@
 
 <https://culturalcartography.net/names/carol-reed/#person> schema:birthDate "1906-12-30"^^xsd:date ;
     schema:birthPlace wd:Q2465220 ;
-    schema:deathDate "1976-04-25"^^xsd:date ;
-    schema:deathPlace wd:Q743535 .
+    schema:deathDate "1976-04-25"^^xsd:date .
 
 <https://culturalcartography.net/names/carole-king/#person> schema:birthPlace wd:Q11299 .
 
@@ -1057,7 +1048,6 @@
     schema:deathPlace wd:Q490 .
 
 <https://culturalcartography.net/names/chantal-akerman/#person> schema:birthDate "1950-06-06"^^xsd:date ;
-    schema:birthPlace wd:Q192859 ;
     schema:deathDate "2015-10-05"^^xsd:date ;
     schema:deathPlace wd:Q210720 .
 
@@ -1073,8 +1063,7 @@
 
 <https://culturalcartography.net/names/charles-burney/#person> schema:birthDate "1726-04-07"^^xsd:date ;
     schema:birthPlace wd:Q201970 ;
-    schema:deathDate "1814-04-12"^^xsd:date ;
-    schema:deathPlace wd:Q743535 .
+    schema:deathDate "1814-04-12"^^xsd:date .
 
 <https://culturalcartography.net/names/charles-coulomb/#person> schema:birthDate "1736-06-14"^^xsd:date ;
     schema:birthPlace wd:Q134346 ;
@@ -1155,8 +1144,7 @@
 
 <https://culturalcartography.net/names/charles-sheeler/#person> schema:birthDate "1883-07-16"^^xsd:date ;
     schema:birthPlace wd:Q1345 ;
-    schema:deathDate "1965-05-07"^^xsd:date ;
-    schema:deathPlace wd:Q1233173 .
+    schema:deathDate "1965-05-07"^^xsd:date .
 
 <https://culturalcartography.net/names/charles-sturt/#person> schema:birthDate "1795-04-28"^^xsd:date ;
     schema:birthPlace wd:Q80338 ;
@@ -1170,8 +1158,7 @@
 
 <https://culturalcartography.net/names/charlie-chaplin/#person> schema:birthDate "1889-04-16"^^xsd:date ;
     schema:birthPlace wd:Q1231883 ;
-    schema:deathDate "1977-12-25"^^xsd:date ;
-    schema:deathPlace wd:Q57110 .
+    schema:deathDate "1977-12-25"^^xsd:date .
 
 <https://culturalcartography.net/names/charlie-christian/#person> schema:birthDate "1916-07-29"^^xsd:date ;
     schema:birthPlace wd:Q144856 ;
@@ -1246,14 +1233,9 @@
     schema:deathDate "1760-05-10"^^xsd:date ;
     schema:deathPlace wd:Q2973 .
 
-<https://culturalcartography.net/names/christoph-wilhelm-hufeland/#person> schema:birthDate "1762-08-12"^^xsd:date ;
-    schema:birthPlace wd:Q518368 ;
-    schema:deathDate "1836-08-25"^^xsd:date ;
-    schema:deathPlace wd:Q64 .
-
 <https://culturalcartography.net/names/christopher-smart/#person> schema:birthDate "1722-04-11"^^xsd:date ;
     schema:birthPlace wd:Q2695776 ;
-    schema:deathDate "1771-05-21"^^xsd:date ;
+    schema:deathDate "1771-05-20"^^xsd:date ;
     schema:deathPlace wd:Q84 .
 
 <https://culturalcartography.net/names/christopher-wren/#person> schema:deathPlace wd:Q84 .
@@ -1264,8 +1246,7 @@
     schema:deathPlace wd:Q773432 .
 
 <https://culturalcartography.net/names/chuck-close/#person> schema:birthPlace wd:Q1055861 ;
-    schema:deathDate "2021-08-19"^^xsd:date ;
-    schema:deathPlace wd:Q3452069 .
+    schema:deathDate "2021-08-19"^^xsd:date .
 
 <https://culturalcartography.net/names/cid-corman/#person> schema:birthPlace wd:Q100 ;
     schema:deathPlace wd:Q34600 .
@@ -1299,7 +1280,7 @@
     schema:deathPlace wd:Q223140 .
 
 <https://culturalcartography.net/names/claude-debussy/#person> schema:birthDate "1862-08-22"^^xsd:date ;
-    schema:birthPlace wd:Q60847808 ;
+    schema:birthPlace wd:Q185075 ;
     schema:deathDate "1918-03-25"^^xsd:date ;
     schema:deathPlace wd:Q194420 .
 
@@ -1395,8 +1376,7 @@
     schema:deathDate "2012-12-05"^^xsd:date ;
     schema:deathPlace wd:Q54217 .
 
-<https://culturalcartography.net/names/david-alfaro-siqueiros/#person> schema:birthDate "1896-12-29"^^xsd:date ;
-    schema:birthPlace wd:Q61302 ;
+<https://culturalcartography.net/names/david-alfaro-siqueiros/#person> schema:birthPlace wd:Q61302 ;
     schema:deathDate "1974-01-06"^^xsd:date ;
     schema:deathPlace wd:Q204245 .
 
@@ -1409,7 +1389,6 @@
     schema:deathPlace wd:Q84 .
 
 <https://culturalcartography.net/names/david-bowie/#person> schema:birthDate "1947-01-08"^^xsd:date ;
-    schema:birthPlace wd:Q146690 ;
     schema:deathDate "2016-01-10"^^xsd:date ;
     schema:deathPlace wd:Q1592949 .
 
@@ -1454,7 +1433,7 @@
 <https://culturalcartography.net/names/david-tudor/#person> schema:birthDate "1926-01-20"^^xsd:date ;
     schema:birthPlace wd:Q1345 ;
     schema:deathDate "1996-08-13"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathPlace wd:Q7819000 .
 
 <https://culturalcartography.net/names/derek-walcott/#person> schema:birthDate "1930-01-23"^^xsd:date ;
     schema:birthPlace wd:Q41699 ;
@@ -1481,8 +1460,7 @@
 
 <https://culturalcartography.net/names/django-reinhardt/#person> schema:birthDate "1910-01-23"^^xsd:date ;
     schema:birthPlace wd:Q2371918 ;
-    schema:deathDate "1953-05-16"^^xsd:date ;
-    schema:deathPlace wd:Q250106 .
+    schema:deathDate "1953-05-16"^^xsd:date .
 
 <https://culturalcartography.net/names/djuna-barnes/#person> schema:birthDate "1892-06-12"^^xsd:date ;
     schema:birthPlace wd:Q3453220 ;
@@ -1502,7 +1480,7 @@
 <https://culturalcartography.net/names/doc-pomus/#person> schema:birthDate "1925-01-27"^^xsd:date ;
     schema:birthPlace wd:Q18419 ;
     schema:deathDate "1991-03-14"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathPlace wd:Q11299 .
 
 <https://culturalcartography.net/names/don-de-lillo/#person> schema:birthDate "1936-11-20"^^xsd:date ;
     schema:birthPlace wd:Q18426 .
@@ -1542,14 +1520,13 @@
     schema:deathPlace wd:Q1085 .
 
 <https://culturalcartography.net/names/e-m-forster/#person> schema:birthDate "1879-01-01"^^xsd:date ;
-    schema:birthPlace wd:Q84 ;
     schema:deathDate "1970-06-07"^^xsd:date ;
     schema:deathPlace wd:Q6225 .
 
 <https://culturalcartography.net/names/eadweard-muybridge/#person> schema:birthDate "1830-04-09"^^xsd:date ;
     schema:birthPlace wd:Q2321706 ;
     schema:deathDate "1904-05-08"^^xsd:date ;
-    schema:deathPlace wd:Q32508 .
+    schema:deathPlace wd:Q2321706 .
 
 <https://culturalcartography.net/names/earl-hines/#person> schema:birthDate "1903-12-28"^^xsd:date ;
     schema:birthPlace wd:Q1130401 ;
@@ -1639,7 +1616,6 @@
     schema:deathPlace wd:Q84 .
 
 <https://culturalcartography.net/names/edward-carpenter/#person> schema:birthDate "1844-08-29"^^xsd:date ;
-    schema:birthPlace wd:Q989616 ;
     schema:deathDate "1929-06-28"^^xsd:date ;
     schema:deathPlace wd:Q213465 .
 
@@ -1718,12 +1694,12 @@
 <https://culturalcartography.net/names/eli-lotar/#person> schema:birthDate "1905-01-30"^^xsd:date ;
     schema:birthPlace wd:Q200126 ;
     schema:deathDate "1969-05-10"^^xsd:date ;
-    schema:deathPlace wd:Q90 .
+    schema:deathPlace wd:Q321621 .
 
 <https://culturalcartography.net/names/elia-kazan/#person> schema:birthDate "1909-09-07"^^xsd:date ;
     schema:birthPlace wd:Q16869 ;
     schema:deathDate "2003-09-28"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathPlace wd:Q11299 .
 
 <https://culturalcartography.net/names/elie-wiesel/#person> schema:birthDate "1928-09-30"^^xsd:date ;
     schema:birthPlace wd:Q16898380 ;
@@ -1751,7 +1727,8 @@
 
 <https://culturalcartography.net/names/elizabeth-elstob/#person> schema:birthDate "1683-10-09"^^xsd:date ;
     schema:birthPlace wd:Q1425428 ;
-    schema:deathDate "1756-05-30"^^xsd:date .
+    schema:deathDate "1756-05-30"^^xsd:date ;
+    schema:deathPlace wd:Q1854684 .
 
 <https://culturalcartography.net/names/elizabeth-palmer-peabody/#person> schema:birthDate "1804-05-16"^^xsd:date ;
     schema:birthPlace wd:Q403428 ;
@@ -1774,6 +1751,7 @@
     schema:deathPlace wd:Q14707319 .
 
 <https://culturalcartography.net/names/else-lasker-schuler/#person> schema:birthDate "1869-02-11"^^xsd:date ;
+    schema:birthPlace wd:Q702259 ;
     schema:deathDate "1945-01-22"^^xsd:date ;
     schema:deathPlace wd:Q1218 .
 
@@ -1844,8 +1822,7 @@
 
 <https://culturalcartography.net/names/enrico-betti/#person> schema:birthDate "1823-10-21"^^xsd:date ;
     schema:birthPlace wd:Q13376 ;
-    schema:deathDate "1892-08-11"^^xsd:date ;
-    schema:deathPlace wd:Q18490554 .
+    schema:deathDate "1892-08-11"^^xsd:date .
 
 <https://culturalcartography.net/names/enrico-prampolini/#person> schema:birthDate "1894-04-20"^^xsd:date ;
     schema:birthPlace wd:Q279 ;
@@ -1859,8 +1836,12 @@
 
 <https://culturalcartography.net/names/eric-dolphy/#person> schema:birthDate "1928-06-20"^^xsd:date ;
     schema:birthPlace wd:Q65 ;
-    schema:deathDate "1964-06-29"^^xsd:date ;
-    schema:deathPlace wd:Q56036 .
+    schema:deathDate "1964-06-29"^^xsd:date .
+
+<https://culturalcartography.net/names/erich-fromm/#person> schema:birthDate "1900-03-23"^^xsd:date ;
+    schema:birthPlace wd:Q1794 ;
+    schema:deathDate "1980-03-18"^^xsd:date ;
+    schema:deathPlace wd:Q69961 .
 
 <https://culturalcartography.net/names/erich-kastner/#person> schema:birthDate "1899-02-23"^^xsd:date ;
     schema:birthPlace wd:Q1731 ;
@@ -1928,8 +1909,7 @@
 
 <https://culturalcartography.net/names/ernst-mach/#person> schema:birthDate "1838-02-18"^^xsd:date ;
     schema:birthPlace wd:Q11341603 ;
-    schema:deathDate "1916-02-19"^^xsd:date ;
-    schema:deathPlace wd:Q542921 .
+    schema:deathDate "1916-02-19"^^xsd:date .
 
 <https://culturalcartography.net/names/ernst-mayr/#person> schema:birthDate "1904-07-05"^^xsd:date ;
     schema:birthPlace wd:Q3994 ;
@@ -1949,7 +1929,7 @@
 <https://culturalcartography.net/names/ernst-von-glasersfeld/#person> schema:birthDate "1917-03-08"^^xsd:date ;
     schema:birthPlace wd:Q1726 ;
     schema:deathDate "2010-11-12"^^xsd:date ;
-    schema:deathPlace wd:Q54163 .
+    schema:deathPlace wd:Q2437287 .
 
 <https://culturalcartography.net/names/ernst-wilhelm-von-brucke/#person> schema:birthDate "1819-06-06"^^xsd:date ;
     schema:birthPlace wd:Q64 ;
@@ -2010,13 +1990,12 @@
     schema:deathPlace wd:Q60 .
 
 <https://culturalcartography.net/names/evelyn-waugh/#person> schema:birthDate "1903-10-28"^^xsd:date ;
-    schema:deathDate "1966-04-10"^^xsd:date ;
-    schema:deathPlace wd:Q2330739 .
+    schema:deathDate "1966-04-10"^^xsd:date .
 
 <https://culturalcartography.net/names/ewan-mccoll/#person> schema:birthDate "1915-01-25"^^xsd:date ;
-    schema:birthPlace wd:Q47952 ;
+    schema:birthPlace wd:Q4975790 ;
     schema:deathDate "1989-10-22"^^xsd:date ;
-    schema:deathPlace wd:Q123372 .
+    schema:deathPlace wd:Q7373850 .
 
 <https://culturalcartography.net/names/f-scott-fitzgerald/#person> schema:birthDate "1896-09-24"^^xsd:date ;
     schema:birthPlace wd:Q28848 ;
@@ -2055,8 +2034,7 @@
 
 <https://culturalcartography.net/names/felix-bloch/#person> schema:birthDate "1905-10-23"^^xsd:date ;
     schema:birthPlace wd:Q72 ;
-    schema:deathDate "1983-09-10"^^xsd:date ;
-    schema:deathPlace wd:Q72 .
+    schema:deathDate "1983-09-10"^^xsd:date .
 
 <https://culturalcartography.net/names/felix-guattari/#person> schema:birthDate "1930-03-30"^^xsd:date ;
     schema:birthPlace wd:Q818297 ;
@@ -2125,8 +2103,7 @@
     schema:deathDate "1939-06-26"^^xsd:date ;
     schema:deathPlace wd:Q209021 .
 
-<https://culturalcartography.net/names/francesco-geminiani/#person> schema:birthDate "1687-12-05"^^xsd:date ;
-    schema:birthPlace wd:Q13373 ;
+<https://culturalcartography.net/names/francesco-geminiani/#person> schema:birthPlace wd:Q13373 ;
     schema:deathDate "1762-09-17"^^xsd:date ;
     schema:deathPlace wd:Q1761 .
 
@@ -2187,8 +2164,7 @@
 
 <https://culturalcartography.net/names/frank-gehry/#person> schema:birthDate "1929-02-28"^^xsd:date ;
     schema:birthPlace wd:Q172 ;
-    schema:deathDate "2025-12-05"^^xsd:date ;
-    schema:deathPlace wd:Q47164 .
+    schema:deathDate "2025-12-05"^^xsd:date .
 
 <https://culturalcartography.net/names/frank-lloyd-wright/#person> schema:birthDate "1867-06-08"^^xsd:date ;
     schema:birthPlace wd:Q1569965 ;
@@ -2264,14 +2240,13 @@
     schema:deathDate "1934-06-10"^^xsd:date ;
     schema:deathPlace wd:Q251748 .
 
-<https://culturalcartography.net/names/frederick-douglass/#person> schema:birthPlace wd:Q511084 ;
+<https://culturalcartography.net/names/frederick-douglass/#person> schema:birthPlace wd:Q753682 ;
     schema:deathDate "1895-02-20"^^xsd:date ;
     schema:deathPlace wd:Q61 .
 
 <https://culturalcartography.net/names/frederick-law-olmsted/#person> schema:birthDate "1822-04-26"^^xsd:date ;
     schema:birthPlace wd:Q33486 ;
-    schema:deathDate "1903-08-28"^^xsd:date ;
-    schema:deathPlace wd:Q816096 .
+    schema:deathDate "1903-08-28"^^xsd:date .
 
 <https://culturalcartography.net/names/freya-stark/#person> schema:birthDate "1893-01-31"^^xsd:date ;
     schema:birthPlace wd:Q90 ;
@@ -2300,8 +2275,7 @@
 
 <https://culturalcartography.net/names/friedrich-froebel/#person> schema:birthDate "1782-04-21"^^xsd:date ;
     schema:birthPlace wd:Q310955 ;
-    schema:deathDate "1852-06-21"^^xsd:date ;
-    schema:deathPlace wd:Q1897986 .
+    schema:deathDate "1852-06-21"^^xsd:date .
 
 <https://culturalcartography.net/names/friedrich-gustav-jakob-henle/#person> schema:birthDate "1809-07-09"^^xsd:date ;
     schema:birthPlace wd:Q3075 ;
@@ -2357,14 +2331,12 @@
     schema:deathPlace wd:Q1489 .
 
 <https://culturalcartography.net/names/gabriel-lippmann/#person> schema:birthDate "1845-08-16"^^xsd:date ;
-    schema:birthPlace wd:Q892805 ;
     schema:deathDate "1921-07-13"^^xsd:date ;
     schema:deathPlace wd:Q97 .
 
 <https://culturalcartography.net/names/gabriela-mistral/#person> schema:birthDate "1889-04-07"^^xsd:date ;
     schema:birthPlace wd:Q201007 ;
-    schema:deathDate "1957-01-10"^^xsd:date ;
-    schema:deathPlace wd:Q1583289 .
+    schema:deathDate "1957-01-10"^^xsd:date .
 
 <https://culturalcartography.net/names/gavin-bryars/#person> schema:birthDate "1943-01-16"^^xsd:date ;
     schema:birthPlace wd:Q1000740 .
@@ -2426,8 +2398,7 @@
 
 <https://culturalcartography.net/names/george-gissing/#person> schema:birthDate "1857-11-22"^^xsd:date ;
     schema:birthPlace wd:Q216638 ;
-    schema:deathDate "1903-12-28"^^xsd:date ;
-    schema:deathPlace wd:Q270294 .
+    schema:deathDate "1903-12-28"^^xsd:date .
 
 <https://culturalcartography.net/names/george-henry-lewes/#person> schema:birthDate "1817-04-18"^^xsd:date ;
     schema:birthPlace wd:Q84 ;
@@ -2657,7 +2628,7 @@
     schema:deathDate "1937-07-20"^^xsd:date ;
     schema:deathPlace wd:Q220 .
 
-<https://culturalcartography.net/names/guillaume-de-l-hopital/#person> schema:birthDate "1661"^^xsd:gYear ;
+<https://culturalcartography.net/names/guillaume-de-l-hopital/#person> schema:birthDate "1661-06-07"^^xsd:date ;
     schema:birthPlace wd:Q90 ;
     schema:deathDate "1704-02-02"^^xsd:date ;
     schema:deathPlace wd:Q90 .
@@ -2694,7 +2665,6 @@
 
 <https://culturalcartography.net/names/gustave-le-gray/#person> schema:birthDate "1820-08-30"^^xsd:date ;
     schema:birthPlace wd:Q236136 ;
-    schema:deathDate "1884-07-30"^^xsd:date ;
     schema:deathPlace wd:Q85 .
 
 <https://culturalcartography.net/names/gustave-moreau/#person> schema:birthDate "1826-04-06"^^xsd:date ;
@@ -2720,7 +2690,7 @@
     schema:deathPlace wd:Q1741 .
 
 <https://culturalcartography.net/names/gyorgy-lukacs/#person> schema:birthDate "1885-04-13"^^xsd:date ;
-    schema:birthPlace wd:Q1781 ;
+    schema:birthPlace wd:Q193478 ;
     schema:deathDate "1971-06-04"^^xsd:date ;
     schema:deathPlace wd:Q974038 .
 
@@ -2748,8 +2718,7 @@
 
 <https://culturalcartography.net/names/hanns-eisler/#person> schema:birthDate "1898-07-06"^^xsd:date ;
     schema:birthPlace wd:Q2079 ;
-    schema:deathDate "1962-09-06"^^xsd:date ;
-    schema:deathPlace wd:Q56037 .
+    schema:deathDate "1962-09-06"^^xsd:date .
 
 <https://culturalcartography.net/names/hans-georg-gadamer/#person> schema:birthDate "1900-02-11"^^xsd:date ;
     schema:birthPlace wd:Q3869 ;
@@ -2821,7 +2790,8 @@
 
 <https://culturalcartography.net/names/hedy-lamarr/#person> schema:birthDate "1914-11-09"^^xsd:date ;
     schema:birthPlace wd:Q1741 ;
-    schema:deathDate "2000-01-19"^^xsd:date .
+    schema:deathDate "2000-01-19"^^xsd:date ;
+    schema:deathPlace wd:Q1823331 .
 
 <https://culturalcartography.net/names/heinrich-boll/#person> schema:birthDate "1917-12-21"^^xsd:date ;
     schema:birthPlace wd:Q365 ;
@@ -2904,8 +2874,7 @@
 
 <https://culturalcartography.net/names/henri-cartier-bresson/#person> schema:birthDate "1908-08-22"^^xsd:date ;
     schema:birthPlace wd:Q419367 ;
-    schema:deathDate "2004-08-03"^^xsd:date ;
-    schema:deathPlace wd:Q1093072 .
+    schema:deathDate "2004-08-03"^^xsd:date .
 
 <https://culturalcartography.net/names/henri-de-toulouse-lautrec/#person> schema:birthDate "1864-11-24"^^xsd:date ;
     schema:birthPlace wd:Q132801 ;
@@ -2918,7 +2887,6 @@
     schema:deathPlace wd:Q230127 .
 
 <https://culturalcartography.net/names/henri-gaudier-brzeska/#person> schema:birthDate "1891-10-04"^^xsd:date ;
-    schema:birthPlace wd:Q787817 ;
     schema:deathDate "1915-06-05"^^xsd:date ;
     schema:deathPlace wd:Q1000009 .
 
@@ -2946,8 +2914,7 @@
 
 <https://culturalcartography.net/names/henri-sainte-claire-deville/#person> schema:birthDate "1818-03-11"^^xsd:date ;
     schema:birthPlace wd:Q463937 ;
-    schema:deathDate "1881-07-01"^^xsd:date ;
-    schema:deathPlace wd:Q172455 .
+    schema:deathDate "1881-07-01"^^xsd:date .
 
 <https://culturalcartography.net/names/henri-storck/#person> schema:birthDate "1907-09-05"^^xsd:date ;
     schema:birthPlace wd:Q12996 ;
@@ -2970,9 +2937,7 @@
     schema:deathPlace wd:Q430464 .
 
 <https://culturalcartography.net/names/henry-maudslay/#person> schema:birthDate "1771-08-22"^^xsd:date ;
-    schema:birthPlace wd:Q1006232 ;
-    schema:deathDate "1831-02-14"^^xsd:date ;
-    schema:deathPlace wd:Q202059 .
+    schema:deathDate "1831-02-14"^^xsd:date .
 
 <https://culturalcartography.net/names/henry-oldenburg/#person> schema:birthPlace wd:Q24879 ;
     schema:deathPlace wd:Q1067477 .
@@ -3075,7 +3040,8 @@
 
 <https://culturalcartography.net/names/honor-fell/#person> schema:birthDate "1900-05-22"^^xsd:date ;
     schema:birthPlace wd:Q23086 ;
-    schema:deathDate "1986-04-22"^^xsd:date .
+    schema:deathDate "1986-04-22"^^xsd:date ;
+    schema:deathPlace wd:Q350 .
 
 <https://culturalcartography.net/names/horace-silver/#person> schema:birthDate "1928-09-02"^^xsd:date ;
     schema:birthPlace wd:Q54217 ;
@@ -3097,7 +3063,7 @@
     schema:deathPlace wd:Q484678 .
 
 <https://culturalcartography.net/names/hugo-von-hofmannsthal/#person> schema:birthDate "1874-02-01"^^xsd:date ;
-    schema:birthPlace wd:Q1741 ;
+    schema:birthPlace wd:Q519552 ;
     schema:deathDate "1929-07-15"^^xsd:date ;
     schema:deathPlace wd:Q2160909 .
 
@@ -3233,7 +3199,7 @@
 <https://culturalcartography.net/names/j-b-priestley/#person> schema:birthDate "1894-09-13"^^xsd:date ;
     schema:birthPlace wd:Q22905 ;
     schema:deathDate "1984-08-14"^^xsd:date ;
-    schema:deathPlace wd:Q189288 .
+    schema:deathPlace wd:Q4738007 .
 
 <https://culturalcartography.net/names/j-b-s-haldane/#person> schema:birthDate "1892-11-05"^^xsd:date ;
     schema:birthPlace wd:Q34217 ;
@@ -3290,7 +3256,6 @@
     schema:deathPlace wd:Q33486 .
 
 <https://culturalcartography.net/names/jackie-wilson/#person> schema:birthDate "1934-06-09"^^xsd:date ;
-    schema:birthPlace wd:Q12439 ;
     schema:deathDate "1984-01-21"^^xsd:date ;
     schema:deathPlace wd:Q936639 .
 
@@ -3320,7 +3285,7 @@
 
 <https://culturalcartography.net/names/jacobus-henricus-van-t-hoff/#person> schema:birthDate "1852-08-30"^^xsd:date ;
     schema:birthPlace wd:Q34370 ;
-    schema:deathDate "1911-03-01"^^xsd:date ;
+    schema:deathDate "1901-03-01"^^xsd:date ;
     schema:deathPlace wd:Q700211 .
 
 <https://culturalcartography.net/names/jacques-alain-miller/#person> schema:birthDate "1944-02-14"^^xsd:date ;
@@ -3388,8 +3353,7 @@
 
 <https://culturalcartography.net/names/james-clark-ross/#person> schema:birthDate "1800-04-15"^^xsd:date ;
     schema:birthPlace wd:Q5450927 ;
-    schema:deathDate "1862-04-03"^^xsd:date ;
-    schema:deathPlace wd:Q213474 .
+    schema:deathDate "1862-04-03"^^xsd:date .
 
 <https://culturalcartography.net/names/james-dewar/#person> schema:birthDate "1842-09-20"^^xsd:date ;
     schema:birthPlace wd:Q1011221 ;
@@ -3415,7 +3379,9 @@
     schema:deathDate "1941-02-24"^^xsd:date ;
     schema:deathPlace wd:Q288781 .
 
-<https://culturalcartography.net/names/james-rosenquist/#person> schema:birthPlace wd:Q34144 ;
+<https://culturalcartography.net/names/james-rosenquist/#person> schema:birthDate "1933-11-29"^^xsd:date ;
+    schema:birthPlace wd:Q34144 ;
+    schema:deathDate "2017-03-31"^^xsd:date ;
     schema:deathPlace wd:Q60 .
 
 <https://culturalcartography.net/names/james-smithson/#person> schema:birthDate "1765"^^xsd:gYear ;
@@ -3431,7 +3397,7 @@
 <https://culturalcartography.net/names/james-thurber/#person> schema:birthDate "1894-12-08"^^xsd:date ;
     schema:birthPlace wd:Q16567 ;
     schema:deathDate "1961-11-02"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathPlace wd:Q11299 .
 
 <https://culturalcartography.net/names/james-watson/#person> schema:birthDate "1928-04-06"^^xsd:date ;
     schema:birthPlace wd:Q1297 ;
@@ -3548,8 +3514,7 @@
 
 <https://culturalcartography.net/names/jean-luc-godard/#person> schema:birthDate "1930-12-03"^^xsd:date ;
     schema:birthPlace wd:Q259463 ;
-    schema:deathDate "2022-09-13"^^xsd:date ;
-    schema:deathPlace wd:Q69570 .
+    schema:deathDate "2022-09-13"^^xsd:date .
 
 <https://culturalcartography.net/names/jean-martin-charcot/#person> schema:birthDate "1825-11-29"^^xsd:date ;
     schema:birthPlace wd:Q3452298 ;
@@ -3643,8 +3608,7 @@
 
 <https://culturalcartography.net/names/jimmy-blanton/#person> schema:birthDate "1918-10-05"^^xsd:date ;
     schema:birthPlace wd:Q186702 ;
-    schema:deathDate "1942-07-30"^^xsd:date ;
-    schema:deathPlace wd:Q65 .
+    schema:deathDate "1942-07-30"^^xsd:date .
 
 <https://culturalcartography.net/names/joachim-bouvet/#person> schema:birthDate "1656-07-18"^^xsd:date ;
     schema:birthPlace wd:Q1476 ;
@@ -3672,7 +3636,7 @@
     schema:deathDate "1852-08-15"^^xsd:date ;
     schema:deathPlace wd:Q1017122 .
 
-<https://culturalcartography.net/names/johann-adam-reincken/#person> schema:birthDate "1643"^^xsd:gYear ;
+<https://culturalcartography.net/names/johann-adam-reincken/#person> schema:birthDate "1643-12-10"^^xsd:date ;
     schema:birthPlace wd:Q10001 ;
     schema:deathDate "1722-11-24"^^xsd:date ;
     schema:deathPlace wd:Q1055 .
@@ -3790,9 +3754,7 @@
     schema:deathPlace wd:Q64 .
 
 <https://culturalcartography.net/names/john-b-watson/#person> schema:birthDate "1878-01-09"^^xsd:date ;
-    schema:birthPlace wd:Q574192 ;
-    schema:deathDate "1958-09-25"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathDate "1958-09-25"^^xsd:date .
 
 <https://culturalcartography.net/names/john-baskerville/#person> schema:birthDate "1706-01-28"^^xsd:date ;
     schema:birthPlace wd:Q8030557 ;
@@ -3804,10 +3766,9 @@
     schema:deathDate "1972-01-07"^^xsd:date ;
     schema:deathPlace wd:Q36091 .
 
-<https://culturalcartography.net/names/john-blow/#person> schema:birthDate "1649"^^xsd:gYear ;
+<https://culturalcartography.net/names/john-blow/#person> schema:birthDate "1649-12-23"^^xsd:date ;
     schema:birthPlace wd:Q49940 ;
-    schema:deathDate "1708-10-01"^^xsd:date ;
-    schema:deathPlace wd:Q179351 .
+    schema:deathDate "1708-10-01"^^xsd:date .
 
 <https://culturalcartography.net/names/john-broadwood/#person> schema:birthDate "1732-10-06"^^xsd:date ;
     schema:birthPlace wd:Q786649 ;
@@ -3838,7 +3799,7 @@
     schema:deathPlace wd:Q84 .
 
 <https://culturalcartography.net/names/john-guare/#person> schema:birthDate "1938-02-05"^^xsd:date ;
-    schema:birthPlace wd:Q60 .
+    schema:birthPlace wd:Q1145574 .
 
 <https://culturalcartography.net/names/john-huston/#person> schema:birthDate "1906-08-05"^^xsd:date ;
     schema:birthPlace wd:Q959584 ;
@@ -3846,7 +3807,6 @@
     schema:deathPlace wd:Q1013038 .
 
 <https://culturalcartography.net/names/john-lee-hooker/#person> schema:birthDate "1917-08-22"^^xsd:date ;
-    schema:birthPlace wd:Q990145 ;
     schema:deathDate "2001-06-21"^^xsd:date ;
     schema:deathPlace wd:Q864124 .
 
@@ -3865,8 +3825,7 @@
 
 <https://culturalcartography.net/names/john-nash/#person> schema:birthDate "1752-01-18"^^xsd:date ;
     schema:birthPlace wd:Q148349 ;
-    schema:deathDate "1835-05-13"^^xsd:date ;
-    schema:deathPlace wd:Q639015 .
+    schema:deathDate "1835-05-13"^^xsd:date .
 
 <https://culturalcartography.net/names/john-osborne/#person> schema:birthDate "1929-12-12"^^xsd:date ;
     schema:birthPlace wd:Q84 ;
@@ -3889,12 +3848,9 @@
     schema:deathPlace wd:Q131908 .
 
 <https://culturalcartography.net/names/john-smeaton/#person> schema:birthDate "1724-06-08"^^xsd:date ;
-    schema:birthPlace wd:Q2127836 ;
-    schema:deathDate "1792-10-28"^^xsd:date ;
-    schema:deathPlace wd:Q2127836 .
+    schema:deathDate "1792-10-28"^^xsd:date .
 
 <https://culturalcartography.net/names/john-soane/#person> schema:birthDate "1753-09-10"^^xsd:date ;
-    schema:birthPlace wd:Q161491 ;
     schema:deathDate "1837-01-20"^^xsd:date ;
     schema:deathPlace wd:Q84 .
 
@@ -3919,7 +3875,7 @@
     schema:deathDate "2003-09-12"^^xsd:date ;
     schema:deathPlace wd:Q23197 .
 
-<https://culturalcartography.net/names/johnny-hodges/#person> schema:birthPlace wd:Q49111 ;
+<https://culturalcartography.net/names/johnny-hodges/#person> schema:birthPlace wd:Q2631584 ;
     schema:deathDate "1970-05-11"^^xsd:date ;
     schema:deathPlace wd:Q60 .
 
@@ -4050,7 +4006,7 @@
 <https://culturalcartography.net/names/jules-de-goncourt/#person> schema:birthDate "1830-12-17"^^xsd:date ;
     schema:birthPlace wd:Q90 ;
     schema:deathDate "1870-06-20"^^xsd:date ;
-    schema:deathPlace wd:Q90 .
+    schema:deathPlace wd:Q784536 .
 
 <https://culturalcartography.net/names/jules-michelet/#person> schema:birthDate "1798-08-21"^^xsd:date ;
     schema:birthPlace wd:Q2174628 ;
@@ -4154,7 +4110,7 @@
     schema:deathDate "1980-09-18"^^xsd:date ;
     schema:deathPlace wd:Q755741 .
 
-<https://culturalcartography.net/names/kathy-acker/#person> schema:birthPlace wd:Q60 ;
+<https://culturalcartography.net/names/kathy-acker/#person> schema:birthPlace wd:Q11299 ;
     schema:deathDate "1997-11-30"^^xsd:date ;
     schema:deathPlace wd:Q124739 .
 
@@ -4180,6 +4136,11 @@
     schema:birthPlace wd:Q47164 ;
     schema:deathDate "2023-05-11"^^xsd:date ;
     schema:deathPlace wd:Q862684 .
+
+<https://culturalcartography.net/names/kenneth-clark/#person> schema:birthDate "1903-07-13"^^xsd:date ;
+    schema:birthPlace wd:Q84 ;
+    schema:deathDate "1983-05-21"^^xsd:date ;
+    schema:deathPlace wd:Q967166 .
 
 <https://culturalcartography.net/names/kenneth-noland/#person> schema:birthDate "1924-04-10"^^xsd:date ;
     schema:birthPlace wd:Q648501 ;
@@ -4229,6 +4190,9 @@
     schema:deathDate "1950-04-03"^^xsd:date ;
     schema:deathPlace wd:Q60 .
 
+<https://culturalcartography.net/names/la-monte-young/#person> schema:deathDate "2026-12-04"^^xsd:date ;
+    schema:deathPlace wd:Q60 .
+
 <https://culturalcartography.net/names/langston-hughes/#person> schema:birthDate "1901-02-01"^^xsd:date ;
     schema:birthPlace wd:Q317865 ;
     schema:deathDate "1967-05-22"^^xsd:date ;
@@ -4273,8 +4237,7 @@
     schema:deathDate "1973-10-18"^^xsd:date ;
     schema:deathPlace wd:Q28271 .
 
-<https://culturalcartography.net/names/leo-szilard/#person> schema:birthDate "1898-02-11"^^xsd:date ;
-    schema:birthPlace wd:Q1781 ;
+<https://culturalcartography.net/names/leo-szilard/#person> schema:birthPlace wd:Q1781 ;
     schema:deathDate "1964-05-30"^^xsd:date ;
     schema:deathPlace wd:Q840668 .
 
@@ -4355,8 +4318,7 @@
 
 <https://culturalcartography.net/names/lewis-mumford/#person> schema:birthDate "1895-10-19"^^xsd:date ;
     schema:birthPlace wd:Q1058775 ;
-    schema:deathDate "1990-01-26"^^xsd:date ;
-    schema:deathPlace wd:Q462486 .
+    schema:deathDate "1990-01-26"^^xsd:date .
 
 <https://culturalcartography.net/names/lilly-reich/#person> schema:birthDate "1885-06-16"^^xsd:date ;
     schema:birthPlace wd:Q64 ;
@@ -4441,10 +4403,9 @@
 
 <https://culturalcartography.net/names/louis-bretez/#person> schema:deathPlace wd:Q90 .
 
-<https://culturalcartography.net/names/louis-francois-roubiliac/#person> schema:birthDate "1695"^^xsd:gYear ;
-    schema:birthPlace wd:Q456 ;
+<https://culturalcartography.net/names/louis-francois-roubiliac/#person> schema:birthPlace wd:Q456 ;
     schema:deathDate "1762-01-11"^^xsd:date ;
-    schema:deathPlace wd:Q456 .
+    schema:deathPlace wd:Q84 .
 
 <https://culturalcartography.net/names/louis-hjelmslev/#person> schema:birthDate "1899-10-03"^^xsd:date ;
     schema:birthPlace wd:Q1748 ;
@@ -4456,7 +4417,7 @@
 <https://culturalcartography.net/names/louisa-may-alcott/#person> schema:birthDate "1832-11-29"^^xsd:date ;
     schema:birthPlace wd:Q279890 ;
     schema:deathDate "1888-03-06"^^xsd:date ;
-    schema:deathPlace wd:Q3093411 .
+    schema:deathPlace wd:Q100 .
 
 <https://culturalcartography.net/names/louise-bourgeois/#person> schema:birthDate "1911-12-25"^^xsd:date ;
     schema:birthPlace wd:Q245546 ;
@@ -4535,7 +4496,7 @@
 <https://culturalcartography.net/names/lytton-strachey/#person> schema:birthDate "1880-03-01"^^xsd:date ;
     schema:birthPlace wd:Q84 ;
     schema:deathDate "1932-01-21"^^xsd:date ;
-    schema:deathPlace wd:Q23220 .
+    schema:deathPlace wd:Q1637841 .
 
 <https://culturalcartography.net/names/lyubov-popova/#person> schema:birthDate "1889-05-06"^^xsd:date ;
     schema:birthPlace wd:Q4238361 ;
@@ -4602,9 +4563,6 @@
     schema:deathDate "1967-10-14"^^xsd:date ;
     schema:deathPlace wd:Q90 .
 
-<https://culturalcartography.net/names/marcel-duhamel/#person> schema:birthPlace wd:Q194420 ;
-    schema:deathPlace wd:Q217755 .
-
 <https://culturalcartography.net/names/marcel-pagnol/#person> schema:birthDate "1895-02-28"^^xsd:date ;
     schema:birthPlace wd:Q184047 ;
     schema:deathDate "1974-04-18"^^xsd:date ;
@@ -4615,11 +4573,16 @@
     schema:deathDate "1905-02-26"^^xsd:date ;
     schema:deathPlace wd:Q3449922 .
 
+<https://culturalcartography.net/names/marcelin-berthelot/#person> schema:birthDate "1827-10-25"^^xsd:date ;
+    schema:birthPlace wd:Q2845760 ;
+    schema:deathDate "1907-03-18"^^xsd:date ;
+    schema:deathPlace wd:Q90 .
+
 <https://culturalcartography.net/names/margaret-atwood/#person> schema:birthDate "1939-11-18"^^xsd:date ;
     schema:birthPlace wd:Q1930 .
 
 <https://culturalcartography.net/names/margaret-fuller/#person> schema:birthDate "1810-05-23"^^xsd:date ;
-    schema:birthPlace wd:Q49111 ;
+    schema:birthPlace wd:Q2631584 ;
     schema:deathDate "1850-07-19"^^xsd:date ;
     schema:deathPlace wd:Q1418789 .
 
@@ -4635,8 +4598,7 @@
 
 <https://culturalcartography.net/names/marguerite-yourcenar/#person> schema:birthDate "1903-06-07"^^xsd:date ;
     schema:birthPlace wd:Q239 ;
-    schema:deathDate "1987-12-17"^^xsd:date ;
-    schema:deathPlace wd:Q1672375 .
+    schema:deathDate "1987-12-17"^^xsd:date .
 
 <https://culturalcartography.net/names/maria-mitchell/#person> schema:birthDate "1818-08-01"^^xsd:date ;
     schema:birthPlace wd:Q49149 ;
@@ -4753,8 +4715,7 @@
 
 <https://culturalcartography.net/names/mary-wigman/#person> schema:birthDate "1886-11-13"^^xsd:date ;
     schema:birthPlace wd:Q1715 ;
-    schema:deathDate "1973-09-18"^^xsd:date ;
-    schema:deathPlace wd:Q56036 .
+    schema:deathDate "1973-09-18"^^xsd:date .
 
 <https://culturalcartography.net/names/mathieu-orfila/#person> schema:birthDate "1787-04-24"^^xsd:date ;
     schema:birthPlace wd:Q49550 ;
@@ -4792,7 +4753,7 @@
     schema:deathPlace wd:Q33959 .
 
 <https://culturalcartography.net/names/maurice-utrillo/#person> schema:birthDate "1883-12-26"^^xsd:date ;
-    schema:birthPlace wd:Q200126 ;
+    schema:birthPlace wd:Q186115 ;
     schema:deathDate "1955-11-05"^^xsd:date ;
     schema:deathPlace wd:Q188878 .
 
@@ -4917,7 +4878,6 @@
     schema:deathPlace wd:Q502047 .
 
 <https://culturalcartography.net/names/merle-haggard/#person> schema:birthDate "1937-04-06"^^xsd:date ;
-    schema:birthPlace wd:Q49256 ;
     schema:deathDate "2016-04-06"^^xsd:date ;
     schema:deathPlace wd:Q2401513 .
 
@@ -4973,8 +4933,7 @@
 
 <https://culturalcartography.net/names/miguel-de-unamuno/#person> schema:birthDate "1864-09-29"^^xsd:date ;
     schema:birthPlace wd:Q65559008 ;
-    schema:deathDate "1936-12-31"^^xsd:date ;
-    schema:deathPlace wd:Q16544249 .
+    schema:deathDate "1936-12-31"^^xsd:date .
 
 <https://culturalcartography.net/names/mike-nichols/#person> schema:birthDate "1931-11-06"^^xsd:date ;
     schema:birthPlace wd:Q64 ;
@@ -5019,7 +4978,9 @@
     schema:deathDate "2011-01-29"^^xsd:date ;
     schema:deathPlace wd:Q2396806 .
 
-<https://culturalcartography.net/names/mily-balakirev/#person> schema:birthPlace wd:Q891 ;
+<https://culturalcartography.net/names/mily-balakirev/#person> schema:birthDate "1837-01-02"^^xsd:date ;
+    schema:birthPlace wd:Q891 ;
+    schema:deathDate "1910-05-29"^^xsd:date ;
     schema:deathPlace wd:Q656 .
 
 <https://culturalcartography.net/names/mina-loy/#person> schema:birthDate "1882-12-27"^^xsd:date ;
@@ -5077,8 +5038,7 @@
     schema:deathDate "2007-04-27"^^xsd:date ;
     schema:deathPlace wd:Q649 .
 
-<https://culturalcartography.net/names/muddy-waters/#person> schema:deathDate "1983-04-30"^^xsd:date ;
-    schema:deathPlace wd:Q1812554 .
+<https://culturalcartography.net/names/muddy-waters/#person> schema:deathDate "1983-04-30"^^xsd:date .
 
 <https://culturalcartography.net/names/n-f-s-grundtvig/#person> schema:birthDate "1783-09-08"^^xsd:date ;
     schema:birthPlace wd:Q2462798 ;
@@ -5239,9 +5199,8 @@
     schema:deathPlace wd:Q123634 .
 
 <https://culturalcartography.net/names/olaudah-equiano/#person> schema:birthDate "1745"^^xsd:gYear ;
-    schema:birthPlace wd:Q962 ;
-    schema:deathDate "1797-03-31"^^xsd:date ;
-    schema:deathPlace wd:Q179351 .
+    schema:birthPlace wd:Q171203 ;
+    schema:deathDate "1797-03-31"^^xsd:date .
 
 <https://culturalcartography.net/names/olga-rozanova/#person> schema:birthDate "1886-07-03"^^xsd:date ;
     schema:birthPlace wd:Q158788 ;
@@ -5304,7 +5263,7 @@
     schema:deathPlace wd:Q60 .
 
 <https://culturalcartography.net/names/otto-wagner/#person> schema:birthDate "1841-07-13"^^xsd:date ;
-    schema:birthPlace wd:Q690335 ;
+    schema:birthPlace wd:Q2069566 ;
     schema:deathDate "1918-04-11"^^xsd:date ;
     schema:deathPlace wd:Q1741 .
 
@@ -5353,8 +5312,7 @@
 
 <https://culturalcartography.net/names/paul-bley/#person> schema:birthDate "1932-11-10"^^xsd:date ;
     schema:birthPlace wd:Q340 ;
-    schema:deathDate "2016-01-03"^^xsd:date ;
-    schema:deathPlace wd:Q5092494 .
+    schema:deathDate "2016-01-03"^^xsd:date .
 
 <https://culturalcartography.net/names/paul-celan/#person> schema:birthDate "1920-11-23"^^xsd:date ;
     schema:birthPlace wd:Q157725 ;
@@ -5461,7 +5419,7 @@
 <https://culturalcartography.net/names/paul-simon/#person> schema:birthPlace wd:Q25395 .
 
 <https://culturalcartography.net/names/paul-strand/#person> schema:birthDate "1890-10-16"^^xsd:date ;
-    schema:birthPlace wd:Q60 ;
+    schema:birthPlace wd:Q18419 ;
     schema:deathDate "1976-03-31"^^xsd:date ;
     schema:deathPlace wd:Q839750 .
 
@@ -5476,7 +5434,7 @@
     schema:deathPlace wd:Q90 .
 
 <https://culturalcartography.net/names/paula-modersohn-becker/#person> schema:birthDate "1876-02-08"^^xsd:date ;
-    schema:birthPlace wd:Q1731 ;
+    schema:birthPlace wd:Q8909 ;
     schema:deathDate "1907-11-20"^^xsd:date ;
     schema:deathPlace wd:Q269174 .
 
@@ -5507,7 +5465,7 @@
     schema:birthPlace wd:Q84 .
 
 <https://culturalcartography.net/names/peter-artedi/#person> schema:birthDate "1705-03-10"^^xsd:date ;
-    schema:birthPlace wd:Q298003 ;
+    schema:birthPlace wd:Q16496957 ;
     schema:deathDate "1735-09-27"^^xsd:date ;
     schema:deathPlace wd:Q727 .
 
@@ -5541,11 +5499,11 @@
     schema:deathDate "2022-09-24"^^xsd:date ;
     schema:deathPlace wd:Q65 .
 
-<https://culturalcartography.net/names/phil-spector/#person> schema:deathDate "2021-01-16"^^xsd:date ;
-    schema:deathPlace wd:Q49240 .
+<https://culturalcartography.net/names/phil-spector/#person> schema:deathDate "2021-01-16"^^xsd:date .
 
 <https://culturalcartography.net/names/philip-johnson/#person> schema:birthDate "1906-07-08"^^xsd:date ;
     schema:birthPlace wd:Q37320 ;
+    schema:deathDate "2005-01-25"^^xsd:date ;
     schema:deathPlace wd:Q754951 .
 
 <https://culturalcartography.net/names/philip-larkin/#person> schema:birthDate "1922-08-09"^^xsd:date ;
@@ -5582,7 +5540,6 @@
     schema:deathPlace wd:Q220 .
 
 <https://culturalcartography.net/names/pier-paolo-pasolini/#person> schema:birthDate "1922-03-05"^^xsd:date ;
-    schema:birthPlace wd:Q1891 ;
     schema:deathDate "1975-11-02"^^xsd:date ;
     schema:deathPlace wd:Q11171297 .
 
@@ -5700,11 +5657,6 @@
     schema:deathDate "2024-11-03"^^xsd:date ;
     schema:deathPlace wd:Q86768 .
 
-<https://culturalcartography.net/names/r-buckminster-fuller/#person> schema:birthDate "1895-07-12"^^xsd:date ;
-    schema:birthPlace wd:Q739428 ;
-    schema:deathDate "1983-07-01"^^xsd:date ;
-    schema:deathPlace wd:Q65 .
-
 <https://culturalcartography.net/names/r-k-narayan/#person> schema:birthDate "1906-10-10"^^xsd:date ;
     schema:birthPlace wd:Q1352 ;
     schema:deathDate "2001-05-13"^^xsd:date ;
@@ -5736,8 +5688,7 @@
 
 <https://culturalcartography.net/names/ranieri-de-calzabigi/#person> schema:birthDate "1714-12-23"^^xsd:date ;
     schema:birthPlace wd:Q6761 ;
-    schema:deathDate "1795-07-12"^^xsd:date ;
-    schema:deathPlace wd:Q2634 .
+    schema:deathDate "1795-07-12"^^xsd:date .
 
 <https://culturalcartography.net/names/raoul-vaneigem/#person> schema:deathDate "2026-07-28"^^xsd:date ;
     schema:deathPlace wd:Q12534 .
@@ -5748,7 +5699,7 @@
     schema:deathPlace wd:Q65 .
 
 <https://culturalcartography.net/names/ray-eames/#person> schema:birthPlace wd:Q18013 ;
-    schema:deathPlace wd:Q65 .
+    schema:deathPlace wd:Q1370207 .
 
 <https://culturalcartography.net/names/raymond-savignac/#person> schema:birthDate "1907-11-06"^^xsd:date ;
     schema:birthPlace wd:Q191066 ;
@@ -5813,6 +5764,11 @@
 <https://culturalcartography.net/names/richard-bradley/#person> schema:birthPlace wd:Q145 ;
     schema:deathPlace wd:Q350 .
 
+<https://culturalcartography.net/names/richard-buckminster-fuller/#person> schema:birthDate "1895-07-12"^^xsd:date ;
+    schema:birthPlace wd:Q739428 ;
+    schema:deathDate "1983-07-01"^^xsd:date ;
+    schema:deathPlace wd:Q65 .
+
 <https://culturalcartography.net/names/richard-feynman/#person> schema:birthDate "1918-05-11"^^xsd:date ;
     schema:birthPlace wd:Q62460 ;
     schema:deathDate "1988-02-15"^^xsd:date ;
@@ -5849,8 +5805,7 @@
     schema:deathDate "2012-12-30"^^xsd:date ;
     schema:deathPlace wd:Q220 .
 
-<https://culturalcartography.net/names/robert-bresson/#person> schema:birthDate "1901-09-25"^^xsd:date ;
-    schema:birthPlace wd:Q1000325 ;
+<https://culturalcartography.net/names/robert-bresson/#person> schema:birthPlace wd:Q1000325 ;
     schema:deathDate "1999-12-18"^^xsd:date ;
     schema:deathPlace wd:Q1079734 .
 
@@ -5918,7 +5873,7 @@
     schema:deathPlace wd:Q747509 .
 
 <https://culturalcartography.net/names/robert-whitman/#person> schema:birthDate "1935-05-23"^^xsd:date ;
-    schema:birthPlace wd:Q60 ;
+    schema:birthPlace wd:Q11299 ;
     schema:deathDate "2024-01-19"^^xsd:date ;
     schema:deathPlace wd:Q3708823 .
 
@@ -5949,9 +5904,7 @@
     schema:deathPlace wd:Q47164 .
 
 <https://culturalcartography.net/names/roger-fry/#person> schema:birthDate "1866-12-14"^^xsd:date ;
-    schema:birthPlace wd:Q84 ;
-    schema:deathDate "1934-09-09"^^xsd:date ;
-    schema:deathPlace wd:Q84 .
+    schema:deathDate "1934-09-09"^^xsd:date .
 
 <https://culturalcartography.net/names/roger-kornberg/#person> schema:birthDate "1947-04-24"^^xsd:date ;
     schema:birthPlace wd:Q38022 .
@@ -5991,7 +5944,6 @@
     schema:deathPlace wd:Q194141 .
 
 <https://culturalcartography.net/names/rosalind-franklin/#person> schema:birthDate "1920-07-25"^^xsd:date ;
-    schema:birthPlace wd:Q215354 ;
     schema:deathDate "1958-04-16"^^xsd:date ;
     schema:deathPlace wd:Q50575536 .
 
@@ -6030,7 +5982,6 @@
     schema:deathPlace wd:Q166640 .
 
 <https://culturalcartography.net/names/rudolf-steiner/#person> schema:birthDate "1861-02-25"^^xsd:date ;
-    schema:birthPlace wd:Q746303 ;
     schema:deathDate "1925-03-30"^^xsd:date ;
     schema:deathPlace wd:Q64694 .
 
@@ -6119,8 +6070,7 @@
     schema:deathDate "2005-04-05"^^xsd:date ;
     schema:deathPlace wd:Q49142 .
 
-<https://culturalcartography.net/names/saul-kripke/#person> schema:deathDate "2022-09-15"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+<https://culturalcartography.net/names/saul-kripke/#person> schema:deathDate "2022-09-15"^^xsd:date .
 
 <https://culturalcartography.net/names/sean-o-faolain/#person> schema:birthPlace wd:Q36647 ;
     schema:deathPlace wd:Q1761 .
@@ -6139,7 +6089,7 @@
 <https://culturalcartography.net/names/severo-ochoa/#person> schema:birthDate "1905-09-24"^^xsd:date ;
     schema:birthPlace wd:Q56849753 ;
     schema:deathDate "1993-11-01"^^xsd:date ;
-    schema:deathPlace wd:Q2807 .
+    schema:deathPlace wd:Q1001991 .
 
 <https://culturalcartography.net/names/shibasaburo-kitasato/#person> schema:birthPlace wd:Q649948 ;
     schema:deathDate "1931-06-13"^^xsd:date ;
@@ -6161,9 +6111,11 @@
     schema:deathPlace wd:Q60 .
 
 <https://culturalcartography.net/names/siegfried-sassoon/#person> schema:birthDate "1886-09-08"^^xsd:date ;
-    schema:birthPlace wd:Q2183870 ;
     schema:deathDate "1967-09-01"^^xsd:date ;
     schema:deathPlace wd:Q5749803 .
+
+<https://culturalcartography.net/names/silvius-leopold-weiss/#person> schema:deathDate "1750-10-16"^^xsd:date ;
+    schema:deathPlace wd:Q1731 .
 
 <https://culturalcartography.net/names/sinclair-lewis/#person> schema:birthDate "1885-05-07"^^xsd:date ;
     schema:birthPlace wd:Q996590 ;
@@ -6177,8 +6129,7 @@
 
 <https://culturalcartography.net/names/sofia-kovalevskaya/#person> schema:birthDate "1850-01-15"^^xsd:date ;
     schema:birthPlace wd:Q649 ;
-    schema:deathDate "1891-02-10"^^xsd:date ;
-    schema:deathPlace wd:Q10519255 .
+    schema:deathDate "1891-02-10"^^xsd:date .
 
 <https://culturalcartography.net/names/sofia-parnok/#person> schema:birthDate "1885-08-11"^^xsd:date ;
     schema:birthPlace wd:Q170513 ;
@@ -6305,9 +6256,6 @@
     schema:deathDate "1845-02-22"^^xsd:date ;
     schema:deathPlace wd:Q84 .
 
-<https://culturalcartography.net/names/sylvius-leopold-weiss/#person> schema:deathDate "1750-10-16"^^xsd:date ;
-    schema:deathPlace wd:Q1731 .
-
 <https://culturalcartography.net/names/t-e-lawrence/#person> schema:birthDate "1888-08-16"^^xsd:date ;
     schema:birthPlace wd:Q2035368 ;
     schema:deathDate "1935-05-19"^^xsd:date ;
@@ -6368,7 +6316,6 @@
     schema:deathPlace wd:Q236136 .
 
 <https://culturalcartography.net/names/thomas-hardy/#person> schema:birthDate "1840-06-02"^^xsd:date ;
-    schema:birthPlace wd:Q503331 ;
     schema:deathDate "1928-01-11"^^xsd:date ;
     schema:deathPlace wd:Q503331 .
 
@@ -6456,8 +6403,7 @@
     schema:deathDate "2017-03-18"^^xsd:date ;
     schema:deathPlace wd:Q975 .
 
-<https://culturalcartography.net/names/twyla-tharp/#person> schema:birthDate "1941-07-01"^^xsd:date ;
-    schema:birthPlace wd:Q1807259 .
+<https://culturalcartography.net/names/twyla-tharp/#person> schema:birthPlace wd:Q1807259 .
 
 <https://culturalcartography.net/names/ugo-foscolo/#person> schema:birthDate "1778-02-06"^^xsd:date ;
     schema:birthPlace wd:Q144880 ;
@@ -6510,6 +6456,10 @@
     schema:birthPlace wd:Q4278606 ;
     schema:deathDate "1922-06-28"^^xsd:date ;
     schema:deathPlace wd:Q4401332 .
+
+<https://culturalcartography.net/names/vicente-huidobro/#person> schema:birthDate "1893-01-10"^^xsd:date ;
+    schema:birthPlace wd:Q2887 ;
+    schema:deathDate "1948-01-02"^^xsd:date .
 
 <https://culturalcartography.net/names/victoria-ocampo/#person> schema:birthDate "1890-04-07"^^xsd:date ;
     schema:birthPlace wd:Q1486 ;
@@ -6681,7 +6631,7 @@
 <https://culturalcartography.net/names/will-marion-cook/#person> schema:birthDate "1869-01-27"^^xsd:date ;
     schema:birthPlace wd:Q61 ;
     schema:deathDate "1944-07-20"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathPlace wd:Q189074 .
 
 <https://culturalcartography.net/names/willem-jacob-s-gravesande/#person> schema:birthDate "1688-09-28"^^xsd:date ;
     schema:birthPlace wd:Q2766547 ;
@@ -6719,13 +6669,18 @@
     schema:deathPlace wd:Q86768 .
 
 <https://culturalcartography.net/names/william-froude/#person> schema:birthDate "1810-11-28"^^xsd:date ;
-    schema:birthPlace wd:Q23156 ;
+    schema:birthPlace wd:Q1938829 ;
     schema:deathDate "1879-05-04"^^xsd:date ;
     schema:deathPlace wd:Q1013370 .
 
-<https://culturalcartography.net/names/william-harvey-engraver/#person> schema:birthDate "1796-07-13"^^xsd:date ;
+<https://culturalcartography.net/names/william-harvey-illustrator/#person> schema:birthDate "1796-07-13"^^xsd:date ;
     schema:birthPlace wd:Q1425428 ;
     schema:deathDate "1866-01-13"^^xsd:date .
+
+<https://culturalcartography.net/names/william-harvey-physician/#person> schema:birthDate "1578-04-11"^^xsd:date ;
+    schema:birthPlace wd:Q375314 ;
+    schema:deathDate "1657-06-03"^^xsd:date ;
+    schema:deathPlace wd:Q3057456 .
 
 <https://culturalcartography.net/names/william-herschel/#person> schema:birthDate "1738-11-15"^^xsd:date ;
     schema:birthPlace wd:Q1715 ;
@@ -6782,6 +6737,11 @@
 
 <https://culturalcartography.net/names/wim-wenders/#person> schema:birthDate "1945-08-14"^^xsd:date ;
     schema:birthPlace wd:Q1718 .
+
+<https://culturalcartography.net/names/wislawa-szymborska/#person> schema:birthDate "1923-07-02"^^xsd:date ;
+    schema:birthPlace wd:Q11828000 ;
+    schema:deathDate "2012-02-01"^^xsd:date ;
+    schema:deathPlace wd:Q31487 .
 
 <https://culturalcartography.net/names/witold-gombrowicz/#person> schema:birthDate "1904-08-04"^^xsd:date ;
     schema:birthPlace wd:Q6799455 ;
@@ -6901,6 +6861,10 @@ wd:Q100188 rdfs:label "Cluj-Napoca"@en ;
     schema:latitude 4.676891e+01 ;
     schema:longitude 2.359066e+01 .
 
+wd:Q1001991 rdfs:label "Carabanchel"@en ;
+    schema:latitude 4.038367e+01 ;
+    schema:longitude -3.727989e+00 .
+
 wd:Q1002188 rdfs:label "Middelburg"@en ;
     schema:latitude -3.149389e+01 ;
     schema:longitude 2.501722e+01 .
@@ -6916,10 +6880,6 @@ wd:Q1003196 rdfs:label "Sheerness"@en ;
 wd:Q1005414 rdfs:label "Strzelno"@en ;
     schema:latitude 5.262944e+01 ;
     schema:longitude 1.817e+01 .
-
-wd:Q1006232 rdfs:label "Woolwich"@en ;
-    schema:latitude 5.149167e+01 ;
-    schema:longitude 6.666667e-02 .
 
 wd:Q1008912 rdfs:label "Montecito"@en ;
     schema:latitude 3.443361e+01 ;
@@ -7073,10 +7033,6 @@ wd:Q10512441 rdfs:label "Gävle Parish"@en ;
     schema:latitude 6.067278e+01 ;
     schema:longitude 1.713806e+01 .
 
-wd:Q10519255 rdfs:label "Hedvig Eleonora parish"@en ;
-    schema:latitude 5.93356e+01 ;
-    schema:longitude 1.808113e+01 .
-
 wd:Q10532196 rdfs:label "Högalid Parish"@en ;
     schema:latitude 5.931708e+01 ;
     schema:longitude 1.803735e+01 .
@@ -7137,10 +7093,6 @@ wd:Q1092163 rdfs:label "Sérignan-du-Comtat"@en ;
     schema:latitude 4.418917e+01 ;
     schema:longitude 4.843889e+00 .
 
-wd:Q1093072 rdfs:label "Montjustin"@en ;
-    schema:latitude 4.384917e+01 ;
-    schema:longitude 5.634722e+00 .
-
 wd:Q1094355 rdfs:label "Ciudad Guzmán"@en ;
     schema:latitude 1.970472e+01 ;
     schema:longitude -1.034625e+02 .
@@ -7197,10 +7149,6 @@ wd:Q1141101 rdfs:label "Saint-Sauveur-en-Puisaye"@en ;
     schema:latitude 4.761833e+01 ;
     schema:longitude 3.197222e+00 .
 
-wd:Q11432209 rdfs:label "Ōi"@en ;
-    schema:latitude 3.560192e+01 ;
-    schema:longitude 1.397366e+02 .
-
 wd:Q1143278 rdfs:label "Twickenham"@en ;
     schema:latitude 5.14486e+01 ;
     schema:longitude -3.369e-01 .
@@ -7212,6 +7160,10 @@ wd:Q1143779 rdfs:label "St Thomas' Hospital"@en ;
 wd:Q1144518 rdfs:label "Great Barrington"@en ;
     schema:latitude 4.21958e+01 ;
     schema:longitude -7.33625e+01 .
+
+wd:Q1145574 rdfs:label "Jackson Heights"@en ;
+    schema:latitude 4.075139e+01 ;
+    schema:longitude -7.388694e+01 .
 
 wd:Q11520078 rdfs:label "Hondamachi"@en ;
     schema:latitude 3.655786e+01 ;
@@ -7232,6 +7184,10 @@ wd:Q11739 rdfs:label "Lahore"@en ;
 wd:Q1178310 rdfs:label "Davos Frauenkirch"@en ;
     schema:latitude 4.67689e+01 ;
     schema:longitude 9.79944e+00 .
+
+wd:Q11828000 rdfs:label "Prowent"@en ;
+    schema:latitude 5.224068e+01 ;
+    schema:longitude 1.708867e+01 .
 
 wd:Q1187809 rdfs:label "Milford"@en ;
     schema:latitude 4.132417e+01 ;
@@ -7277,9 +7233,9 @@ wd:Q123292 rdfs:label "Upper Norwood"@en ;
     schema:latitude 5.14196e+01 ;
     schema:longitude -8.77e-02 .
 
-wd:Q1233173 rdfs:label "Dobbs Ferry"@en ;
-    schema:latitude 4.101278e+01 ;
-    schema:longitude -7.386611e+01 .
+wd:Q123372 rdfs:label "Beckenham"@en ;
+    schema:latitude 5.14077e+01 ;
+    schema:longitude -2.2e-02 .
 
 wd:Q1234937 rdfs:label "Winchcombe"@en ;
     schema:latitude 5.1955e+01 ;
@@ -7356,10 +7312,6 @@ wd:Q130994 rdfs:label "Colmar"@en ;
 wd:Q1310 rdfs:label "Arnhem"@en ;
     schema:latitude 5.198333e+01 ;
     schema:longitude 5.916667e+00 .
-
-wd:Q131305 rdfs:label "Howland Island"@en ;
-    schema:latitude 8.066667e-01 ;
-    schema:longitude -1.766164e+02 .
 
 wd:Q1317787 rdfs:label "Rathfarnham"@en ;
     schema:latitude 5.329878e+01 ;
@@ -7453,10 +7405,6 @@ wd:Q1368969 rdfs:label "Leytonstone"@en ;
     schema:latitude 5.1569e+01 ;
     schema:longitude 1e-02 .
 
-wd:Q1370207 rdfs:label "Pacific Palisades"@en ;
-    schema:latitude 3.404806e+01 ;
-    schema:longitude -1.185269e+02 .
-
 wd:Q1379757 rdfs:label "Rye"@en ;
     schema:latitude 4.09811e+01 ;
     schema:longitude -7.36839e+01 .
@@ -7524,6 +7472,10 @@ wd:Q1454760 rdfs:label "Saint-Sauveur-sur-École"@en ;
 wd:Q146356 rdfs:label "Chomutov"@en ;
     schema:latitude 5.046278e+01 ;
     schema:longitude 1.341111e+01 .
+
+wd:Q146690 rdfs:label "Brixton"@en ;
+    schema:latitude 5.14575e+01 ;
+    schema:longitude -1.175e-01 .
 
 wd:Q1467944 rdfs:label "Valence"@en ;
     schema:latitude 4.411028e+01 ;
@@ -7665,10 +7617,6 @@ wd:Q158245 rdfs:label "Písek"@en ;
     schema:latitude 4.930888e+01 ;
     schema:longitude 1.414753e+01 .
 
-wd:Q1583289 rdfs:label "Hempstead"@en ;
-    schema:latitude 4.070472e+01 ;
-    schema:longitude -7.361722e+01 .
-
 wd:Q1586842 rdfs:label "Ross and Cromarty"@en ;
     schema:latitude 5.766667e+01 ;
     schema:longitude -5e+00 .
@@ -7721,10 +7669,6 @@ wd:Q1612286 rdfs:label "Peckelsheim"@en ;
     schema:latitude 5.15972e+01 ;
     schema:longitude 9.12778e+00 .
 
-wd:Q161491 rdfs:label "Reading"@en ;
-    schema:latitude 5.145417e+01 ;
-    schema:longitude -9.730556e-01 .
-
 wd:Q161887 rdfs:label "Kamień Pomorski"@en ;
     schema:latitude 5.397e+01 ;
     schema:longitude 1.47725e+01 .
@@ -7745,6 +7689,10 @@ wd:Q163108 rdfs:label "Saint-Malo"@en ;
     schema:latitude 4.864944e+01 ;
     schema:longitude -2.026111e+00 .
 
+wd:Q1637841 rdfs:label "Hungerford"@en ;
+    schema:latitude 5.14144e+01 ;
+    schema:longitude -1.5146e+00 .
+
 wd:Q164380 rdfs:label "Bethlehem"@en ;
     schema:latitude 4.062611e+01 ;
     schema:longitude -7.537556e+01 .
@@ -7752,6 +7700,10 @@ wd:Q164380 rdfs:label "Bethlehem"@en ;
 wd:Q164524 rdfs:label "Louňovice pod Blaníkem"@en ;
     schema:latitude 4.96373e+01 ;
     schema:longitude 1.484674e+01 .
+
+wd:Q16496957 rdfs:label "Anundsjö parish"@en ;
+    schema:latitude 6.344551e+01 ;
+    schema:longitude 1.811749e+01 .
 
 wd:Q16508726 rdfs:label "Maison d'Alphonse Daudet"@en ;
     schema:latitude 4.866274e+01 ;
@@ -7768,10 +7720,6 @@ wd:Q165131 rdfs:label "Bad Muskau"@en ;
 wd:Q165195 rdfs:label "Seifhennersdorf"@en ;
     schema:latitude 5.093333e+01 ;
     schema:longitude 1.461667e+01 .
-
-wd:Q16544249 rdfs:label "Casa del Regidor Ovalle Prieto, Salamanca"@en ;
-    schema:latitude 4.096577e+01 ;
-    schema:longitude -5.666525e+00 .
 
 wd:Q16559 rdfs:label "Austin"@en ;
     schema:latitude 3.03e+01 ;
@@ -7804,10 +7752,6 @@ wd:Q167024 rdfs:label "Basse-Terre"@en ;
 wd:Q167141 rdfs:label "Laon"@en ;
     schema:latitude 4.956444e+01 ;
     schema:longitude 3.620556e+00 .
-
-wd:Q1672375 rdfs:label "Bar Harbor"@en ;
-    schema:latitude 4.438583e+01 ;
-    schema:longitude -6.820944e+01 .
 
 wd:Q16739 rdfs:label "Long Beach"@en ;
     schema:latitude 3.376806e+01 ;
@@ -7849,6 +7793,10 @@ wd:Q1711 rdfs:label "Potsdam"@en ;
     schema:latitude 5.240093e+01 ;
     schema:longitude 1.305914e+01 .
 
+wd:Q171203 rdfs:label "Benin Empire"@en ;
+    schema:latitude 6.31667e+00 ;
+    schema:longitude 5.6e+00 .
+
 wd:Q17151 rdfs:label "Thessaloniki"@en ;
     schema:latitude 4.064028e+01 ;
     schema:longitude 2.293556e+01 .
@@ -7864,10 +7812,6 @@ wd:Q171771 rdfs:label "Bhubaneswar"@en ;
 wd:Q1721808 rdfs:label "Chechelnyk"@en ;
     schema:latitude 4.821222e+01 ;
     schema:longitude 2.936222e+01 .
-
-wd:Q172455 rdfs:label "Boulogne-Billancourt"@en ;
-    schema:latitude 4.883528e+01 ;
-    schema:longitude 2.241389e+00 .
 
 wd:Q172593 rdfs:label "Montauban"@en ;
     schema:latitude 4.401722e+01 ;
@@ -8025,10 +7969,6 @@ wd:Q1810148 rdfs:label "Le Roncole"@en ;
     schema:latitude 4.495222e+01 ;
     schema:longitude 1.007208e+01 .
 
-wd:Q1812554 rdfs:label "Westmont"@en ;
-    schema:latitude 4.17944e+01 ;
-    schema:longitude -8.79764e+01 .
-
 wd:Q181285 rdfs:label "Cambrai"@en ;
     schema:latitude 5.017583e+01 ;
     schema:longitude 3.234722e+00 .
@@ -8044,6 +7984,10 @@ wd:Q1816652 rdfs:label "Nyack"@en ;
 wd:Q181955 rdfs:label "Aix-les-Bains"@en ;
     schema:latitude 4.568861e+01 ;
     schema:longitude 5.915e+00 .
+
+wd:Q1823331 rdfs:label "Casselberry"@en ;
+    schema:latitude 2.866111e+01 ;
+    schema:longitude -8.132194e+01 .
 
 wd:Q182481 rdfs:label "Tourcoing"@en ;
     schema:latitude 5.07225e+01 ;
@@ -8077,13 +8021,17 @@ wd:Q184775 rdfs:label "Ipswich"@en ;
     schema:latitude 5.205944e+01 ;
     schema:longitude 1.155556e+00 .
 
-wd:Q18490554 rdfs:label "Soiana"@en ;
-    schema:latitude 4.355267e+01 ;
-    schema:longitude 1.06486e+01 .
+wd:Q185075 rdfs:label "Saint-Germain-en-Laye"@en ;
+    schema:latitude 4.889639e+01 ;
+    schema:longitude 2.090556e+00 .
 
 wd:Q1851095 rdfs:label "Redhill"@en ;
     schema:latitude 5.12393e+01 ;
     schema:longitude -1.726e-01 .
+
+wd:Q1854684 rdfs:label "Gerrards Cross"@en ;
+    schema:latitude 5.15882e+01 ;
+    schema:longitude -5.53e-01 .
 
 wd:Q185582 rdfs:label "Knoxville"@en ;
     schema:latitude 3.596167e+01 ;
@@ -8104,6 +8052,10 @@ wd:Q1858 rdfs:label "Hanoi"@en ;
 wd:Q1861 rdfs:label "Bangkok"@en ;
     schema:latitude 1.375e+01 ;
     schema:longitude 1.005167e+02 .
+
+wd:Q186115 rdfs:label "Montmartre"@en ;
+    schema:latitude 4.888694e+01 ;
+    schema:longitude 2.341111e+00 .
 
 wd:Q186349 rdfs:label "Târgu Mureș"@en ;
     schema:latitude 4.654972e+01 ;
@@ -8141,10 +8093,6 @@ wd:Q189153 rdfs:label "Saint-Cloud"@en ;
     schema:latitude 4.884639e+01 ;
     schema:longitude 2.215278e+00 .
 
-wd:Q189288 rdfs:label "Stratford-upon-Avon"@en ;
-    schema:latitude 5.219278e+01 ;
-    schema:longitude -1.706389e+00 .
-
 wd:Q189602 rdfs:label "Missoula"@en ;
     schema:latitude 4.68625e+01 ;
     schema:longitude -1.140117e+02 .
@@ -8152,10 +8100,6 @@ wd:Q189602 rdfs:label "Missoula"@en ;
 wd:Q189715 rdfs:label "Courbevoie"@en ;
     schema:latitude 4.889722e+01 ;
     schema:longitude 2.252222e+00 .
-
-wd:Q1897986 rdfs:label "Marienthal"@en ;
-    schema:latitude 5.08124e+01 ;
-    schema:longitude 1.03318e+01 .
 
 wd:Q1898698 rdfs:label "Wellington"@en ;
     schema:latitude 5.27001e+01 ;
@@ -8185,6 +8129,10 @@ wd:Q19284123 rdfs:label "Niedźwiadka estate"@en ;
     schema:latitude 5.337581e+01 ;
     schema:longitude 2.636129e+01 .
 
+wd:Q192859 rdfs:label "Etterbeek"@en ;
+    schema:latitude 5.083611e+01 ;
+    schema:longitude 4.386111e+00 .
+
 wd:Q1930 rdfs:label "Ottawa"@en ;
     schema:latitude 4.542472e+01 ;
     schema:longitude -7.5695e+01 .
@@ -8192,6 +8140,14 @@ wd:Q1930 rdfs:label "Ottawa"@en ;
 wd:Q193428 rdfs:label "Sakai"@en ;
     schema:latitude 3.457333e+01 ;
     schema:longitude 1.35483e+02 .
+
+wd:Q193478 rdfs:label "Buda"@en ;
+    schema:latitude 4.746667e+01 ;
+    schema:longitude 1.905e+01 .
+
+wd:Q1938829 rdfs:label "Dartington"@en ;
+    schema:latitude 5.045113e+01 ;
+    schema:longitude -3.709928e+00 .
 
 wd:Q194141 rdfs:label "Draguignan"@en ;
     schema:latitude 4.353944e+01 ;
@@ -8280,10 +8236,6 @@ wd:Q2018185 rdfs:label "Redding"@en ;
 wd:Q201970 rdfs:label "Shrewsbury"@en ;
     schema:latitude 5.270806e+01 ;
     schema:longitude -2.754444e+00 .
-
-wd:Q202059 rdfs:label "London Borough of Lambeth"@en ;
-    schema:latitude 5.146083e+01 ;
-    schema:longitude -1.163889e-01 .
 
 wd:Q202158 rdfs:label "Hämeenlinna"@en ;
     schema:latitude 6.099444e+01 ;
@@ -8397,6 +8349,10 @@ wd:Q206954 rdfs:label "Kastoria"@en ;
     schema:latitude 4.051813e+01 ;
     schema:longitude 2.126876e+01 .
 
+wd:Q2069566 rdfs:label "Penzing"@en ;
+    schema:latitude 4.81903e+01 ;
+    schema:longitude 1.63031e+01 .
+
 wd:Q206988 rdfs:label "Cheltenham"@en ;
     schema:latitude 5.189652e+01 ;
     schema:longitude -2.078428e+00 .
@@ -8445,7 +8401,7 @@ wd:Q208473 rdfs:label "Przemyśl"@en ;
     schema:latitude 4.978345e+01 ;
     schema:longitude 2.278424e+01 .
 
-wd:Q208713 rdfs:label "Ixelles"@en ;
+wd:Q208713 rdfs:label "Elsene/Ixelles"@en ;
     schema:latitude 5.083306e+01 ;
     schema:longitude 4.366944e+00 .
 
@@ -8529,10 +8485,6 @@ wd:Q213465 rdfs:label "Guildford"@en ;
     schema:latitude 5.12354e+01 ;
     schema:longitude -5.746e-01 .
 
-wd:Q213474 rdfs:label "Aylesbury"@en ;
-    schema:latitude 5.18168e+01 ;
-    schema:longitude -8.124e-01 .
-
 wd:Q213481 rdfs:label "La Baule-Escoublac"@en ;
     schema:latitude 4.728583e+01 ;
     schema:longitude -2.392222e+00 .
@@ -8548,10 +8500,6 @@ wd:Q214597 rdfs:label "Bellac"@en ;
 wd:Q21482382 rdfs:label "Mishenskoye (Belevsky district)"@en ;
     schema:latitude 5.376875e+01 ;
     schema:longitude 3.613507e+01 .
-
-wd:Q215354 rdfs:label "Notting Hill"@en ;
-    schema:latitude 5.15096e+01 ;
-    schema:longitude -2.043e-01 .
 
 wd:Q2160909 rdfs:label "Rodaun"@en ;
     schema:latitude 4.813323e+01 ;
@@ -8577,10 +8525,6 @@ wd:Q2176658 rdfs:label "Ruppersthal"@en ;
     schema:latitude 4.84658e+01 ;
     schema:longitude 1.59467e+01 .
 
-wd:Q217755 rdfs:label "Saint-Laurent-du-Var"@en ;
-    schema:latitude 4.367333e+01 ;
-    schema:longitude 7.19e+00 .
-
 wd:Q217845 rdfs:label "Navan"@en ;
     schema:latitude 5.36528e+01 ;
     schema:longitude -6.6814e+00 .
@@ -8592,10 +8536,6 @@ wd:Q2178729 rdfs:label "Atuona"@en ;
 wd:Q2180579 rdfs:label "Zoeterwoude-Dorp"@en ;
     schema:latitude 5.21194e+01 ;
     schema:longitude 4.4968e+00 .
-
-wd:Q2183870 rdfs:label "Matfield"@en ;
-    schema:latitude 5.11488e+01 ;
-    schema:longitude 3.648e-01 .
 
 wd:Q2189250 rdfs:label "McPherson"@en ;
     schema:latitude 3.837167e+01 ;
@@ -8610,8 +8550,8 @@ wd:Q219656 rdfs:label "Macon"@en ;
     schema:longitude -8.36324e+01 .
 
 wd:Q2213391 rdfs:label "Croydon"@en ;
-    schema:latitude 5.13727e+01 ;
-    schema:longitude -1.099e-01 .
+    schema:latitude 5.137361e+01 ;
+    schema:longitude -1.002778e-01 .
 
 wd:Q221507 rdfs:label "Saint-Rémy-de-Provence"@en ;
     schema:latitude 4.378944e+01 ;
@@ -8697,10 +8637,6 @@ wd:Q23140 rdfs:label "Warwickshire"@en ;
     schema:latitude 5.233333e+01 ;
     schema:longitude -1.583333e+00 .
 
-wd:Q23156 rdfs:label "Devon"@en ;
-    schema:latitude 5.07e+01 ;
-    schema:longitude -3.8e+00 .
-
 wd:Q23159 rdfs:label "Dorset"@en ;
     schema:latitude 5.083333e+01 ;
     schema:longitude -2.333333e+00 .
@@ -8721,10 +8657,6 @@ wd:Q2321266 rdfs:label "Sandbach"@en ;
     schema:latitude 5.3146e+01 ;
     schema:longitude -2.367e+00 .
 
-wd:Q23220 rdfs:label "Berkshire"@en ;
-    schema:latitude 5.142e+01 ;
-    schema:longitude -1e+00 .
-
 wd:Q23229 rdfs:label "Buckinghamshire"@en ;
     schema:latitude 5.176667e+01 ;
     schema:longitude -8e-01 .
@@ -8740,10 +8672,6 @@ wd:Q2323099 rdfs:label "Easton"@en ;
 wd:Q23276 rdfs:label "Surrey"@en ;
     schema:latitude 5.125e+01 ;
     schema:longitude -4.5e-01 .
-
-wd:Q2330739 rdfs:label "Combe Florey"@en ;
-    schema:latitude 5.10765e+01 ;
-    schema:longitude -3.2075e+00 .
 
 wd:Q23311 rdfs:label "City of London"@en ;
     schema:latitude 5.151556e+01 ;
@@ -8873,6 +8801,10 @@ wd:Q2432955 rdfs:label "Isleworth"@en ;
     schema:latitude 5.14666e+01 ;
     schema:longitude -3.363e-01 .
 
+wd:Q2437287 rdfs:label "Leverett"@en ;
+    schema:latitude 4.245194e+01 ;
+    schema:longitude -7.250194e+01 .
+
 wd:Q2446075 rdfs:label "Bridgewater"@en ;
     schema:latitude 4.152583e+01 ;
     schema:longitude -7.336083e+01 .
@@ -8884,6 +8816,10 @@ wd:Q246199 rdfs:label "Garches"@en ;
 wd:Q2462798 rdfs:label "Udby"@en ;
     schema:latitude 5.50769e+01 ;
     schema:longitude 1.19483e+01 .
+
+wd:Q2465220 rdfs:label "Putney"@en ;
+    schema:latitude 5.14649e+01 ;
+    schema:longitude -2.211e-01 .
 
 wd:Q2482588 rdfs:label "Glencoe"@en ;
     schema:latitude 4.21314e+01 ;
@@ -8908,14 +8844,6 @@ wd:Q2495519 rdfs:label "Utica"@en ;
 wd:Q250024 rdfs:label "Montlhéry"@en ;
     schema:latitude 4.863861e+01 ;
     schema:longitude 2.272222e+00 .
-
-wd:Q2500974 rdfs:label "Richmond"@en ;
-    schema:latitude 5.1456e+01 ;
-    schema:longitude -3.01e-01 .
-
-wd:Q250106 rdfs:label "Samois-sur-Seine"@en ;
-    schema:latitude 4.845222e+01 ;
-    schema:longitude 2.75e+00 .
 
 wd:Q251748 rdfs:label "Grez-sur-Loing"@en ;
     schema:latitude 4.831528e+01 ;
@@ -8985,7 +8913,11 @@ wd:Q258981 rdfs:label "Lugoj"@en ;
     schema:latitude 4.568611e+01 ;
     schema:longitude 2.190056e+01 .
 
-wd:Q2603135 rdfs:label "Molenbeek"@en ;
+wd:Q259120 rdfs:label "Leopoldstadt"@en ;
+    schema:latitude 4.821028e+01 ;
+    schema:longitude 1.641222e+01 .
+
+wd:Q2603135 rdfs:label "Boitsfort - Bosvoorde"@en ;
     schema:latitude 5.07964e+01 ;
     schema:longitude 4.4142e+00 .
 
@@ -9044,10 +8976,6 @@ wd:Q2695776 rdfs:label "Shipbourne"@en ;
 wd:Q270230 rdfs:label "8th arrondissement of Paris"@en ;
     schema:latitude 4.887417e+01 ;
     schema:longitude 2.311111e+00 .
-
-wd:Q270294 rdfs:label "Saint-Jean-Pied-de-Port"@en ;
-    schema:latitude 4.316322e+01 ;
-    schema:longitude -1.238111e+00 .
 
 wd:Q2712456 rdfs:label "Great Shefford"@en ;
     schema:latitude 5.1475e+01 ;
@@ -9117,10 +9045,6 @@ wd:Q2845758 rdfs:label "former 6th arrondissement of Paris"@en ;
     schema:latitude 4.886578e+01 ;
     schema:longitude 2.36375e+00 .
 
-wd:Q2845760 rdfs:label "former 7th arrondissement of Paris"@en ;
-    schema:latitude 4.885818e+01 ;
-    schema:longitude 2.356427e+00 .
-
 wd:Q2845761 rdfs:label "former 8th arrondissement of Paris"@en ;
     schema:latitude 4.885547e+01 ;
     schema:longitude 2.366374e+00 .
@@ -9173,10 +9097,6 @@ wd:Q29461 rdfs:label "Peyre"@en ;
     schema:latitude 4.356694e+01 ;
     schema:longitude -5.469444e-01 .
 
-wd:Q2960786 rdfs:label "Charleville"@en ;
-    schema:latitude 4.977248e+01 ;
-    schema:longitude 4.720023e+00 .
-
 wd:Q2967945 rdfs:label "Château Malromé"@en ;
     schema:latitude 4.46025e+01 ;
     schema:longitude -2.13333e-01 .
@@ -9188,10 +9108,6 @@ wd:Q2979304 rdfs:label "La Borde clinic"@en ;
 wd:Q2979314 rdfs:label "Saint-Luc University Hospital"@en ;
     schema:latitude 5.085206e+01 ;
     schema:longitude 4.452361e+00 .
-
-wd:Q298003 rdfs:label "Örnsköldsvik Municipality"@en ;
-    schema:latitude 6.328333e+01 ;
-    schema:longitude 1.873333e+01 .
 
 wd:Q2999 rdfs:label "Würzburg"@en ;
     schema:latitude 4.979444e+01 ;
@@ -9213,6 +9129,10 @@ wd:Q3054079 rdfs:label "Helme"@en ;
     schema:latitude 5.801472e+01 ;
     schema:longitude 2.589028e+01 .
 
+wd:Q3057456 rdfs:label "Roehampton"@en ;
+    schema:latitude 5.14561e+01 ;
+    schema:longitude -2.359e-01 .
+
 wd:Q30624509 rdfs:label "East Charleston"@en ;
     schema:latitude 4.483806e+01 ;
     schema:longitude -7.198944e+01 .
@@ -9232,8 +9152,6 @@ wd:Q306757 rdfs:label "Abbott"@en ;
 wd:Q3075 rdfs:label "Fürth"@en ;
     schema:latitude 4.947833e+01 ;
     schema:longitude 1.099028e+01 .
-
-wd:Q3093411 rdfs:label "GRRRR"@en .
 
 wd:Q3097 rdfs:label "Remscheid"@en ;
     schema:latitude 5.117987e+01 ;
@@ -9263,10 +9181,6 @@ wd:Q31467408 rdfs:label "Antwerp"@en ;
     schema:latitude 5.122056e+01 ;
     schema:longitude 4.400278e+00 .
 
-wd:Q31487 rdfs:label "Kraków"@en ;
-    schema:latitude 5.006139e+01 ;
-    schema:longitude 1.993722e+01 .
-
 wd:Q3150 rdfs:label "Jena"@en ;
     schema:latitude 5.092722e+01 ;
     schema:longitude 1.158639e+01 .
@@ -9287,6 +9201,10 @@ wd:Q321381 rdfs:label "Abingdon-on-Thames"@en ;
     schema:latitude 5.167167e+01 ;
     schema:longitude -1.278333e+00 .
 
+wd:Q321621 rdfs:label "Latin Quarter"@en ;
+    schema:latitude 4.885e+01 ;
+    schema:longitude 2.3425e+00 .
+
 wd:Q324912 rdfs:label "Wąbrzeźno"@en ;
     schema:latitude 5.328333e+01 ;
     schema:longitude 1.895e+01 .
@@ -9294,10 +9212,6 @@ wd:Q324912 rdfs:label "Wąbrzeźno"@en ;
 wd:Q324941 rdfs:label "Żnin"@en ;
     schema:latitude 5.284958e+01 ;
     schema:longitude 1.771992e+01 .
-
-wd:Q32508 rdfs:label "Royal Borough of Kingston upon Thames"@en ;
-    schema:latitude 5.140833e+01 ;
-    schema:longitude -3.052778e-01 .
 
 wd:Q3292530 rdfs:label "Tullahoma"@en ;
     schema:latitude 3.536202e+01 ;
@@ -9374,10 +9288,6 @@ wd:Q3449922 rdfs:label "rue Saint-Louis-en-l'Île"@en ;
 wd:Q3451394 rdfs:label "rue de la Convention"@en ;
     schema:latitude 4.88409e+01 ;
     schema:longitude 2.2883e+00 .
-
-wd:Q3452069 rdfs:label "Oceanside"@en ;
-    schema:latitude 4.06364e+01 ;
-    schema:longitude -7.36375e+01 .
 
 wd:Q3452298 rdfs:label "rue du Faubourg-Poissonnière"@en ;
     schema:latitude 4.88763e+01 ;
@@ -9510,6 +9420,10 @@ wd:Q3709274 rdfs:label "Centerville"@en ;
 wd:Q3711 rdfs:label "Belgrade"@en ;
     schema:latitude 4.481778e+01 ;
     schema:longitude 2.045694e+01 .
+
+wd:Q375314 rdfs:label "Folkestone"@en ;
+    schema:latitude 5.107917e+01 ;
+    schema:longitude 1.179444e+00 .
 
 wd:Q375652 rdfs:label "Wyandotte County"@en ;
     schema:latitude 3.906361e+01 ;
@@ -9807,10 +9721,6 @@ wd:Q462184 rdfs:label "Urbana"@en ;
     schema:latitude 4.010972e+01 ;
     schema:longitude -8.820417e+01 .
 
-wd:Q462486 rdfs:label "Amenia"@en ;
-    schema:latitude 4.184694e+01 ;
-    schema:longitude -7.355472e+01 .
-
 wd:Q462539 rdfs:label "Laurel Canyon"@en ;
     schema:latitude 3.411722e+01 ;
     schema:longitude -1.183753e+02 .
@@ -9843,6 +9753,10 @@ wd:Q473663 rdfs:label "Saint-Jeannet"@en ;
     schema:latitude 4.374639e+01 ;
     schema:longitude 7.143333e+00 .
 
+wd:Q4738007 rdfs:label "Alveston"@en ;
+    schema:latitude 5.22e+01 ;
+    schema:longitude -1.66e+00 .
+
 wd:Q474480 rdfs:label "Louviers"@en ;
     schema:latitude 4.921528e+01 ;
     schema:longitude 1.165556e+00 .
@@ -9862,6 +9776,10 @@ wd:Q476584 rdfs:label "Joigny"@en ;
 wd:Q478036 rdfs:label "Schoonhoven"@en ;
     schema:latitude 5.19475e+01 ;
     schema:longitude 4.84861e+00 .
+
+wd:Q47952 rdfs:label "Salford"@en ;
+    schema:latitude 5.348278e+01 ;
+    schema:longitude -2.293056e+00 .
 
 wd:Q48065 rdfs:label "Motta di Livenza"@en ;
     schema:latitude 4.577972e+01 ;
@@ -9951,10 +9869,6 @@ wd:Q4922966 rdfs:label "Blackhawk Island"@en ;
     schema:latitude 4.28983e+01 ;
     schema:longitude -8.88922e+01 .
 
-wd:Q49240 rdfs:label "Stockton"@en ;
-    schema:latitude 3.79575e+01 ;
-    schema:longitude -1.212925e+02 .
-
 wd:Q49241 rdfs:label "Lexington"@en ;
     schema:latitude 3.804972e+01 ;
     schema:longitude -8.445861e+01 .
@@ -9962,10 +9876,6 @@ wd:Q49241 rdfs:label "Lexington"@en ;
 wd:Q492543 rdfs:label "Wolgast"@en ;
     schema:latitude 5.405e+01 ;
     schema:longitude 1.376667e+01 .
-
-wd:Q49256 rdfs:label "Bakersfield"@en ;
-    schema:latitude 3.537333e+01 ;
-    schema:longitude -1.190189e+02 .
 
 wd:Q49258 rdfs:label "Colorado Springs"@en ;
     schema:latitude 3.886333e+01 ;
@@ -10011,6 +9921,10 @@ wd:Q4974388 rdfs:label "Brookdale University Hospital and Medical Center"@en ;
     schema:latitude 4.0655e+01 ;
     schema:longitude -7.39125e+01 .
 
+wd:Q4975790 rdfs:label "Broughton"@en ;
+    schema:latitude 5.34984e+01 ;
+    schema:longitude -2.25856e+00 .
+
 wd:Q498773 rdfs:label "Montauk"@en ;
     schema:latitude 4.103833e+01 ;
     schema:longitude -7.195056e+01 .
@@ -10047,6 +9961,10 @@ wd:Q502047 rdfs:label "Hickman County"@en ;
     schema:latitude 3.58e+01 ;
     schema:longitude -8.747e+01 .
 
+wd:Q503331 rdfs:label "Dorchester"@en ;
+    schema:latitude 5.071083e+01 ;
+    schema:longitude -2.439722e+00 .
+
 wd:Q504530 rdfs:label "Walsall"@en ;
     schema:latitude 5.258e+01 ;
     schema:longitude -1.98e+00 .
@@ -10067,17 +9985,9 @@ wd:Q506398 rdfs:label "Claremont"@en ;
     schema:latitude 3.411e+01 ;
     schema:longitude -1.177197e+02 .
 
-wd:Q5092494 rdfs:label "Cherry Valley"@en ;
-    schema:latitude 4.280889e+01 ;
-    schema:longitude -7.473722e+01 .
-
 wd:Q510543 rdfs:label "Höchstadt an der Aisch"@en ;
     schema:latitude 4.970556e+01 ;
     schema:longitude 1.080583e+01 .
-
-wd:Q511084 rdfs:label "Talbot County"@en ;
-    schema:latitude 3.875e+01 ;
-    schema:longitude -7.618e+01 .
 
 wd:Q5112 rdfs:label "Adelaide"@en ;
     schema:latitude -3.49275e+01 ;
@@ -10091,9 +10001,9 @@ wd:Q5172108 rdfs:label "Corona"@en ;
     schema:latitude 4.073497e+01 ;
     schema:longitude -7.386497e+01 .
 
-wd:Q518368 rdfs:label "Bad Langensalza"@en ;
-    schema:latitude 5.110806e+01 ;
-    schema:longitude 1.064667e+01 .
+wd:Q519552 rdfs:label "Landstraße"@en ;
+    schema:latitude 4.819639e+01 ;
+    schema:longitude 1.639583e+01 .
 
 wd:Q520240 rdfs:label "Herdorf"@en ;
     schema:latitude 5.07775e+01 ;
@@ -10151,17 +10061,9 @@ wd:Q54156 rdfs:label "Chelsea"@en ;
     schema:latitude 4.239167e+01 ;
     schema:longitude -7.103333e+01 .
 
-wd:Q54163 rdfs:label "Franklin County"@en ;
-    schema:latitude 4.258707e+01 ;
-    schema:longitude -7.257394e+01 .
-
 wd:Q54170 rdfs:label "Winthrop"@en ;
     schema:latitude 4.2375e+01 ;
     schema:longitude -7.098333e+01 .
-
-wd:Q542921 rdfs:label "Vaterstetten"@en ;
-    schema:latitude 4.8105e+01 ;
-    schema:longitude 1.177056e+01 .
 
 wd:Q544505 rdfs:label "Souain-Perthes-lès-Hurlus"@en ;
     schema:latitude 4.918361e+01 ;
@@ -10247,17 +10149,9 @@ wd:Q569684 rdfs:label "Kirchhain"@en ;
     schema:latitude 5.081667e+01 ;
     schema:longitude 8.916667e+00 .
 
-wd:Q57110 rdfs:label "Corsier-sur-Vevey"@en ;
-    schema:latitude 4.646667e+01 ;
-    schema:longitude 6.85e+00 .
-
 wd:Q573071 rdfs:label "Dumbleton"@en ;
     schema:latitude 5.20224e+01 ;
     schema:longitude -1.97809e+00 .
-
-wd:Q574192 rdfs:label "Greenville"@en ;
-    schema:latitude 3.484444e+01 ;
-    schema:longitude -8.238556e+01 .
 
 wd:Q5749803 rdfs:label "Heytesbury"@en ;
     schema:latitude 5.11833e+01 ;
@@ -10335,10 +10229,6 @@ wd:Q608293 rdfs:label "Woodstock"@en ;
     schema:latitude 4.204278e+01 ;
     schema:longitude -7.41175e+01 .
 
-wd:Q60847808 rdfs:label "Saint-Germain-en-Laye"@en ;
-    schema:latitude 4.889639e+01 ;
-    schema:longitude 2.090556e+00 .
-
 wd:Q609698 rdfs:label "Lorain"@en ;
     schema:latitude 4.144833e+01 ;
     schema:longitude -8.216889e+01 .
@@ -10410,10 +10300,6 @@ wd:Q638187 rdfs:label "Lafayette"@en ;
 wd:Q6389431 rdfs:label "Kenley"@en ;
     schema:latitude 5.13242e+01 ;
     schema:longitude -9.69e-02 .
-
-wd:Q639015 rdfs:label "East Cowes Castle"@en ;
-    schema:latitude 5.07569e+01 ;
-    schema:longitude -1.28083e+00 .
 
 wd:Q6397 rdfs:label "Avignon"@en ;
     schema:latitude 4.394861e+01 ;
@@ -10499,7 +10385,7 @@ wd:Q6625 rdfs:label "Agen"@en ;
     schema:latitude 4.420306e+01 ;
     schema:longitude 6.186111e-01 .
 
-wd:Q6640660 rdfs:label "Castle Lubowitz"@en ;
+wd:Q6640660 rdfs:label "Eichendorff Palace in Łubowice"@en ;
     schema:latitude 5.016004e+01 ;
     schema:longitude 1.82341e+01 .
 
@@ -10579,10 +10465,6 @@ wd:Q690 rdfs:label "Delft"@en ;
     schema:latitude 5.201167e+01 ;
     schema:longitude 4.359167e+00 .
 
-wd:Q690335 rdfs:label "Penzing"@en ;
-    schema:latitude 4.81989e+01 ;
-    schema:longitude 1.63111e+01 .
-
 wd:Q69065 rdfs:label "Minusio"@en ;
     schema:latitude 4.618333e+01 ;
     schema:longitude 8.816667e+00 .
@@ -10590,10 +10472,6 @@ wd:Q69065 rdfs:label "Minusio"@en ;
 wd:Q691679 rdfs:label "Želva"@en ;
     schema:latitude 5.52189e+01 ;
     schema:longitude 2.50969e+01 .
-
-wd:Q69216 rdfs:label "Küsnacht"@en ;
-    schema:latitude 4.731806e+01 ;
-    schema:longitude 8.5825e+00 .
 
 wd:Q69345 rdfs:label "Neuchâtel"@en ;
     schema:latitude 4.699028e+01 ;
@@ -10627,9 +10505,9 @@ wd:Q695419 rdfs:label "Langegg bei Graz"@en ;
     schema:latitude 4.706e+01 ;
     schema:longitude 1.5635e+01 .
 
-wd:Q69570 rdfs:label "Rolle"@en ;
-    schema:latitude 4.645755e+01 ;
-    schema:longitude 6.33167e+00 .
+wd:Q69961 rdfs:label "Muralto"@en ;
+    schema:latitude 4.616667e+01 ;
+    schema:longitude 8.8e+00 .
 
 wd:Q70 rdfs:label "Bern"@en ;
     schema:latitude 4.694798e+01 ;
@@ -10638,6 +10516,10 @@ wd:Q70 rdfs:label "Bern"@en ;
 wd:Q700211 rdfs:label "Steglitz"@en ;
     schema:latitude 5.246667e+01 ;
     schema:longitude 1.333333e+01 .
+
+wd:Q702259 rdfs:label "Elberfeld"@en ;
+    schema:latitude 5.125722e+01 ;
+    schema:longitude 7.149167e+00 .
 
 wd:Q702411 rdfs:label "Rheydt"@en ;
     schema:latitude 5.116667e+01 ;
@@ -10731,6 +10613,10 @@ wd:Q7370488 rdfs:label "Rothley Court"@en ;
     schema:latitude 5.27051e+01 ;
     schema:longitude -1.15536e+00 .
 
+wd:Q7373850 rdfs:label "Royal Brompton Hospital"@en ;
+    schema:latitude 5.14894e+01 ;
+    schema:longitude -1.707e-01 .
+
 wd:Q739428 rdfs:label "Milton"@en ;
     schema:latitude 4.22417e+01 ;
     schema:longitude -7.10828e+01 .
@@ -10763,10 +10649,6 @@ wd:Q745956 rdfs:label "Westport"@en ;
     schema:latitude 5.15854e+01 ;
     schema:longitude -2.10135e+00 .
 
-wd:Q746303 rdfs:label "Donji Kraljevec"@en ;
-    schema:latitude 4.637e+01 ;
-    schema:longitude 1.665e+01 .
-
 wd:Q747470 rdfs:label "Dimitrovgrad"@en ;
     schema:latitude 4.301667e+01 ;
     schema:longitude 2.278333e+01 .
@@ -10790,6 +10672,10 @@ wd:Q749675 rdfs:label "Montsauche-les-Settons"@en ;
 wd:Q753292 rdfs:label "Josefov"@en ;
     schema:latitude 5.009028e+01 ;
     schema:longitude 1.441944e+01 .
+
+wd:Q753682 rdfs:label "Cordova"@en ;
+    schema:latitude 3.88778e+01 ;
+    schema:longitude -7.59911e+01 .
 
 wd:Q753949 rdfs:label "Atchison"@en ;
     schema:latitude 3.95625e+01 ;
@@ -10889,6 +10775,10 @@ wd:Q780305 rdfs:label "Grandin"@en ;
     schema:latitude 4.723611e+01 ;
     schema:longitude -9.700278e+01 .
 
+wd:Q7819000 rdfs:label "Tomkins Cove"@en ;
+    schema:latitude 4.12569e+01 ;
+    schema:longitude -7.39836e+01 .
+
 wd:Q781964 rdfs:label "Housseras"@en ;
     schema:latitude 4.831083e+01 ;
     schema:longitude 6.7125e+00 .
@@ -10896,6 +10786,10 @@ wd:Q781964 rdfs:label "Housseras"@en ;
 wd:Q782574 rdfs:label "Galesburg"@en ;
     schema:latitude 4.095222e+01 ;
     schema:longitude -9.036861e+01 .
+
+wd:Q784536 rdfs:label "Auteuil"@en ;
+    schema:latitude 4.885e+01 ;
+    schema:longitude 2.266667e+00 .
 
 wd:Q7853380 rdfs:label "Tunstead"@en ;
     schema:latitude 5.32718e+01 ;
@@ -10908,10 +10802,6 @@ wd:Q7856005 rdfs:label "Turnhurst"@en ;
 wd:Q786649 rdfs:label "Berwickshire"@en ;
     schema:latitude 5.575e+01 ;
     schema:longitude -2.5e+00 .
-
-wd:Q787817 rdfs:label "Saint-Jean-de-Braye"@en ;
-    schema:latitude 4.791194e+01 ;
-    schema:longitude 1.971111e+00 .
 
 wd:Q7880 rdfs:label "Toulouse"@en ;
     schema:latitude 4.360444e+01 ;
@@ -11016,6 +10906,10 @@ wd:Q812906 rdfs:label "Beaconsfield"@en ;
 wd:Q815721 rdfs:label "Nysa"@en ;
     schema:latitude 5.047139e+01 ;
     schema:longitude 1.733389e+01 .
+
+wd:Q816096 rdfs:label "Belmont"@en ;
+    schema:latitude 4.239167e+01 ;
+    schema:longitude -7.1175e+01 .
 
 wd:Q817275 rdfs:label "Tangier"@en ;
     schema:latitude 3.527721e+01 ;
@@ -11201,6 +11095,10 @@ wd:Q890366 rdfs:label "Bogalusa"@en ;
     schema:latitude 3.078056e+01 ;
     schema:longitude -8.986389e+01 .
 
+wd:Q8909 rdfs:label "Friedrichstadt"@en ;
+    schema:latitude 5.10592e+01 ;
+    schema:longitude 1.37143e+01 .
+
 wd:Q891 rdfs:label "Nizhny Novgorod"@en ;
     schema:latitude 5.632694e+01 ;
     schema:longitude 4.40075e+01 .
@@ -11208,10 +11106,6 @@ wd:Q891 rdfs:label "Nizhny Novgorod"@en ;
 wd:Q892509 rdfs:label "Byhalia"@en ;
     schema:latitude 3.486944e+01 ;
     schema:longitude -8.968806e+01 .
-
-wd:Q892805 rdfs:label "Bonnevoie"@en ;
-    schema:latitude 4.959472e+01 ;
-    schema:longitude 6.139444e+00 .
 
 wd:Q89463712 rdfs:label "Near Sawrey"@en ;
     schema:latitude 5.43526e+01 ;
@@ -11293,10 +11187,6 @@ wd:Q94928 rdfs:label "Appleton"@en ;
     schema:latitude 4.428222e+01 ;
     schema:longitude -8.841833e+01 .
 
-wd:Q952992 rdfs:label "Safety Harbor"@en ;
-    schema:latitude 2.8005e+01 ;
-    schema:longitude -8.2695e+01 .
-
 wd:Q9580 rdfs:label "Burgos"@en ;
     schema:latitude 4.234083e+01 ;
     schema:longitude -3.699722e+00 .
@@ -11309,9 +11199,9 @@ wd:Q959823 rdfs:label "Excelsior Springs"@en ;
     schema:latitude 3.934139e+01 ;
     schema:longitude -9.423083e+01 .
 
-wd:Q962 rdfs:label "Benin"@en ;
-    schema:latitude 8.833333e+00 ;
-    schema:longitude 2.183333e+00 .
+wd:Q967166 rdfs:label "Hythe"@en ;
+    schema:latitude 5.10716e+01 ;
+    schema:longitude 1.084e+00 .
 
 wd:Q97 rdfs:label "Atlantic Ocean"@en ;
     schema:latitude 0e+00 ;
@@ -11336,6 +11226,10 @@ wd:Q975 rdfs:label "San Antonio"@en ;
 wd:Q978155 rdfs:label "Rogers"@en ;
     schema:latitude 3.09325e+01 ;
     schema:longitude -9.72286e+01 .
+
+wd:Q98 rdfs:label "Pacific Ocean"@en ;
+    schema:latitude 0e+00 ;
+    schema:longitude -1.6e+02 .
 
 wd:Q983614 rdfs:label "La Quinta"@en ;
     schema:latitude 3.367528e+01 ;
@@ -11369,9 +11263,17 @@ wd:Q988568 rdfs:label "Framingham"@en ;
     schema:latitude 4.227917e+01 ;
     schema:longitude -7.141667e+01 .
 
+wd:Q989616 rdfs:label "Hove"@en ;
+    schema:latitude 5.083111e+01 ;
+    schema:longitude -1.725e-01 .
+
 wd:Q989949 rdfs:label "Kent"@en ;
     schema:latitude 4.11506e+01 ;
     schema:longitude -8.13611e+01 .
+
+wd:Q990145 rdfs:label "Clarksdale"@en ;
+    schema:latitude 3.420064e+01 ;
+    schema:longitude -9.057022e+01 .
 
 wd:Q990170 rdfs:label "Daresbury"@en ;
     schema:latitude 5.334022e+01 ;
@@ -11469,10 +11371,6 @@ wd:Q1156 rdfs:label "Mumbai"@en ;
     schema:latitude 1.907583e+01 ;
     schema:longitude 7.28775e+01 .
 
-wd:Q123372 rdfs:label "Beckenham"@en ;
-    schema:latitude 5.14077e+01 ;
-    schema:longitude -2.2e-02 .
-
 wd:Q123634 rdfs:label "Marylebone"@en ;
     schema:latitude 5.15177e+01 ;
     schema:longitude -1.47e-01 .
@@ -11489,9 +11387,9 @@ wd:Q1352 rdfs:label "Chennai"@en ;
     schema:latitude 1.30825e+01 ;
     schema:longitude 8.0275e+01 .
 
-wd:Q146690 rdfs:label "Brixton"@en ;
-    schema:latitude 5.14575e+01 ;
-    schema:longitude -1.175e-01 .
+wd:Q1370207 rdfs:label "Pacific Palisades"@en ;
+    schema:latitude 3.404806e+01 ;
+    schema:longitude -1.185269e+02 .
 
 wd:Q1490 rdfs:label "Tokyo"@en ;
     schema:latitude 3.568944e+01 ;
@@ -11581,10 +11479,6 @@ wd:Q192517 rdfs:label "Boulder"@en ;
     schema:latitude 4.001944e+01 ;
     schema:longitude -1.052928e+02 .
 
-wd:Q192859 rdfs:label "Etterbeek"@en ;
-    schema:latitude 5.083611e+01 ;
-    schema:longitude 4.386111e+00 .
-
 wd:Q205380 rdfs:label "Greenwich Village"@en ;
     schema:latitude 4.073361e+01 ;
     schema:longitude -7.400278e+01 .
@@ -11605,10 +11499,6 @@ wd:Q2107 rdfs:label "Wuppertal"@en ;
     schema:latitude 5.126667e+01 ;
     schema:longitude 7.183333e+00 .
 
-wd:Q2127836 rdfs:label "Austhorpe"@en ;
-    schema:latitude 5.37985e+01 ;
-    schema:longitude -1.4411e+00 .
-
 wd:Q216 rdfs:label "Vilnius"@en ;
     schema:latitude 5.468722e+01 ;
     schema:longitude 2.528e+01 .
@@ -11625,10 +11515,6 @@ wd:Q22889 rdfs:label "Bath"@en ;
     schema:latitude 5.138139e+01 ;
     schema:longitude -2.359722e+00 .
 
-wd:Q2321706 rdfs:label "Kingston upon Thames"@en ;
-    schema:latitude 5.14103e+01 ;
-    schema:longitude -2.995e-01 .
-
 wd:Q23482 rdfs:label "Marseille"@en ;
     schema:latitude 4.329667e+01 ;
     schema:longitude 5.376389e+00 .
@@ -11641,10 +11527,6 @@ wd:Q237896 rdfs:label "Reading"@en ;
     schema:latitude 4.034167e+01 ;
     schema:longitude -7.592611e+01 .
 
-wd:Q2465220 rdfs:label "Putney"@en ;
-    schema:latitude 5.14649e+01 ;
-    schema:longitude -2.211e-01 .
-
 wd:Q246884 rdfs:label "Lewes"@en ;
     schema:latitude 5.087472e+01 ;
     schema:longitude 1.166667e-02 .
@@ -11656,6 +11538,10 @@ wd:Q24879 rdfs:label "Bremen"@en ;
 wd:Q25430 rdfs:label "Badenweiler"@en ;
     schema:latitude 4.780167e+01 ;
     schema:longitude 7.671944e+00 .
+
+wd:Q2631584 rdfs:label "Cambridgeport"@en ;
+    schema:latitude 4.236e+01 ;
+    schema:longitude -7.11075e+01 .
 
 wd:Q2631643 rdfs:label "Southampton"@en ;
     schema:latitude 4.088528e+01 ;
@@ -11684,6 +11570,10 @@ wd:Q2833 rdfs:label "Freiburg im Breisgau"@en ;
 wd:Q2843 rdfs:label "Lübeck"@en ;
     schema:latitude 5.386972e+01 ;
     schema:longitude 1.068639e+01 .
+
+wd:Q2845760 rdfs:label "former 7th arrondissement of Paris"@en ;
+    schema:latitude 4.885818e+01 ;
+    schema:longitude 2.356427e+00 .
 
 wd:Q2868 rdfs:label "Lima"@en ;
     schema:latitude -1.206e+01 ;
@@ -11716,6 +11606,10 @@ wd:Q3130 rdfs:label "Sydney"@en ;
 wd:Q313189 rdfs:label "Schöneberg"@en ;
     schema:latitude 5.248306e+01 ;
     schema:longitude 1.334972e+01 .
+
+wd:Q31487 rdfs:label "Kraków"@en ;
+    schema:latitude 5.006139e+01 ;
+    schema:longitude 1.993722e+01 .
 
 wd:Q320514 rdfs:label "Lancaster"@en ;
     schema:latitude 4.003972e+01 ;
@@ -11789,10 +11683,6 @@ wd:Q47465 rdfs:label "Aix-en-Provence"@en ;
     schema:latitude 4.352778e+01 ;
     schema:longitude 5.445556e+00 .
 
-wd:Q47952 rdfs:label "Salford"@en ;
-    schema:latitude 5.348278e+01 ;
-    schema:longitude -2.293056e+00 .
-
 wd:Q48344 rdfs:label "Recife"@en ;
     schema:latitude -8.053889e+00 ;
     schema:longitude -3.488083e+01 .
@@ -11817,10 +11707,6 @@ wd:Q493787 rdfs:label "Vicksburg"@en ;
     schema:latitude 3.23525e+01 ;
     schema:longitude -9.08775e+01 .
 
-wd:Q503331 rdfs:label "Dorchester"@en ;
-    schema:latitude 5.071083e+01 ;
-    schema:longitude -2.439722e+00 .
-
 wd:Q5083 rdfs:label "Seattle"@en ;
     schema:latitude 4.7605e+01 ;
     schema:longitude -1.2233e+02 .
@@ -11833,9 +11719,9 @@ wd:Q54217 rdfs:label "Norwalk"@en ;
     schema:latitude 4.109389e+01 ;
     schema:longitude -7.341972e+01 .
 
-wd:Q56036 rdfs:label "West Berlin"@en ;
-    schema:latitude 5.25e+01 ;
-    schema:longitude 1.328e+01 .
+wd:Q56037 rdfs:label "East Berlin"@en ;
+    schema:latitude 5.251861e+01 ;
+    schema:longitude 1.340444e+01 .
 
 wd:Q584443 rdfs:label "Berkeley"@en ;
     schema:latitude 5.1691e+01 ;
@@ -11885,10 +11771,6 @@ wd:Q74195 rdfs:label "Menlo Park"@en ;
     schema:latitude 3.745417e+01 ;
     schema:longitude -1.221786e+02 .
 
-wd:Q743535 rdfs:label "Chelsea"@en ;
-    schema:latitude 5.14875e+01 ;
-    schema:longitude -1.684e-01 .
-
 wd:Q744948 rdfs:label "New Rochelle"@en ;
     schema:latitude 4.090861e+01 ;
     schema:longitude -7.378194e+01 .
@@ -11908,10 +11790,6 @@ wd:Q753219 rdfs:label "New Town"@en ;
 wd:Q807 rdfs:label "Lausanne"@en ;
     schema:latitude 4.653333e+01 ;
     schema:longitude 6.633333e+00 .
-
-wd:Q816096 rdfs:label "Belmont"@en ;
-    schema:latitude 4.239167e+01 ;
-    schema:longitude -7.1175e+01 .
 
 wd:Q840668 rdfs:label "La Jolla"@en ;
     schema:latitude 3.284e+01 ;
@@ -11936,14 +11814,6 @@ wd:Q9125 rdfs:label "Winterthur"@en ;
 wd:Q956 rdfs:label "Beijing"@en ;
     schema:latitude 3.990403e+01 ;
     schema:longitude 1.164075e+02 .
-
-wd:Q989616 rdfs:label "Hove"@en ;
-    schema:latitude 5.083111e+01 ;
-    schema:longitude -1.725e-01 .
-
-wd:Q990145 rdfs:label "Clarksdale"@en ;
-    schema:latitude 3.420064e+01 ;
-    schema:longitude -9.057022e+01 .
 
 wd:Q994372 rdfs:label "East Hampton"@en ;
     schema:latitude 4.096343e+01 ;
@@ -11997,17 +11867,13 @@ wd:Q1792 rdfs:label "Gdańsk"@en ;
     schema:latitude 5.434829e+01 ;
     schema:longitude 1.865402e+01 .
 
-wd:Q179351 rdfs:label "City of Westminster"@en ;
-    schema:latitude 5.14975e+01 ;
-    schema:longitude -1.372222e-01 .
-
 wd:Q18383 rdfs:label "Providence"@en ;
     schema:latitude 4.182399e+01 ;
     schema:longitude -7.141283e+01 .
 
 wd:Q18426 rdfs:label "The Bronx"@en ;
-    schema:latitude 4.084667e+01 ;
-    schema:longitude -7.387333e+01 .
+    schema:latitude 4.083722e+01 ;
+    schema:longitude -7.388611e+01 .
 
 wd:Q1899 rdfs:label "Kyiv"@en ;
     schema:latitude 5.045e+01 ;
@@ -12041,6 +11907,10 @@ wd:Q23154 rdfs:label "Bristol"@en ;
     schema:latitude 5.145361e+01 ;
     schema:longitude -2.5975e+00 .
 
+wd:Q2321706 rdfs:label "Kingston upon Thames"@en ;
+    schema:latitude 5.14103e+01 ;
+    schema:longitude -2.995e-01 .
+
 wd:Q235 rdfs:label "Monaco"@en ;
     schema:latitude 4.373111e+01 ;
     schema:longitude 7.42e+00 .
@@ -12055,13 +11925,13 @@ wd:Q25610 rdfs:label "Hampstead"@en ;
 
 wd:Q2597249 rdfs:label "Coyoacán"@en .
 
+wd:Q2634 rdfs:label "Naples"@en ;
+    schema:latitude 4.083583e+01 ;
+    schema:longitude 1.424861e+01 .
+
 wd:Q28198 rdfs:label "Jackson"@en ;
     schema:latitude 3.229889e+01 ;
     schema:longitude -9.018472e+01 .
-
-wd:Q2887 rdfs:label "Santiago"@en ;
-    schema:latitude -3.34375e+01 ;
-    schema:longitude -7.065e+01 .
 
 wd:Q30974 rdfs:label "Rouen"@en ;
     schema:latitude 4.944306e+01 ;
@@ -12091,6 +11961,14 @@ wd:Q42807 rdfs:label "Nîmes"@en ;
     schema:latitude 4.383833e+01 ;
     schema:longitude 4.359722e+00 .
 
+wd:Q456 rdfs:label "Lyon"@en ;
+    schema:latitude 4.57675e+01 ;
+    schema:longitude 4.835e+00 .
+
+wd:Q47164 rdfs:label "Santa Monica"@en ;
+    schema:latitude 3.402194e+01 ;
+    schema:longitude -1.184814e+02 .
+
 wd:Q484678 rdfs:label "Berkeley"@en ;
     schema:latitude 3.787028e+01 ;
     schema:longitude -1.222681e+02 .
@@ -12106,10 +11984,6 @@ wd:Q487070 rdfs:label "Dessau"@en ;
 wd:Q546 rdfs:label "Trieste"@en ;
     schema:latitude 4.565028e+01 ;
     schema:longitude 1.377028e+01 .
-
-wd:Q56037 rdfs:label "East Berlin"@en ;
-    schema:latitude 5.251861e+01 ;
-    schema:longitude 1.340444e+01 .
 
 wd:Q586 rdfs:label "Bonn"@en ;
     schema:latitude 5.073528e+01 ;
@@ -12167,7 +12041,8 @@ wd:Q162049 rdfs:label "Charlottenburg"@en ;
     schema:latitude 5.251667e+01 ;
     schema:longitude 1.33e+01 .
 
-wd:Q163948 rdfs:label "10ᵗʰ arrondissement of Paris"@en ;
+wd:Q163948 rdfs:label "10th arrondissement of Paris"@en,
+        "10ᵗʰ arrondissement of Paris"@en ;
     schema:latitude 4.887551e+01 ;
     schema:longitude 2.357853e+00 .
 
@@ -12183,17 +12058,13 @@ wd:Q175129 rdfs:label "13th arrondissement of Paris"@en ;
     schema:latitude 4.883222e+01 ;
     schema:longitude 2.355556e+00 .
 
-wd:Q1794 rdfs:label "Frankfurt"@en ;
-    schema:latitude 5.011056e+01 ;
-    schema:longitude 8.682222e+00 .
-
 wd:Q1799 rdfs:label "Wrocław"@en ;
     schema:latitude 5.111e+01 ;
     schema:longitude 1.70325e+01 .
 
-wd:Q189074 rdfs:label "Harlem"@en ;
-    schema:latitude 4.080903e+01 ;
-    schema:longitude -7.394837e+01 .
+wd:Q200126 rdfs:label "18th arrondissement of Paris"@en ;
+    schema:latitude 4.889215e+01 ;
+    schema:longitude 2.344447e+00 .
 
 wd:Q210720 rdfs:label "20th arrondissement of Paris"@en ;
     schema:latitude 4.886506e+01 ;
@@ -12203,10 +12074,6 @@ wd:Q25395 rdfs:label "Newark"@en ;
     schema:latitude 4.073556e+01 ;
     schema:longitude -7.417222e+01 .
 
-wd:Q2634 rdfs:label "Naples"@en ;
-    schema:latitude 4.083583e+01 ;
-    schema:longitude 1.424861e+01 .
-
 wd:Q26793 rdfs:label "Bergen"@en ;
     schema:latitude 6.03925e+01 ;
     schema:longitude 5.323333e+00 .
@@ -12214,6 +12081,10 @@ wd:Q26793 rdfs:label "Bergen"@en ;
 wd:Q275118 rdfs:label "9th arrondissement of Paris"@en ;
     schema:latitude 4.887828e+01 ;
     schema:longitude 2.336967e+00 .
+
+wd:Q2887 rdfs:label "Santiago"@en ;
+    schema:latitude -3.34375e+01 ;
+    schema:longitude -7.065e+01 .
 
 wd:Q2966 rdfs:label "Heidelberg"@en ;
     schema:latitude 4.940936e+01 ;
@@ -12227,13 +12098,9 @@ wd:Q4100 rdfs:label "Baden-Baden"@en ;
     schema:latitude 4.876194e+01 ;
     schema:longitude 8.240833e+00 .
 
-wd:Q456 rdfs:label "Lyon"@en ;
-    schema:latitude 4.57675e+01 ;
-    schema:longitude 4.835e+00 .
-
-wd:Q47164 rdfs:label "Santa Monica"@en ;
-    schema:latitude 3.402194e+01 ;
-    schema:longitude -1.184814e+02 .
+wd:Q12439 rdfs:label "Detroit"@en ;
+    schema:latitude 4.233167e+01 ;
+    schema:longitude -8.30475e+01 .
 
 wd:Q127856 rdfs:label "Beverly Hills"@en ;
     schema:latitude 3.407306e+01 ;
@@ -12251,9 +12118,13 @@ wd:Q1754 rdfs:label "Stockholm"@en ;
     schema:latitude 5.932944e+01 ;
     schema:longitude 1.806861e+01 .
 
-wd:Q200126 rdfs:label "18th arrondissement of Paris"@en ;
-    schema:latitude 4.889215e+01 ;
-    schema:longitude 2.344447e+00 .
+wd:Q1794 rdfs:label "Frankfurt"@en ;
+    schema:latitude 5.011056e+01 ;
+    schema:longitude 8.682222e+00 .
+
+wd:Q189074 rdfs:label "Harlem"@en ;
+    schema:latitude 4.080903e+01 ;
+    schema:longitude -7.394837e+01 .
 
 wd:Q2256 rdfs:label "Birmingham"@en ;
     schema:latitude 5.248e+01 ;
@@ -12291,10 +12162,6 @@ wd:Q8678 rdfs:label "Rio de Janeiro"@en ;
     schema:latitude -2.291111e+01 ;
     schema:longitude -4.320556e+01 .
 
-wd:Q12439 rdfs:label "Detroit"@en ;
-    schema:latitude 4.233167e+01 ;
-    schema:longitude -8.30475e+01 .
-
 wd:Q197297 rdfs:label "17th arrondissement of Paris"@en ;
     schema:latitude 4.888224e+01 ;
     schema:longitude 2.307839e+00 .
@@ -12323,21 +12190,37 @@ wd:Q43631 rdfs:label "Leiden"@en ;
     schema:latitude 5.216e+01 ;
     schema:longitude 4.49e+00 .
 
+wd:Q49111 rdfs:label "Cambridge"@en ;
+    schema:latitude 4.2375e+01 ;
+    schema:longitude -7.110611e+01 .
+
 wd:Q61 rdfs:label "Washington, D.C."@en ;
     schema:latitude 3.8895e+01 ;
     schema:longitude -7.703667e+01 .
-
-wd:Q100 rdfs:label "Boston"@en ;
-    schema:latitude 4.236028e+01 ;
-    schema:longitude -7.105778e+01 .
 
 wd:Q1342 rdfs:label "Pittsburgh"@en ;
     schema:latitude 4.044167e+01 ;
     schema:longitude -8e+01 .
 
+wd:Q1731 rdfs:label "Dresden"@en ;
+    schema:latitude 5.104933e+01 ;
+    schema:longitude 1.373814e+01 .
+
+wd:Q1781 rdfs:label "Budapest"@en ;
+    schema:latitude 4.749833e+01 ;
+    schema:longitude 1.904083e+01 .
+
+wd:Q1891 rdfs:label "Bologna"@en ;
+    schema:latitude 4.449389e+01 ;
+    schema:longitude 1.134278e+01 .
+
 wd:Q245546 rdfs:label "6th arrondissement of Paris"@en ;
     schema:latitude 4.885053e+01 ;
     schema:longitude 2.332233e+00 .
+
+wd:Q2807 rdfs:label "Madrid"@en ;
+    schema:latitude 4.041694e+01 ;
+    schema:longitude -3.703333e+00 .
 
 wd:Q4120832 rdfs:label "Königsberg"@en ;
     schema:latitude 5.471147e+01 ;
@@ -12351,25 +12234,13 @@ wd:Q49145 rdfs:label "New Haven"@en ;
     schema:latitude 4.130833e+01 ;
     schema:longitude -7.2925e+01 .
 
-wd:Q62 rdfs:label "San Francisco"@en ;
-    schema:latitude 3.7775e+01 ;
-    schema:longitude -1.224194e+02 .
-
-wd:Q1731 rdfs:label "Dresden"@en ;
-    schema:latitude 5.104933e+01 ;
-    schema:longitude 1.373814e+01 .
+wd:Q100 rdfs:label "Boston"@en ;
+    schema:latitude 4.236028e+01 ;
+    schema:longitude -7.105778e+01 .
 
 wd:Q1748 rdfs:label "Copenhagen"@en ;
     schema:latitude 5.567611e+01 ;
     schema:longitude 1.256889e+01 .
-
-wd:Q1781 rdfs:label "Budapest"@en ;
-    schema:latitude 4.749833e+01 ;
-    schema:longitude 1.904083e+01 .
-
-wd:Q1891 rdfs:label "Bologna"@en ;
-    schema:latitude 4.449389e+01 ;
-    schema:longitude 1.134278e+01 .
 
 wd:Q191066 rdfs:label "15th arrondissement of Paris"@en ;
     schema:latitude 4.884133e+01 ;
@@ -12383,10 +12254,6 @@ wd:Q259463 rdfs:label "7th arrondissement of Paris"@en ;
     schema:latitude 4.885917e+01 ;
     schema:longitude 2.312778e+00 .
 
-wd:Q2807 rdfs:label "Madrid"@en ;
-    schema:latitude 4.041694e+01 ;
-    schema:longitude -3.703333e+00 .
-
 wd:Q3033 rdfs:label "Göttingen"@en ;
     schema:latitude 5.153389e+01 ;
     schema:longitude 9.935556e+00 .
@@ -12399,13 +12266,13 @@ wd:Q490 rdfs:label "Milan"@en ;
     schema:latitude 4.546694e+01 ;
     schema:longitude 9.19e+00 .
 
-wd:Q49111 rdfs:label "Cambridge"@en ;
-    schema:latitude 4.2375e+01 ;
-    schema:longitude -7.110611e+01 .
-
 wd:Q5092 rdfs:label "Baltimore"@en ;
     schema:latitude 3.928639e+01 ;
     schema:longitude -7.6615e+01 .
+
+wd:Q62 rdfs:label "San Francisco"@en ;
+    schema:latitude 3.7775e+01 ;
+    schema:longitude -1.224194e+02 .
 
 wd:Q1085 rdfs:label "Prague"@en ;
     schema:latitude 5.00875e+01 ;
@@ -12423,6 +12290,10 @@ wd:Q1761 rdfs:label "Dublin"@en ;
     schema:latitude 5.334972e+01 ;
     schema:longitude -6.260278e+00 .
 
+wd:Q194420 rdfs:label "16th arrondissement of Paris"@en ;
+    schema:latitude 4.886361e+01 ;
+    schema:longitude 2.276489e+00 .
+
 wd:Q34217 rdfs:label "Oxford"@en ;
     schema:latitude 5.175194e+01 ;
     schema:longitude -1.257778e+00 .
@@ -12434,10 +12305,6 @@ wd:Q727 rdfs:label "Amsterdam"@en ;
 wd:Q1055 rdfs:label "Hamburg"@en ;
     schema:latitude 5.355e+01 ;
     schema:longitude 1e+01 .
-
-wd:Q194420 rdfs:label "16th arrondissement of Paris"@en ;
-    schema:latitude 4.886361e+01 ;
-    schema:longitude 2.276489e+00 .
 
 wd:Q1345 rdfs:label "Philadelphia"@en ;
     schema:latitude 3.995278e+01 ;
@@ -12459,13 +12326,13 @@ wd:Q71 rdfs:label "Geneva"@en ;
     schema:latitude 4.62e+01 ;
     schema:longitude 6.15e+00 .
 
-wd:Q187153 rdfs:label "14th arrondissement of Paris"@en ;
-    schema:latitude 4.883302e+01 ;
-    schema:longitude 2.326889e+00 .
-
 wd:Q72 rdfs:label "Zurich"@en ;
     schema:latitude 4.737444e+01 ;
     schema:longitude 8.541111e+00 .
+
+wd:Q187153 rdfs:label "14th arrondissement of Paris"@en ;
+    schema:latitude 4.883302e+01 ;
+    schema:longitude 2.326889e+00 .
 
 wd:Q78 rdfs:label "Basel"@en ;
     schema:latitude 4.755806e+01 ;
@@ -12475,25 +12342,25 @@ wd:Q1297 rdfs:label "Chicago"@en ;
     schema:latitude 4.188194e+01 ;
     schema:longitude -8.762778e+01 .
 
-wd:Q18419 rdfs:label "Brooklyn"@en ;
-    schema:latitude 4.065083e+01 ;
-    schema:longitude -7.394972e+01 .
-
 wd:Q350 rdfs:label "Cambridge"@en ;
     schema:latitude 5.220806e+01 ;
     schema:longitude 1.225e-01 .
+
+wd:Q18419 rdfs:label "Brooklyn"@en ;
+    schema:latitude 4.065083e+01 ;
+    schema:longitude -7.394972e+01 .
 
 wd:Q220 rdfs:label "Rome"@en ;
     schema:latitude 4.189306e+01 ;
     schema:longitude 1.248278e+01 .
 
-wd:Q1726 rdfs:label "Munich"@en ;
-    schema:latitude 4.81375e+01 ;
-    schema:longitude 1.1575e+01 .
-
 wd:Q65 rdfs:label "Los Angeles"@en ;
     schema:latitude 3.405223e+01 ;
     schema:longitude -1.182437e+02 .
+
+wd:Q1726 rdfs:label "Munich"@en ;
+    schema:latitude 4.81375e+01 ;
+    schema:longitude 1.1575e+01 .
 
 wd:Q649 rdfs:label "Moscow"@en ;
     schema:latitude 5.575056e+01 ;
@@ -12515,13 +12382,13 @@ wd:Q64 rdfs:label "Berlin"@en ;
     schema:latitude 5.251667e+01 ;
     schema:longitude 1.338333e+01 .
 
-wd:Q84 rdfs:label "London"@en ;
-    schema:latitude 5.150722e+01 ;
-    schema:longitude -1.275e-01 .
-
 wd:Q60 rdfs:label "New York City"@en ;
     schema:latitude 4.071278e+01 ;
     schema:longitude -7.400611e+01 .
+
+wd:Q84 rdfs:label "London"@en ;
+    schema:latitude 5.150722e+01 ;
+    schema:longitude -1.275e-01 .
 
 wd:Q90 rdfs:label "Paris"@en ;
     schema:latitude 4.885667e+01 ;
