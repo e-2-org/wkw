@@ -1,28 +1,26 @@
 # Export from WordPress
 
-- **People:** 3416 (1295 with a bio, 2121 stubs: people linked to but not yet written up)
-- **Acquaintanceships:** 12396
+- **People:** 3417 (1295 with a bio, 2122 stubs: people linked to but not yet written up)
+- **Acquaintanceships:** 12397
 - **With dates:** 1494
-- **Sources:** 3592 links to outside sources
+- **Sources:** 3596 links to outside sources
 
 ## One-way links made two-way (0)
 
 WordPress's save hook keeps links two-way; this checks that it did. Any found are listed in `one-way-links.csv` and now run both ways.
 
-## Corrections from corrections.csv (2)
+## Corrections from corrections.csv (0)
 
 Each person's record lists the corrections that apply to it, in `corrections`.
 
-- Merged Carl Philipp Emmanuel Bach (`carl-philipp-emmanuel-bach`) into **Carl Philipp Emanuel Bach** (`carl-philipp-emanuel-bach`): Same person: Wikidata Q76428
-- Merged Pierre-André Méchain (`pierre-andre-mechain`) into **Pierre Méchain** (`pierre-mechain`): Same person: Wikidata Q311022. In November Boscovich's link moved to Pierre Méchain in WordPress, leaving this record with no links
+None.
 
-## Links to deleted names, dropped (17)
+## Links to deleted names, dropped (14)
 
 - Alexander Calder → WordPress 4609
 - Albert Gleizes → WordPress 4609
 - Johann Wolfgang von Goethe → WordPress 5459
 - Johann Wolfgang von Goethe → WordPress 7654
-- Benjamin Haydon → WordPress 5718
 - Barbara Hepworth → WordPress 4609
 - Johann Gottfried Herder → WordPress 5459
 - Johann Gottfried Herder → WordPress 7654
@@ -32,21 +30,20 @@ Each person's record lists the corrections that apply to it, in `corrections`.
 - Friedrich Schiller → WordPress 7654
 - Christoph Martin Wieland → WordPress 5459
 - Christoph Martin Wieland → WordPress 7654
-- Christo → WordPress 7631
-- John Flamsteed → WordPress 6889
 - Alexandra Exter → WordPress 4609
 
 ## Links to self, dropped (0)
 
 None.
 
-## Records dropped (49)
+## Records dropped (50)
 
 - R. Buckminster Fuller (WordPress 4435, status trash)
 - Henry Chopin (WordPress 4481, status trash)
 - Carl Gustav Jung (WordPress 4640, status trash)
 - Natalya Goncharova (WordPress 4741, status trash)
 - Natan Altman (WordPress 4748, status trash)
+- Pierre-André Méchain (WordPress 4879, status trash)
 - C. P. E. Bach (WordPress 4897, status trash)
 - J. C. Bach (WordPress 4900, status trash)
 - Sylvius Leopold Weiss (WordPress 4904, status trash)
@@ -61,6 +58,7 @@ None.
 - Jean Perrin (WordPress 5246, status trash)
 - Carleton E. Watkins (WordPress 5298, status trash)
 - Christoph Wilhelm Friedrich Hufeland (WordPress 5434, status trash)
+- Carl Philipp Emmanuel Bach (WordPress 5455, status trash)
 - Christoph Wilhelm Hufeland (WordPress 5459, status trash)
 - Niccolò Jomelli (WordPress 5471, status trash)
 - Pietro Antonio Locatelli (WordPress 5472, status trash)
@@ -86,7 +84,6 @@ None.
 -  (WordPress 7102, status trash)
 -  (WordPress 7261, status trash)
 -  (WordPress 7262, status trash)
-- Lucio Fontana (WordPress 7631, status draft)
 -  (WordPress 7642, status draft)
 - Christoph Wilhelm Hufeland (WordPress 7654, status trash)
 - Adrien-Henri de Jussieu (WordPress 7656, status trash)
@@ -130,13 +127,9 @@ Names that match once accents and case are ignored. The first record is kept and
 
 None.
 
-## Repeated source links, dropped (5)
+## Repeated source links, dropped (0)
 
-- George Cruikshank: https://www.lib.rochester.edu/index.cfm?PAGE=2486
-- Claude Parent: https://www.wallpaper.com/design/remembering-the-life-of-the-provocative-architect-claude-parent
-- Roland Petit: https://www.factmonster.com/ce6/people/A0838616.html
-- Denise Levertov: https://www.poets.org/poetsorg/poet/denise-levertov
-- John Flamsteed: https://scienceworld.wolfram.com/biography/Flamsteed.html
+None.
 
 ## Different people with the same name (0)
 

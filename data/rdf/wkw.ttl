@@ -5028,6 +5028,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://culturalcartography.net/names/lucinda-childs/> foaf:primaryTopic <https://culturalcartography.net/names/lucinda-childs/#person> .
 
+<https://culturalcartography.net/names/lucio-fontana/> foaf:primaryTopic <https://culturalcartography.net/names/lucio-fontana/#person> .
+
 <https://culturalcartography.net/names/ludwig-berger/> foaf:primaryTopic <https://culturalcartography.net/names/ludwig-berger/#person> .
 
 <https://culturalcartography.net/names/ludwig-feuerbach/> foaf:primaryTopic <https://culturalcartography.net/names/ludwig-feuerbach/#person> .
@@ -8297,6 +8299,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://en.wikipedia.org/wiki/Denis_Diderot> dcterms:title "Useful biography from Wikipedia" .
 
+<https://en.wikipedia.org/wiki/Denise_Levertov> dcterms:title "Longish Wikipedia biography" .
+
 <https://en.wikipedia.org/wiki/Dirichlet> dcterms:title "Wikipedia's biography" .
 
 <https://en.wikipedia.org/wiki/Dizzy_Gillespie> dcterms:title "More from Wikipedia" .
@@ -8536,6 +8540,8 @@ wkw:wordpressId a rdf:Property ;
 <https://en.wikipedia.org/wiki/George_Brecht> dcterms:title "Good Wikipedia biography" .
 
 <https://en.wikipedia.org/wiki/George_Crabbe> dcterms:title "Biography from Wikipedia" .
+
+<https://en.wikipedia.org/wiki/George_Cruikshank> dcterms:title "Wikipedia's biography" .
 
 <https://en.wikipedia.org/wiki/George_Eastman> dcterms:title "More from Wikipedia" .
 
@@ -9696,6 +9702,8 @@ wkw:wordpressId a rdf:Property ;
 <https://en.wikipedia.org/wiki/Roger_Vitrac> dcterms:title "Very brief biography from Wikipedia" .
 
 <https://en.wikipedia.org/wiki/Roland_Barthes> dcterms:title "Good Wikipedia biography" .
+
+<https://en.wikipedia.org/wiki/Roland_Petit> dcterms:title "Little bit more from Wikipedia" .
 
 <https://en.wikipedia.org/wiki/Roman_Jakobson> dcterms:title "Biographical overview from Wikipedia" .
 
@@ -11713,6 +11721,8 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.britannica.com/biography/John-Field-Irish-composer> dcterms:title "Field in a nutshell, from Britannica" .
 
+<https://www.britannica.com/biography/John-Flamsteed> dcterms:title "Overview bio from Britannica" .
+
 <https://www.britannica.com/biography/John-Flaxman> dcterms:title "Concise outline from Britannica" .
 
 <https://www.britannica.com/biography/John-Gay-British-author> dcterms:title "Concise overview from Britannica" .
@@ -12797,7 +12807,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.henry-moore.org/about-henry-moore/biography> dcterms:title "Overview and extensive detail from the Moore Foundation" .
 
-<https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745> dcterms:title "Good detail from Swift's alma mater" .
+<https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745/> dcterms:title "Good detail from Swift's alma mater" .
 
 <https://www.historyguide.org/intellect/hegel.html> dcterms:title "Good concise introduction" .
 
@@ -13073,7 +13083,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.lensonleeuwenhoek.net/content/overview-lens-leeuwenhoek> dcterms:title "Dedicated Leeuwenhoek resource" .
 
-<https://www.lib.rochester.edu/index.cfm?PAGE=2486> dcterms:title "Wikipedia's biography" .
+<https://www.lib.rochester.edu/index.cfm?PAGE=2486> dcterms:title "Good account from Rochester" .
 
 <https://www.lib.utexas.edu/taro/uthrc/00294/hrc-00294.html> dcterms:title "Useful bio from the University of Texas" .
 
@@ -13863,6 +13873,10 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.tate.org.uk/art/artists/ben-nicholson-om-1702> dcterms:title "Concise Tate biography" .
 
+<https://www.tate.org.uk/art/artists/benjamin-robert-haydon-243> dcterms:title "Useful one from the Tate" .
+
+<https://www.tate.org.uk/art/artists/george-grosz-1223> dcterms:title "Bio from the Tate, with image link" .
+
 <https://www.tate.org.uk/art/artists/john-singer-sargent-475> dcterms:title "Brief facts from the Tate" .
 
 <https://www.tate.org.uk/art/artists/marc-chagall-881> dcterms:title "Brief intro from the Tate" .
@@ -13881,11 +13895,7 @@ wkw:wordpressId a rdf:Property ;
 
 <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1178&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> dcterms:title "Concise bio from the Tate" .
 
-<https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1223&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> dcterms:title "Bio from the Tate, with image link" .
-
 <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1580&tabview=bio> dcterms:title "Concise bio from the Tate" .
-
-<https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=243&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> dcterms:title "Useful one from the Tate" .
 
 <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=658&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> dcterms:title "Concise Tate bio" .
 
@@ -23373,6 +23383,17 @@ wkw:wordpressId a rdf:Property ;
     wkw:sortKey "Irigaray, Luce" ;
     wkw:status "stub" ;
     wkw:wordpressId 6028 .
+
+<https://culturalcartography.net/names/lucio-fontana/#person> a foaf:Person ;
+    rdfs:label "Lucio Fontana" ;
+    skos:closeMatch wd:Q312392 ;
+    foaf:familyName "Fontana" ;
+    foaf:givenName "Lucio" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/lucio-fontana/> ;
+    foaf:knows <https://culturalcartography.net/names/christo/#person> ;
+    foaf:name "Lucio Fontana" ;
+    wkw:status "stub" ;
+    wkw:wordpressId 7631 .
 
 <https://culturalcartography.net/names/ludwig-schlafli/#person> a foaf:Person ;
     rdfs:label "Ludwig Schläfli" ;
@@ -38238,8 +38259,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/pierre-mechain/#person> a foaf:Person ;
     rdfs:label "Pierre Méchain" ;
     owl:sameAs wd:Q311022 ;
-    skos:altLabel "Pierre-André Méchain" ;
-    skos:editorialNote "Merged with Pierre-André Méchain: Same person: Wikidata Q311022. In November Boscovich's link moved to Pierre Méchain in WordPress, leaving this record with no links"@en ;
     foaf:familyName "Méchain" ;
     foaf:givenName "Pierre" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/pierre-mechain/> ;
@@ -38249,8 +38268,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Pierre Méchain" ;
     wkw:sortKey "Méchain, Pierre" ;
     wkw:status "stub" ;
-    wkw:wordpressId 4879,
-        4933 .
+    wkw:wordpressId 4933 .
 
 <https://culturalcartography.net/names/pieter-van-musschenbroek/#person> a foaf:Person ;
     rdfs:label "Pieter van Musschenbroek" ;
@@ -40560,7 +40578,8 @@ wkw:wordpressId a rdf:Property ;
     owl:sameAs wd:Q360466 ;
     foaf:familyName "Cruikshank" ;
     foaf:givenName "George" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/george-cruikshank/> ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/george-cruikshank/>,
+        <https://en.wikipedia.org/wiki/George_Cruikshank> ;
     foaf:knows <https://culturalcartography.net/names/charles-dickens/#person>,
         <https://culturalcartography.net/names/henry-mayhew/#person>,
         <https://culturalcartography.net/names/john-ruskin/#person>,
@@ -50546,8 +50565,6 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/carl-philipp-emanuel-bach/#person> a foaf:Person ;
     rdfs:label "Carl Philipp Emanuel Bach" ;
     owl:sameAs wd:Q76428 ;
-    skos:altLabel "Carl Philipp Emmanuel Bach" ;
-    skos:editorialNote "Merged with Carl Philipp Emmanuel Bach: Same person: Wikidata Q76428"@en ;
     foaf:familyName "Bach" ;
     foaf:givenName "Carl Philipp Emanuel" ;
     foaf:isPrimaryTopicOf <https://culturalcartography.net/names/carl-philipp-emanuel-bach/> ;
@@ -50562,8 +50579,7 @@ wkw:wordpressId a rdf:Property ;
     foaf:name "Carl Philipp Emanuel Bach" ;
     wkw:sortKey "Bach, Carl Philipp Emanuel" ;
     wkw:status "stub" ;
-    wkw:wordpressId 5122,
-        5455 .
+    wkw:wordpressId 5122 .
 
 <https://culturalcartography.net/names/christopher-logue/#person> a foaf:Person ;
     rdfs:label "Christopher Logue" ;
@@ -57673,7 +57689,7 @@ wkw:wordpressId a rdf:Property ;
     rdfs:label "Jonathan Swift" ;
     dcterms:description "Swift, Gay and Pope, devoted friends, formed the Scriblerus Club together with Arbuthnot, whose house the club met in; Congreve (who had been a school-mate) was also a member. Pope helped Swift get ‘Gulliver’s Travels’ published; Voltaire, a correspondent and great admirer, translated it into French. Montesquieu was Swift’s guest on a visit to England. Among other writers, Addison and Steele particularly liked Swift. He told Young, gazing at a tree, that like the tree, he’d die from the top down."@en ;
     rdfs:seeAlso <https://authorscalendar.info/jswift.htm>,
-        <https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745> ;
+        <https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745/> ;
     owl:sameAs wd:Q41166 ;
     skos:altLabel "Dean Swift" ;
     foaf:familyName "Swift" ;
@@ -58793,7 +58809,7 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/benjamin-haydon/#person> a foaf:Person ;
     rdfs:label "Benjamin Haydon" ;
     dcterms:description "Haydon epitomises the way a mistaken belief in one's own genius can still lead to a significant role in the culture of the time. He was one of Fuseli's students at the Royal Academy, and painted a portrait in fullblown romantic style of his friend Wordsworth at Helvellyn. His friendship with Keats ended when he reneged on a loan Keats had made to him. He also quarreled and fell out with Hunt, an early friend, at the same time. Both Landseer and Morse studied under him. He included the faces of his friends Lamb, Hazlitt, Wordsworth (and Keats) in his painting 'Christ's Entry into Jerusalem.'"@en ;
-    rdfs:seeAlso <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=243&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> ;
+    rdfs:seeAlso <https://www.tate.org.uk/art/artists/benjamin-robert-haydon-243> ;
     owl:sameAs wd:Q817668 ;
     foaf:familyName "Haydon" ;
     foaf:givenName "Benjamin" ;
@@ -67338,42 +67354,6 @@ wkw:wordpressId a rdf:Property ;
     schema:deathDate "1955"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/musician/#concept> .
 
-<https://culturalcartography.net/names/christo/#person> a foaf:Person ;
-    rdfs:label "Christo" ;
-    dcterms:description "He said that most of his friends weren't artists, perhaps because of their competitiveness. In Prague he frequented Burian's theatre, and through him first got to see art by 20th C 'greats'. He met Rainer (describing him as 'very nice') when he escaped to Vienna, and then in Germany met Stockhausen, and Paik and other Fluxus types. Saint Phalle, Spoerri, Arman, Klein and Tinguely were fellow Nouveaux Réalistes in Paris, Jeanne-Claude his partner. In New York, they often dined with Duchamp and Warhol; Oldenburg was another close friend. Christo wrapped Snoopy's kennel for Schulz, and gave Maciunas a wrapped flower."@en ;
-    rdfs:seeAlso <https://christojeanneclaude.net/life-and-work>,
-        <https://www.guggenheim.org/artwork/artist/christo>,
-        <https://www.kettererkunst.com/bio/Christo-1935.shtml> ;
-    owl:sameAs wd:Q14633979 ;
-    skos:altLabel "Christo Javacheff" ;
-    foaf:familyName "Christo" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/christo/> ;
-    foaf:knows <https://culturalcartography.net/names/andy-warhol/#person>,
-        <https://culturalcartography.net/names/arman/#person>,
-        <https://culturalcartography.net/names/arnulf-rainer/#person>,
-        <https://culturalcartography.net/names/charles-schulz/#person>,
-        <https://culturalcartography.net/names/claes-oldenburg/#person>,
-        <https://culturalcartography.net/names/daniel-spoerri/#person>,
-        <https://culturalcartography.net/names/e-f-burian/#person>,
-        <https://culturalcartography.net/names/george-maciunas/#person>,
-        <https://culturalcartography.net/names/jean-tinguely/#person>,
-        <https://culturalcartography.net/names/jeanne-claude/#person>,
-        <https://culturalcartography.net/names/karlheinz-stockhausen/#person>,
-        <https://culturalcartography.net/names/marcel-duchamp/#person>,
-        <https://culturalcartography.net/names/nam-june-paik/#person>,
-        <https://culturalcartography.net/names/niki-de-saint-phalle/#person>,
-        <https://culturalcartography.net/names/ray-johnson/#person>,
-        <https://culturalcartography.net/names/roy-lichtenstein/#person>,
-        <https://culturalcartography.net/names/yves-klein/#person> ;
-    foaf:name "Christo" ;
-    wkw:birthPlaceText "Gabrovo, Bulgaria" ;
-    wkw:datesText "1935 (Gabrovo, Bulgaria)" ;
-    wkw:sortKey "Christo" ;
-    wkw:status "bio" ;
-    wkw:wordpressId 4479 ;
-    schema:birthDate "1935"^^xsd:gYear ;
-    schema:hasOccupation <https://culturalcartography.net/professions/artist/#concept> .
-
 <https://culturalcartography.net/names/christoph-martin-wieland/#person> a foaf:Person ;
     rdfs:label "Christoph Martin Wieland" ;
     dcterms:description "Bodmer invited Wieland to Switzerland, but became disenchanted with his turn towards worldly pleasures. Leopold Mozart was a friend of Wieland's, Goethe and Herder friends and professional colleagues in Weimar. Schopenhauer's mother, worried about her son's intended career as a philosopher, asked Wieland to talk to him about it (he supported the young man.) Hufeland was his doctor, Forster and Lavater correspondents. He showed Kleist a manuscript, while Gluck, a friend, advised him on effective libretto-writing, telling him to avoid secondary stories requiring extra sopranos."@en ;
@@ -67943,7 +67923,8 @@ wkw:wordpressId a rdf:Property ;
     rdfs:label "John Flamsteed" ;
     dcterms:description "One of the founders of modern astronomy, Flamsteed’s observations led to the most complete and detailed star catalogue to date. His trustful friendship with Newton became acrimonious when Flamsteed objected to the unauthorised publication and amendment of his data by Halley (whom he had always detested); Arbuthnot met Flamsteed in a coffee shop to placate him, but passed on a lie. He corresponded with both Cassinis (describing Jean-Dominique as a most valued friend), with Hevelius, Rømer, Kirch and Boulliau. He never got on with Hooke, described Sloane as a bulky gentleman, and eventually succeeded in burning three quarters of Halley's edition."@en ;
     rdfs:seeAlso <https://scienceworld.wolfram.com/biography/Flamsteed.html>,
-        <https://www-history.mcs.st-andrews.ac.uk/Biographies/Flamsteed.html> ;
+        <https://www-history.mcs.st-andrews.ac.uk/Biographies/Flamsteed.html>,
+        <https://www.britannica.com/biography/John-Flamsteed> ;
     owl:sameAs wd:Q242388 ;
     foaf:familyName "Flamsteed" ;
     foaf:givenName "John" ;
@@ -68944,6 +68925,43 @@ wkw:wordpressId a rdf:Property ;
     schema:birthDate "1775"^^xsd:gYear ;
     schema:deathDate "1834"^^xsd:gYear ;
     schema:hasOccupation <https://culturalcartography.net/professions/essayist/#concept> .
+
+<https://culturalcartography.net/names/christo/#person> a foaf:Person ;
+    rdfs:label "Christo" ;
+    dcterms:description "He said that most of his friends weren't artists, perhaps because of their competitiveness. In Prague he frequented Burian's theatre, and through him first got to see art by 20th C 'greats'. He met Rainer (describing him as 'very nice') when he escaped to Vienna, and then in Germany met Stockhausen, and Paik and other Fluxus types. Saint Phalle, Spoerri, Arman, Klein and Tinguely were fellow Nouveaux Réalistes in Paris, Jeanne-Claude his partner. In New York, they often dined with Duchamp and Warhol; Oldenburg was another close friend. Christo wrapped Snoopy's kennel for Schulz, and gave Maciunas a wrapped flower."@en ;
+    rdfs:seeAlso <https://christojeanneclaude.net/life-and-work>,
+        <https://www.guggenheim.org/artwork/artist/christo>,
+        <https://www.kettererkunst.com/bio/Christo-1935.shtml> ;
+    owl:sameAs wd:Q14633979 ;
+    skos:altLabel "Christo Javacheff" ;
+    foaf:familyName "Christo" ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/christo/> ;
+    foaf:knows <https://culturalcartography.net/names/andy-warhol/#person>,
+        <https://culturalcartography.net/names/arman/#person>,
+        <https://culturalcartography.net/names/arnulf-rainer/#person>,
+        <https://culturalcartography.net/names/charles-schulz/#person>,
+        <https://culturalcartography.net/names/claes-oldenburg/#person>,
+        <https://culturalcartography.net/names/daniel-spoerri/#person>,
+        <https://culturalcartography.net/names/e-f-burian/#person>,
+        <https://culturalcartography.net/names/george-maciunas/#person>,
+        <https://culturalcartography.net/names/jean-tinguely/#person>,
+        <https://culturalcartography.net/names/jeanne-claude/#person>,
+        <https://culturalcartography.net/names/karlheinz-stockhausen/#person>,
+        <https://culturalcartography.net/names/lucio-fontana/#person>,
+        <https://culturalcartography.net/names/marcel-duchamp/#person>,
+        <https://culturalcartography.net/names/nam-june-paik/#person>,
+        <https://culturalcartography.net/names/niki-de-saint-phalle/#person>,
+        <https://culturalcartography.net/names/ray-johnson/#person>,
+        <https://culturalcartography.net/names/roy-lichtenstein/#person>,
+        <https://culturalcartography.net/names/yves-klein/#person> ;
+    foaf:name "Christo" ;
+    wkw:birthPlaceText "Gabrovo, Bulgaria" ;
+    wkw:datesText "1935 (Gabrovo, Bulgaria)" ;
+    wkw:sortKey "Christo" ;
+    wkw:status "bio" ;
+    wkw:wordpressId 4479 ;
+    schema:birthDate "1935"^^xsd:gYear ;
+    schema:hasOccupation <https://culturalcartography.net/professions/artist/#concept> .
 
 <https://culturalcartography.net/names/clemens-brentano/#person> a foaf:Person ;
     rdfs:label "Clemens Brentano" ;
@@ -73192,7 +73210,8 @@ wkw:wordpressId a rdf:Property ;
     owl:sameAs wd:Q272042 ;
     foaf:familyName "Levertov" ;
     foaf:givenName "Denise" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/denise-levertov/> ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/denise-levertov/>,
+        <https://en.wikipedia.org/wiki/Denise_Levertov> ;
     foaf:knows <https://culturalcartography.net/names/adrienne-rich/#person>,
         <https://culturalcartography.net/names/allen-ginsberg/#person>,
         <https://culturalcartography.net/names/amiri-baraka/#person>,
@@ -75369,7 +75388,8 @@ wkw:wordpressId a rdf:Property ;
     owl:sameAs wd:Q367396 ;
     foaf:familyName "Petit" ;
     foaf:givenName "Roland" ;
-    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/roland-petit/> ;
+    foaf:isPrimaryTopicOf <https://culturalcartography.net/names/roland-petit/>,
+        <https://en.wikipedia.org/wiki/Roland_Petit> ;
     foaf:knows <https://culturalcartography.net/names/brassai/#person>,
         <https://culturalcartography.net/names/georges-auric/#person>,
         <https://culturalcartography.net/names/georges-simenon/#person>,
@@ -78942,7 +78962,7 @@ wkw:wordpressId a rdf:Property ;
 <https://culturalcartography.net/names/george-grosz/#person> a foaf:Person ;
     rdfs:label "George Grosz" ;
     dcterms:description "Grosz is known for his savage indictment of the effects of WW1 on German society. He shared a studio (and a taste for anglicised names) with Heartfield; together they claimed to have invented photomontage, and founded a magazine with Herzfelde, who went on to publish Grosz's work. These three and Hausmann, Huelsenbeck and Baader formed the core of the Berlin Dada group. Dix and Kollwitz were fellow-members of a left-wing organisation, Jung worked with him on Dada publications, and Bearden was his student in the U.S. He denied who he was and slammed the door when Schwitters came to call."@en ;
-    rdfs:seeAlso <https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1223&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio> ;
+    rdfs:seeAlso <https://www.tate.org.uk/art/artists/george-grosz-1223> ;
     owl:sameAs wd:Q107194 ;
     foaf:familyName "Grosz" ;
     foaf:givenName "George" ;

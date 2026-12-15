@@ -3757,7 +3757,7 @@
   ],
   "mediawiki_id": "1675",
   "created": "2007-12-04 18:16:42",
-  "modified": "2018-11-06 10:45:46",
+  "modified": "2026-12-15 09:46:48",
   "corrections": []
  },
  {
@@ -6523,7 +6523,7 @@
   "given_name": "Carl Philipp Emanuel",
   "family_name": "Bach",
   "sort_key": "Bach, Carl Philipp Emanuel",
-  "alt_name": "Carl Philipp Emmanuel Bach",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -6543,15 +6543,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   5122,
-   5455
+   5122
   ],
   "mediawiki_id": "b51e4fa079c2fd9568e91d22c66f480b",
   "created": "2018-03-27 00:10:13",
-  "modified": "2018-03-27 00:16:22",
-  "corrections": [
-   "Merged with Carl Philipp Emmanuel Bach: Same person: Wikidata Q76428"
-  ]
+  "modified": "2018-03-27 00:10:13",
+  "corrections": []
  },
  {
   "id": "johann-christian-bach",
@@ -20575,7 +20572,7 @@
   ],
   "mediawiki_id": "2574",
   "created": "2010-05-17 13:47:38",
-  "modified": "2018-07-26 15:34:05",
+  "modified": "2026-12-15 09:47:17",
   "corrections": []
  },
  {
@@ -26373,7 +26370,8 @@
    "andy-warhol",
    "roy-lichtenstein",
    "marcel-duchamp",
-   "claes-oldenburg"
+   "claes-oldenburg",
+   "lucio-fontana"
   ],
   "disambiguation": [],
   "sources": [
@@ -30320,8 +30318,12 @@
   "disambiguation": [],
   "sources": [
    {
-    "url": "https://www.lib.rochester.edu/index.cfm?PAGE=2486",
+    "url": "https://en.wikipedia.org/wiki/George_Cruikshank",
     "text": "Wikipedia's biography"
+   },
+   {
+    "url": "https://www.lib.rochester.edu/index.cfm?PAGE=2486",
+    "text": "Good account from Rochester"
    },
    {
     "url": "https://www.victorianweb.org/art/illustration/cruikshank/bio.html",
@@ -30333,7 +30335,7 @@
   ],
   "mediawiki_id": "2327",
   "created": "2009-03-09 20:19:39",
-  "modified": "2018-08-21 19:05:06",
+  "modified": "2026-12-15 09:54:50",
   "corrections": []
  },
  {
@@ -43825,6 +43827,10 @@
     "text": "Concise bio from Scienceworld"
    },
    {
+    "url": "https://www.britannica.com/biography/John-Flamsteed",
+    "text": "Overview bio from Britannica"
+   },
+   {
     "url": "https://en.wikipedia.org/wiki/John_Flamsteed",
     "text": "Wikipedia's entry"
    },
@@ -43838,7 +43844,7 @@
   ],
   "mediawiki_id": "2742",
   "created": "2018-06-12 16:43:58",
-  "modified": "2018-10-21 20:38:58",
+  "modified": "2026-12-15 09:51:38",
   "corrections": []
  },
  {
@@ -47242,7 +47248,7 @@
   ],
   "mediawiki_id": "1325",
   "created": "2007-12-08 01:52:34",
-  "modified": "2018-07-24 17:37:31",
+  "modified": "2026-12-15 09:47:49",
   "corrections": []
  },
  {
@@ -49437,7 +49443,7 @@
   ],
   "mediawiki_id": "2030",
   "created": "2007-12-03 12:24:19",
-  "modified": "2018-07-20 19:22:53",
+  "modified": "2026-12-15 09:48:15",
   "corrections": []
  },
  {
@@ -53697,7 +53703,7 @@
     "text": "Brief image-less biography from Wikipedia"
    },
    {
-    "url": "https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=1223&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio",
+    "url": "https://www.tate.org.uk/art/artists/george-grosz-1223",
     "text": "Bio from the Tate, with image link"
    }
   ],
@@ -53706,7 +53712,7 @@
   ],
   "mediawiki_id": "1465",
   "created": "2007-12-03 15:49:12",
-  "modified": "2018-05-24 22:39:05",
+  "modified": "2026-12-15 10:09:50",
   "corrections": []
  },
  {
@@ -56594,7 +56600,7 @@
     "text": "Wikipedia's rather long-winded bio"
    },
    {
-    "url": "https://www.tate.org.uk/servlet/ArtistWorks?cgroupid=999999961&artistid=243&page=1&sole=y&collab=y&attr=y&sort=default&tabview=bio",
+    "url": "https://www.tate.org.uk/art/artists/benjamin-robert-haydon-243",
     "text": "Useful one from the Tate"
    }
   ],
@@ -56603,7 +56609,7 @@
   ],
   "mediawiki_id": "1470",
   "created": "2007-12-03 01:25:17",
-  "modified": "2026-11-17 12:34:59",
+  "modified": "2026-12-15 10:08:56",
   "corrections": []
  },
  {
@@ -59740,7 +59746,7 @@
   ],
   "mediawiki_id": "1479",
   "created": "2007-12-03 16:37:48",
-  "modified": "2018-09-18 15:10:29",
+  "modified": "2026-12-15 09:48:53",
   "corrections": []
  },
  {
@@ -72042,7 +72048,7 @@
   ],
   "mediawiki_id": "2533",
   "created": "2010-01-21 17:27:13",
-  "modified": "2018-07-13 13:28:48",
+  "modified": "2026-12-15 09:49:26",
   "corrections": []
  },
  {
@@ -75739,6 +75745,10 @@
    {
     "url": "https://www.poets.org/poetsorg/poet/denise-levertov",
     "text": "More from Poets.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Denise_Levertov",
+    "text": "Longish Wikipedia biography"
    }
   ],
   "wordpress_ids": [
@@ -75746,7 +75756,7 @@
   ],
   "mediawiki_id": "2698",
   "created": "2018-06-08 16:13:57",
-  "modified": "2018-07-20 17:40:55",
+  "modified": "2026-12-15 09:52:53",
   "corrections": []
  },
  {
@@ -78465,6 +78475,32 @@
   "mediawiki_id": "9ff3dfc9354ae984f6677eb05b66bc45",
   "created": "2018-03-27 00:02:40",
   "modified": "2018-03-27 00:02:40",
+  "corrections": []
+ },
+ {
+  "id": "lucio-fontana",
+  "name": "Lucio Fontana",
+  "given_name": "Lucio",
+  "family_name": "Fontana",
+  "sort_key": null,
+  "alt_name": null,
+  "status": "stub",
+  "dates_text": null,
+  "birth": null,
+  "death": null,
+  "professions": [],
+  "bio": null,
+  "knows": [
+   "christo"
+  ],
+  "disambiguation": [],
+  "sources": [],
+  "wordpress_ids": [
+   7631
+  ],
+  "mediawiki_id": null,
+  "created": "2026-12-15 09:46:12",
+  "modified": "2026-12-15 09:46:12",
   "corrections": []
  },
  {
@@ -91188,7 +91224,7 @@
   "given_name": "Pierre",
   "family_name": "Méchain",
   "sort_key": "Méchain, Pierre",
-  "alt_name": "Pierre-André Méchain",
+  "alt_name": null,
   "status": "stub",
   "dates_text": null,
   "birth": null,
@@ -91203,15 +91239,12 @@
   "disambiguation": [],
   "sources": [],
   "wordpress_ids": [
-   4933,
-   4879
+   4933
   ],
   "mediawiki_id": "d0ec42d1cef574183742a50f5dcd8334",
-  "created": "2018-03-27 00:06:32",
+  "created": "2018-03-27 00:07:19",
   "modified": "2018-03-27 00:07:19",
-  "corrections": [
-   "Merged with Pierre-André Méchain: Same person: Wikidata Q311022. In November Boscovich's link moved to Pierre Méchain in WordPress, leaving this record with no links"
-  ]
+  "corrections": []
  },
  {
   "id": "rene-menil",
@@ -96947,7 +96980,7 @@
   ],
   "mediawiki_id": "2333",
   "created": "2009-03-19 11:33:21",
-  "modified": "2018-12-19 19:23:51",
+  "modified": "2026-12-15 09:49:56",
   "corrections": []
  },
  {
@@ -97144,7 +97177,7 @@
   ],
   "mediawiki_id": "1794",
   "created": "2007-12-03 12:01:15",
-  "modified": "2018-07-19 14:18:59",
+  "modified": "2026-12-15 10:05:08",
   "corrections": []
  },
  {
@@ -99420,6 +99453,10 @@
     "text": "Concise summary from Factmonster"
    },
    {
+    "url": "https://en.wikipedia.org/wiki/Roland_Petit",
+    "text": "Little bit more from Wikipedia"
+   },
+   {
     "url": "https://www.theguardian.com/stage/2011/jul/11/roland-petit-obituary",
     "text": "The Guardian's obituary"
    }
@@ -99429,7 +99466,7 @@
   ],
   "mediawiki_id": "2032",
   "created": "2007-12-07 13:24:32",
-  "modified": "2018-12-14 20:09:22",
+  "modified": "2026-12-15 09:53:58",
   "corrections": []
  },
  {
@@ -112434,7 +112471,7 @@
   ],
   "mediawiki_id": "1716",
   "created": "2007-12-03 14:15:03",
-  "modified": "2018-07-23 17:47:57",
+  "modified": "2026-12-15 09:50:19",
   "corrections": []
  },
  {
@@ -123471,7 +123508,7 @@
     "text": "And another from the Authors' Calendar"
    },
    {
-    "url": "https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745",
+    "url": "https://www.hertford.ox.ac.uk/associate/jonathan-swift-1667-1745/",
     "text": "Good detail from Swift's alma mater"
    }
   ],
@@ -123480,7 +123517,7 @@
   ],
   "mediawiki_id": "1584",
   "created": "2007-12-04 01:11:00",
-  "modified": "2018-10-30 20:16:46",
+  "modified": "2026-12-15 10:06:13",
   "corrections": []
  },
  {

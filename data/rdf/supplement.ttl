@@ -5303,7 +5303,7 @@
     schema:deathPlace wd:Q3130 .
 
 <https://culturalcartography.net/names/paul-auster/#person> schema:deathDate "2024-04-30"^^xsd:date ;
-    schema:deathPlace wd:Q60 .
+    schema:deathPlace wd:Q18419 .
 
 <https://culturalcartography.net/names/paul-bert/#person> schema:birthDate "1833-10-17"^^xsd:date ;
     schema:birthPlace wd:Q167600 ;
@@ -6376,7 +6376,7 @@
     schema:deathPlace wd:Q2090461 .
 
 <https://culturalcartography.net/names/tom-stoppard/#person> schema:deathDate "2025-11-29"^^xsd:date ;
-    schema:deathPlace wd:Q23159 .
+    schema:deathPlace wd:Q644530 .
 
 <https://culturalcartography.net/names/tom-wesselmann/#person> schema:birthDate "1931-02-23"^^xsd:date ;
     schema:birthPlace wd:Q43196 ;
@@ -8637,10 +8637,6 @@ wd:Q23140 rdfs:label "Warwickshire"@en ;
     schema:latitude 5.233333e+01 ;
     schema:longitude -1.583333e+00 .
 
-wd:Q23159 rdfs:label "Dorset"@en ;
-    schema:latitude 5.083333e+01 ;
-    schema:longitude -2.333333e+00 .
-
 wd:Q231720 rdfs:label "Honfleur"@en ;
     schema:latitude 4.941889e+01 ;
     schema:longitude 2.330556e-01 .
@@ -10316,6 +10312,10 @@ wd:Q641607 rdfs:label "Le Vésinet"@en ;
 wd:Q64342 rdfs:label "Scharans"@en ;
     schema:latitude 4.6718e+01 ;
     schema:longitude 9.4589e+00 .
+
+wd:Q644530 rdfs:label "Blandford Forum"@en ;
+    schema:latitude 5.08615e+01 ;
+    schema:longitude -2.1627e+00 .
 
 wd:Q6454 rdfs:label "Calais"@en ;
     schema:latitude 5.09475e+01 ;
@@ -12041,8 +12041,7 @@ wd:Q162049 rdfs:label "Charlottenburg"@en ;
     schema:latitude 5.251667e+01 ;
     schema:longitude 1.33e+01 .
 
-wd:Q163948 rdfs:label "10th arrondissement of Paris"@en,
-        "10ᵗʰ arrondissement of Paris"@en ;
+wd:Q163948 rdfs:label "10th arrondissement of Paris"@en ;
     schema:latitude 4.887551e+01 ;
     schema:longitude 2.357853e+00 .
 

@@ -20,6 +20,7 @@ install. It isn't in git, because the dumps contain passwords and users' details
 |---|---|
 | `ng_culturalcartography_net.sql` | 19 October 2026, with phpMyAdmin, from MariaDB 10.3 |
 | `ng_culturalcartography_net-2026-12-15.sql` | 15 December 2026, from the nightly Borg backup, MariaDB 11.8 |
+| `ng_culturalcartography_net-2026-12-15-update.sql` | 15 December 2026, after the last corrections were made in WordPress |
 
 Use the latest. A newer one can be extracted from the server's Borg backup
 (`server-config/scripts/borgmatic/README.md`, "The dump file, without restoring it"), or made on
@@ -28,7 +29,7 @@ current server need MariaDB 11.8 to load: they start with a line older versions 
 
 ```bash
 docker run -d --rm --name wkw-db -e MARIADB_ALLOW_EMPTY_ROOT_PASSWORD=1 -e MARIADB_DATABASE=wkw \
-  -v "$PWD/_dump/ng_culturalcartography_net-2026-12-15.sql:/docker-entrypoint-initdb.d/wkw.sql:ro,Z" \
+  -v "$PWD/_dump/ng_culturalcartography_net-2026-12-15-update.sql:/docker-entrypoint-initdb.d/wkw.sql:ro,Z" \
   docker.io/library/mariadb:11.8.6
 # wait until this prints a number (about a minute), then run the export
 docker exec wkw-db mariadb -uroot wkw -e "select count(*) from wp_posts"
@@ -115,6 +116,21 @@ docker run -d --rm --name wkw-wp --network container:wkw-db \
   -v "/path/to/wp-rewrite.conf:/etc/apache2/conf-enabled/wp-rewrite.conf:ro,Z" \
   docker.io/library/wordpress:php8.3-apache apache2-foreground
 ```
+
+## Checking the source links
+
+```bash
+uv run --no-project --with requests python -I tools/check_links.py
+```
+
+This fetches every outside source link in `data/wkw.json` and writes `data/reports/links.md`, a
+summary by website, and `data/reports/links-broken.csv`, one row per broken or doubtful link with
+the person and the link text, for fixing in WordPress. It takes about 15 minutes, as it pauses
+between requests to the same website. Wikipedia links are checked through the Wikipedia API.
+
+Some big sites, Britannica, AllMusic and the Guardian among them, refuse scripted requests, so
+their links are listed as "check by hand" rather than broken. A link that still opens can also
+lead to a page that has been replaced, which the check can't see.
 
 ## 5. Suggest relationship types (dropped)
 

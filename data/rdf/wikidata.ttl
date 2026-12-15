@@ -106,7 +106,8 @@ wd:Q767745 rdfs:label "Augustin François Lemaître"@en ;
     wdt:P244 "n97861925" ;
     wdt:P245 "500042276" ;
     wdt:P268 "10701772d" ;
-    wdt:P569 "1797"^^xsd:gYear ;
+    wdt:P569 "1797-09-20"^^xsd:date,
+        "1797"^^xsd:gYear ;
     wdt:P570 "1870-02-25"^^xsd:date ;
     schema:description "French lithographer and illustrator (1797–1870)"@en .
 
@@ -4351,6 +4352,8 @@ wd:Q776490 rdfs:label "Blasius Hueber"@en ;
 
 <https://en.wikipedia.org/wiki/Lucinda_Childs> schema:about wd:Q438806 .
 
+<https://en.wikipedia.org/wiki/Lucio_Fontana> schema:about wd:Q312392 .
+
 <https://en.wikipedia.org/wiki/Ludwig_Berger_(composer)> schema:about wd:Q452414 .
 
 <https://en.wikipedia.org/wiki/Ludwig_Feuerbach> schema:about wd:Q76422 .
@@ -7304,6 +7307,9 @@ wd:Q1068404 rdfs:label "Memphis Slim"@en ;
 
 wd:Q1068947 rdfs:label "chief physician"@en .
 
+wd:Q1069745 rdfs:label "Saint-Égrève"@en ;
+    wdt:P625 "Point(5.683055555 45.231666666)"^^geo:wktLiteral .
+
 wd:Q107008 rdfs:label "Count Basie"@en ;
     wdt:P106 wd:Q135107015,
         wd:Q158852,
@@ -7545,6 +7551,9 @@ wd:Q1095462 rdfs:label "Clarence King"@en ;
 
 wd:Q109566736 rdfs:label "Kraljevec"@en ;
     wdt:P625 "Point(15.9660309 45.8341061)"^^geo:wktLiteral .
+
+wd:Q109573642 rdfs:label "Gironde"@en ;
+    wdt:P625 "Point(1.53757 44.5365)"^^geo:wktLiteral .
 
 wd:Q1095792 rdfs:label "Couterne"@en ;
     wdt:P625 "Point(-0.415555555 48.5125)"^^geo:wktLiteral .
@@ -8382,6 +8391,8 @@ wd:Q121060 rdfs:label "Matthew Gregory Lewis"@en ;
     wdt:P570 "1818-05-14"^^xsd:date ;
     schema:description "English novelist and dramatist (1775–1818)"@en .
 
+wd:Q121434835 rdfs:label "Oberzell"@en .
+
 wd:Q12152027 rdfs:label "Semyrotivschyna"@en .
 
 wd:Q12156499 rdfs:label "Central Bridge"@en ;
@@ -8482,6 +8493,9 @@ wd:Q1227273 rdfs:label "Henry Mayhew"@en ;
         "1812"^^xsd:gYear ;
     wdt:P570 "1887-07-25"^^xsd:date ;
     schema:description "British writer and activist (1812–1887)"@en .
+
+wd:Q1228829 rdfs:label "Portsea Island"@en ;
+    wdt:P625 "Point(-1.07 50.8025)"^^geo:wktLiteral .
 
 wd:Q122892 rdfs:label "Bromley"@en ;
     wdt:P625 "Point(0.018305555 51.406444444)"^^geo:wktLiteral .
@@ -8721,6 +8735,9 @@ wd:Q12377291 rdfs:label "censor"@en .
 
 wd:Q1239 rdfs:label "Indian Ocean"@en ;
     wdt:P625 "Point(80.0 -20.0)"^^geo:wktLiteral .
+
+wd:Q123947 rdfs:label "Highgate"@en ;
+    wdt:P625 "Point(-0.1448 51.5716)"^^geo:wktLiteral .
 
 wd:Q124010 rdfs:label "Soho"@en ;
     wdt:P625 "Point(-0.131 51.513)"^^geo:wktLiteral .
@@ -10765,9 +10782,6 @@ wd:Q141690271 rdfs:label "Italian–German translator"@en .
 
 wd:Q141691619 rdfs:label "German–Italian translator"@en .
 
-wd:Q1418789 rdfs:label "Fire Island"@en ;
-    wdt:P625 "Point(-73.14666667 40.6475)"^^geo:wktLiteral .
-
 wd:Q1419769 rdfs:label "military pharmacist"@en .
 
 wd:Q142 rdfs:label "France"@en ;
@@ -10867,6 +10881,9 @@ wd:Q144856 rdfs:label "Bonham"@en ;
 
 wd:Q144880 rdfs:label "Zakynthos"@en ;
     wdt:P625 "Point(20.75 37.8)"^^geo:wktLiteral .
+
+wd:Q145 rdfs:label "United Kingdom"@en ;
+    wdt:P625 "Point(-2.0 54.6)"^^geo:wktLiteral .
 
 wd:Q1451001 rdfs:label "Väfversunda"@en ;
     wdt:P625 "Point(14.71026389 58.34666944)"^^geo:wktLiteral .
@@ -11408,6 +11425,9 @@ wd:Q152384 rdfs:label "Joan Miró"@en ;
     wdt:P570 "1983-12-25"^^xsd:date ;
     schema:description "Spanish painter, sculptor, and ceramicist (1893–1983)"@en .
 
+wd:Q15238475 rdfs:label "Kilmodan"@en ;
+    wdt:P625 "Point(-5.17083333 56.05277778)"^^geo:wktLiteral .
+
 wd:Q152513 rdfs:label "Henry Wadsworth Longfellow"@en ;
     wdt:P106 wd:Q121594,
         wd:Q333634,
@@ -11569,6 +11589,9 @@ wd:Q153020 rdfs:label "José Ortega y Gasset"@en ;
     wdt:P569 "1883-05-09"^^xsd:date ;
     wdt:P570 "1955-10-18"^^xsd:date ;
     schema:description "Spanish liberal philosopher and essayist (1883–1955)"@en .
+
+wd:Q1530761 rdfs:label "Glen Ellyn"@en ;
+    wdt:P625 "Point(-88.063055555 41.871111111)"^^geo:wktLiteral .
 
 wd:Q153104 rdfs:label "Otto Dix"@en ;
     wdt:P106 wd:Q1028181,
@@ -12484,6 +12507,9 @@ wd:Q1563964 rdfs:label "Colin MacInnes"@en ;
     wdt:P570 "1976-04-22"^^xsd:date ;
     schema:description "British writer (1914–1976)"@en .
 
+wd:Q1564 rdfs:label "Borgfelde"@en ;
+    wdt:P625 "Point(10.034469444 53.55475)"^^geo:wktLiteral .
+
 wd:Q156426 rdfs:label "Alexej von Jawlensky"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q10732476,
@@ -12989,8 +13015,6 @@ wd:Q159273 rdfs:label "Arequipa"@en ;
 wd:Q1592949 rdfs:label "Lafayette Street"@en ;
     wdt:P625 "Point(-73.99715 40.722263888)"^^geo:wktLiteral .
 
-wd:Q15936497 rdfs:label "Africanist"@en .
-
 wd:Q15941468 rdfs:label "forensic scientist"@en .
 
 wd:Q159430 rdfs:label "Arthur Cayley"@en ;
@@ -13248,7 +13272,7 @@ wd:Q160172 rdfs:label "Ossip Zadkine"@en ;
 wd:Q160173 rdfs:label "Ruse"@en ;
     wdt:P625 "Point(25.953907 43.844532)"^^geo:wktLiteral .
 
-wd:Q160175 rdfs:label "Theresienstadt concentration camp"@en ;
+wd:Q160175 rdfs:label "Theresienstadt Ghetto and concentration camp"@en ;
     wdt:P625 "Point(14.149722 50.510278)"^^geo:wktLiteral .
 
 wd:Q160187 rdfs:label "Ole Rømer"@en ;
@@ -13413,7 +13437,7 @@ wd:Q160780 rdfs:label "Henri Michaux"@en ;
         wd:Q644687 ;
     wdt:P19 wd:Q134121 ;
     wdt:P20 wd:Q187153 ;
-    wdt:P213 "0000000368651304" ;
+    wdt:P213 "000000012280039X" ;
     wdt:P214 "54151507" ;
     wdt:P227 "118582089" ;
     wdt:P244 "n80044759" ;
@@ -14950,7 +14974,7 @@ wd:Q17455 rdfs:label "John von Neumann"@en ;
 wd:Q1747267 rdfs:label "Santiago de las Vegas"@en ;
     wdt:P625 "Point(-82.37805556 22.9775)"^^geo:wktLiteral .
 
-wd:Q17489339 rdfs:label "historian of Modern Age"@en .
+wd:Q17489339 rdfs:label "historian of the modern period"@en .
 
 wd:Q17504992 rdfs:label "social historian"@en .
 
@@ -15341,7 +15365,8 @@ wd:Q179025 rdfs:label "Jean Anouilh"@en ;
         wd:Q3455803,
         wd:Q36180 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Anouilh%201940%202b.jpg> ;
-    wdt:P19 wd:Q1479 ;
+    wdt:P19 wd:Q109573642,
+        wd:Q1479 ;
     wdt:P20 wd:Q807 ;
     wdt:P213 "000000012133354X" ;
     wdt:P214 "54143634" ;
@@ -15350,7 +15375,7 @@ wd:Q179025 rdfs:label "Jean Anouilh"@en ;
     wdt:P268 "118888981" ;
     wdt:P569 "1910-06-23"^^xsd:date ;
     wdt:P570 "1987-10-03"^^xsd:date ;
-    schema:description "French playwright (1910–1987)"@en .
+    schema:description "French playwright and screenwriter (1910–1987)"@en .
 
 wd:Q179224 rdfs:label "Dover"@en ;
     wdt:P625 "Point(1.312222222 51.1275)"^^geo:wktLiteral .
@@ -15618,7 +15643,7 @@ wd:Q181667 rdfs:label "Washington Irving"@en ;
         wd:Q82955,
         wd:Q864380 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Washington%20Irving%20attr.%20to%20Charles%20Robert%20Leslie.jpg> ;
-    wdt:P19 wd:Q60 ;
+    wdt:P19 wd:Q11299 ;
     wdt:P20 wd:Q847862 ;
     wdt:P213 "0000000400156574" ;
     wdt:P214 "295999941" ;
@@ -16099,10 +16124,8 @@ wd:Q184622 rdfs:label "Jean Genet"@en ;
         wd:Q662729,
         wd:Q7042855 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/JeanGenet-HansKoechler1983-cropped.jpg> ;
-    wdt:P19 wd:Q245546,
-        wd:Q90 ;
-    wdt:P20 wd:Q175129,
-        wd:Q90 ;
+    wdt:P19 wd:Q245546 ;
+    wdt:P20 wd:Q175129 ;
     wdt:P213 "0000000121463280" ;
     wdt:P214 "106050616" ;
     wdt:P227 "118538411" ;
@@ -16419,6 +16442,7 @@ wd:Q187850 rdfs:label "Mathew Benjamin Brady"@en ;
     wdt:P245 "500126201" ;
     wdt:P268 "14877608n" ;
     wdt:P569 "1822-05-18"^^xsd:date,
+        "1823-05-18"^^xsd:date,
         "1823"^^xsd:gYear ;
     wdt:P570 "1896-01-15"^^xsd:date ;
     schema:description "American photographer (c. 1823 – 1896)"@en .
@@ -16825,6 +16849,9 @@ wd:Q1911119 rdfs:label "Cincinnati"@en ;
 
 wd:Q191115 rdfs:label "Albano Laziale"@en ;
     wdt:P625 "Point(12.666666666 41.733333333)"^^geo:wktLiteral .
+
+wd:Q1911268 rdfs:label "West Malvern"@en ;
+    wdt:P625 "Point(-2.346069444 52.116311111)"^^geo:wktLiteral .
 
 wd:Q1911330 rdfs:label "Maurice Girodias"@en ;
     wdt:P106 wd:Q2516866 ;
@@ -17454,7 +17481,7 @@ wd:Q20018 rdfs:label "George Biddell Airy"@en ;
         "1801"^^xsd:gYear ;
     wdt:P570 "1892-01-02"^^xsd:date,
         "1892"^^xsd:gYear ;
-    schema:description "English mathematician and astronomer (*1801 – †1892)"@en .
+    schema:description "English mathematician and astronomer (1801-1892)"@en .
 
 wd:Q200202 rdfs:label "Saint-Léonard-de-Noblat"@en ;
     wdt:P625 "Point(1.490555555 45.8375)"^^geo:wktLiteral .
@@ -17598,7 +17625,7 @@ wd:Q201164 rdfs:label "William Sterndale Bennett"@en ;
     wdt:P1066 wd:Q1092737 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/William%20Sterndale%20Bennett%20-%20engraving%20after%20a%20portrait%20by%20John%20Everett%20Millais%2C%201873.JPG> ;
     wdt:P19 wd:Q42448 ;
-    wdt:P20 wd:Q23306 ;
+    wdt:P20 wd:Q84 ;
     wdt:P213 "0000000110247291" ;
     wdt:P214 "34720795" ;
     wdt:P227 "119404532" ;
@@ -18173,7 +18200,8 @@ wd:Q206384 rdfs:label "Joseph Addison"@en ;
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Addison%20by%20Sir%20Godfrey%20Kneller%2C%20Bt.jpg> ;
     wdt:P19 wd:Q2251926 ;
-    wdt:P20 wd:Q288781 ;
+    wdt:P20 wd:Q288781,
+        wd:Q84 ;
     wdt:P213 "0000000121193313" ;
     wdt:P214 "7413288" ;
     wdt:P227 "118500619" ;
@@ -18215,6 +18243,9 @@ wd:Q2065416 rdfs:label "St Pancras"@en ;
     wdt:P625 "Point(-0.1178 51.5262)"^^geo:wktLiteral .
 
 wd:Q2066131 rdfs:label "athlete"@en .
+
+wd:Q2067789 rdfs:label "San Ángel"@en ;
+    wdt:P625 "Point(-99.187 19.347)"^^geo:wktLiteral .
 
 wd:Q206939 rdfs:label "Elvis Costello"@en ;
     wdt:P106 wd:Q177220,
@@ -18272,6 +18303,7 @@ wd:Q207074 rdfs:label "Slatina"@en ;
 wd:Q207325 rdfs:label "Christian Goldbach"@en ;
     wdt:P106 wd:Q1622272,
         wd:Q170790,
+        wd:Q609016,
         wd:Q901,
         wd:Q978044 ;
     wdt:P19 wd:Q1829,
@@ -18334,7 +18366,7 @@ wd:Q2076898 rdfs:label "Peter Mark Roget"@en ;
         wd:Q39631 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Roget%20P%20M.jpg> ;
     wdt:P19 wd:Q84 ;
-    wdt:P20 wd:Q23135 ;
+    wdt:P20 wd:Q1911268 ;
     wdt:P213 "0000000108631905" ;
     wdt:P214 "2594700" ;
     wdt:P227 "117534404" ;
@@ -18490,7 +18522,7 @@ wd:Q208537 rdfs:label "Pau Casals"@en ;
         wd:Q462390 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Pablocasals%20%28cropped%203x4%29.jpg> ;
     wdt:P19 wd:Q929759 ;
-    wdt:P20 wd:Q41211 ;
+    wdt:P20 wd:Q3783649 ;
     wdt:P213 "0000000109127495" ;
     wdt:P214 "69115040" ;
     wdt:P227 "118519409" ;
@@ -18633,9 +18665,6 @@ wd:Q209834 rdfs:label "Pamiers"@en ;
 wd:Q209932 rdfs:label "Biała Podlaska"@en ;
     wdt:P625 "Point(23.133333333 52.033333333)"^^geo:wktLiteral .
 
-wd:Q21 rdfs:label "England"@en ;
-    wdt:P625 "Point(-1.0 53.0)"^^geo:wktLiteral .
-
 wd:Q210098 rdfs:label "Rapallo"@en ;
     wdt:P625 "Point(9.233333333 44.35)"^^geo:wktLiteral .
 
@@ -18699,7 +18728,7 @@ wd:Q210740 rdfs:label "Wilkie Collins"@en ;
         "1824"^^xsd:gYear ;
     wdt:P570 "1889-09-23"^^xsd:date,
         "1889"^^xsd:gYear ;
-    schema:description "British writer (1824-1889)"@en .
+    schema:description "British writer (1824–1889)"@en .
 
 wd:Q2108340 rdfs:label "Nice"@en ;
     wdt:P625 "Point(-122.848333333 39.123333333)"^^geo:wktLiteral .
@@ -18713,10 +18742,14 @@ wd:Q211423 rdfs:label "goldsmith"@en .
 
 wd:Q2114844 rdfs:label "taxidermist"@en .
 
+wd:Q211622 rdfs:label "Beaulieu-sur-Mer"@en ;
+    wdt:P625 "Point(7.331388888 43.706944444)"^^geo:wktLiteral .
+
 wd:Q211731 rdfs:label "Timothy Leary"@en ;
     wdt:P106 wd:Q212980,
         wd:Q33999,
-        wd:Q36180 ;
+        wd:Q36180,
+        wd:Q639669 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20Timothy%20Leary%20%281970%20AP%20Photo%29.jpg> ;
     wdt:P19 wd:Q49158 ;
     wdt:P20 wd:Q127856 ;
@@ -19168,7 +19201,8 @@ wd:Q213597 rdfs:label "Hans Richter"@en ;
         wd:Q644687 ;
     wdt:P1066 wd:Q219551 ;
     wdt:P19 wd:Q64 ;
-    wdt:P20 wd:Q69065 ;
+    wdt:P20 wd:Q11935,
+        wd:Q69065 ;
     wdt:P213 "0000000122771875" ;
     wdt:P214 "1146998283018941483" ;
     wdt:P227 "118600435" ;
@@ -19236,6 +19270,7 @@ wd:Q213703 rdfs:label "Hans Bellmer"@en ;
         wd:Q1281618,
         wd:Q15296811,
         wd:Q33231,
+        wd:Q483501,
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Ehrenfelsstr%208a%20%28Karl%29%20Hans%20Bellmer.jpg> ;
     wdt:P19 wd:Q588 ;
@@ -19254,6 +19289,7 @@ wd:Q213703 rdfs:label "Hans Bellmer"@en ;
 wd:Q213756 rdfs:label "Robert Fitzroy"@en ;
     wdt:P106 wd:Q10669499,
         wd:Q11900058,
+        wd:Q132050,
         wd:Q2310145,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Fitzroy.jpg> ;
@@ -19287,9 +19323,6 @@ wd:Q213793 rdfs:label "Phil Spector"@en ;
     wdt:P569 "1939-12-26"^^xsd:date ;
     wdt:P570 "2021-01-16"^^xsd:date ;
     schema:description "American record producer (1939–2021)"@en .
-
-wd:Q213883 rdfs:label "Villers-Cotterêts"@en ;
-    wdt:P625 "Point(3.090277777 49.253055555)"^^geo:wktLiteral .
 
 wd:Q214062 rdfs:label "Joseph Wright of Derby"@en ;
     wdt:P106 wd:Q1028181,
@@ -19401,7 +19434,7 @@ wd:Q214642 rdfs:label "Paul Auster"@en ;
         wd:Q8178443 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Auster%20BBF%202010%20Shankbone.jpg> ;
     wdt:P19 wd:Q25395 ;
-    wdt:P20 wd:Q60 ;
+    wdt:P20 wd:Q18419 ;
     wdt:P213 "0000000121476081" ;
     wdt:P214 "110344312" ;
     wdt:P227 "11910251X" ;
@@ -19557,8 +19590,12 @@ wd:Q215562 rdfs:label "Frederick Douglass"@en ;
 
 wd:Q215781 rdfs:label "Karl Philipp Moritz"@en ;
     wdt:P106 wd:Q11774202,
+        wd:Q13311320,
+        wd:Q1622272,
         wd:Q2516866,
-        wd:Q36180 ;
+        wd:Q33999,
+        wd:Q36180,
+        wd:Q37226 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Moritz1.jpg> ;
     wdt:P19 wd:Q4062 ;
     wdt:P20 wd:Q64 ;
@@ -19764,7 +19801,7 @@ wd:Q2165063 rdfs:label "Viking Eggeling"@en ;
     wdt:P569 "1880-10-21"^^xsd:date ;
     wdt:P570 "1925-05-09"^^xsd:date,
         "1925-05-19"^^xsd:date ;
-    schema:description "Swedish artist (1880-1925)"@en .
+    schema:description "Swedish artist and filmmaker (1880-1925)"@en .
 
 wd:Q2165516 rdfs:label "Ron Padgett"@en ;
     wdt:P106 wd:Q11774202,
@@ -19826,8 +19863,10 @@ wd:Q216838 rdfs:label "Robert Southey"@en ;
     wdt:P227 "118798146" ;
     wdt:P244 "n80004250" ;
     wdt:P268 "121100793" ;
-    wdt:P569 "1774-08-12"^^xsd:date ;
-    wdt:P570 "1843-03-21"^^xsd:date ;
+    wdt:P569 "1774-08-12"^^xsd:date,
+        "1774"^^xsd:gYear ;
+    wdt:P570 "1843-03-21"^^xsd:date,
+        "1843"^^xsd:gYear ;
     schema:description "English romantic poet (1774–1843)"@en .
 
 wd:Q216870 rdfs:label "Samuel Barber"@en ;
@@ -19860,6 +19899,8 @@ wd:Q217057 rdfs:label "Clonmel"@en ;
 
 wd:Q2170587 rdfs:label "Shanghai International Settlement"@en ;
     wdt:P625 "Point(121.47326 31.24201)"^^geo:wktLiteral .
+
+wd:Q21711493 rdfs:label "Christiania"@en .
 
 wd:Q217155 rdfs:label "Confolens"@en ;
     wdt:P625 "Point(0.672222222 46.013611111)"^^geo:wktLiteral .
@@ -19916,7 +19957,8 @@ wd:Q217619 rdfs:label "Anthony Burgess"@en ;
     wdt:P244 "n78095525" ;
     wdt:P268 "118945613" ;
     wdt:P569 "1917-02-25"^^xsd:date ;
-    wdt:P570 "1993-11-22"^^xsd:date ;
+    wdt:P570 "1993-11-11"^^xsd:date,
+        "1993-11-22"^^xsd:date ;
     schema:description "English writer and composer (1917–1993)"@en .
 
 wd:Q2176658 rdfs:label "Ruppersthal"@en ;
@@ -19978,7 +20020,8 @@ wd:Q218022 rdfs:label "Alain Resnais"@en ;
         wd:Q7042855 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Identite-AlainResnais-1959-Sacem.png> ;
     wdt:P19 wd:Q6593 ;
-    wdt:P20 wd:Q48958 ;
+    wdt:P20 wd:Q48958,
+        wd:Q90 ;
     wdt:P213 "000000012103892X" ;
     wdt:P214 "112694529" ;
     wdt:P227 "118788434" ;
@@ -20665,9 +20708,6 @@ wd:Q23103 rdfs:label "Shropshire"@en ;
 wd:Q23112 rdfs:label "Cambridgeshire"@en ;
     wdt:P625 "Point(0.0 52.35)"^^geo:wktLiteral .
 
-wd:Q23135 rdfs:label "Worcestershire"@en ;
-    wdt:P625 "Point(-2.166666666 52.2)"^^geo:wktLiteral .
-
 wd:Q231402 rdfs:label "Jacques Monod"@en ;
     wdt:P106 wd:Q15839206,
         wd:Q23833535,
@@ -20692,11 +20732,11 @@ wd:Q2314719 rdfs:label "army scout"@en .
 wd:Q23148 rdfs:label "Cornwall"@en ;
     wdt:P625 "Point(-4.9 50.3)"^^geo:wktLiteral .
 
+wd:Q23159 rdfs:label "Dorset"@en ;
+    wdt:P625 "Point(-2.333333333 50.833333333)"^^geo:wktLiteral .
+
 wd:Q2316315 rdfs:label "Ceneda"@en ;
     wdt:P625 "Point(12.293055555 45.976666666)"^^geo:wktLiteral .
-
-wd:Q23169 rdfs:label "Oxfordshire"@en ;
-    wdt:P625 "Point(-1.28 51.75)"^^geo:wktLiteral .
 
 wd:Q23183 rdfs:label "Wiltshire"@en ;
     wdt:P625 "Point(-1.9 51.3)"^^geo:wktLiteral .
@@ -20784,6 +20824,9 @@ wd:Q2325255 rdfs:label "chancery manager"@en .
 
 wd:Q2328356 rdfs:label "Clontarf"@en ;
     wdt:P625 "Point(-6.21 53.365)"^^geo:wktLiteral .
+
+wd:Q23306 rdfs:label "Greater London"@en ;
+    wdt:P625 "Point(-0.1 51.52)"^^geo:wktLiteral .
 
 wd:Q2330739 rdfs:label "Combe Florey"@en ;
     wdt:P625 "Point(-3.2075 51.0765)"^^geo:wktLiteral .
@@ -21560,8 +21603,8 @@ wd:Q2399732 rdfs:label "Ted Berrigan"@en ;
     wdt:P106 wd:Q49757 ;
     wdt:P19 wd:Q18383 ;
     wdt:P20 wd:Q60 ;
-    wdt:P213 "0000000368579947" ;
-    wdt:P214 "309809011" ;
+    wdt:P213 "000000011067463X" ;
+    wdt:P214 "64027570" ;
     wdt:P227 "119042193" ;
     wdt:P244 "n79054229" ;
     wdt:P268 "12060535q" ;
@@ -21574,6 +21617,8 @@ wd:Q2400426 rdfs:label "Glendora"@en ;
 
 wd:Q2401513 rdfs:label "Palo Cedro"@en ;
     wdt:P625 "Point(-122.23417 40.55083)"^^geo:wktLiteral .
+
+wd:Q24017732 rdfs:label "public health scientist"@en .
 
 wd:Q2402687 rdfs:label "Joseph Nollekens"@en ;
     wdt:P106 wd:Q1281618 ;
@@ -21989,9 +22034,6 @@ wd:Q250024 rdfs:label "Montlhéry"@en ;
 
 wd:Q2500638 rdfs:label "creator"@en .
 
-wd:Q2500974 rdfs:label "Richmond"@en ;
-    wdt:P625 "Point(-0.301 51.456)"^^geo:wktLiteral .
-
 wd:Q250106 rdfs:label "Samois-sur-Seine"@en ;
     wdt:P625 "Point(2.75 48.452222222)"^^geo:wktLiteral .
 
@@ -22172,7 +22214,8 @@ wd:Q251818 rdfs:label "Georges Auric"@en ;
     wdt:P244 "n81035840" ;
     wdt:P268 "124340101" ;
     wdt:P569 "1899-02-15"^^xsd:date ;
-    wdt:P570 "1983-07-23"^^xsd:date ;
+    wdt:P570 "1983-07-23"^^xsd:date,
+        "1983-07-24"^^xsd:date ;
     schema:description "French composer"@en .
 
 wd:Q2519303 rdfs:label "Edward S. Morse"@en ;
@@ -22383,6 +22426,9 @@ wd:Q2565620 rdfs:label "Weston"@en ;
 
 wd:Q2566598 rdfs:label "religious"@en .
 
+wd:Q2569297 rdfs:label "Shifnal"@en ;
+    wdt:P625 "Point(-2.373 52.665)"^^geo:wktLiteral .
+
 wd:Q2572080 rdfs:label "Wabasso"@en ;
     wdt:P625 "Point(-80.435 27.746666666)"^^geo:wktLiteral .
 
@@ -22514,7 +22560,8 @@ wd:Q25880 rdfs:label "Hannah More"@en ;
         wd:Q49757 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/HannahMore.jpg> ;
     wdt:P19 wd:Q5455126 ;
-    wdt:P20 wd:Q2376216 ;
+    wdt:P20 wd:Q23154,
+        wd:Q2376216 ;
     wdt:P213 "0000000108574648" ;
     wdt:P214 "51802053" ;
     wdt:P227 "119050064" ;
@@ -22771,6 +22818,8 @@ wd:Q26328 rdfs:label "Knightsbridge"@en ;
 
 wd:Q263569 rdfs:label "Joseph Anton Koch"@en ;
     wdt:P106 wd:Q1028181,
+        wd:Q15296811,
+        wd:Q16947657,
         wd:Q1925963,
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Preller%20-%20Joseph%20Anton%20Koch.jpg> ;
@@ -23085,7 +23134,8 @@ wd:Q2681546 rdfs:label "Gia Định"@en ;
     wdt:P625 "Point(106.6966172 10.8035404)"^^geo:wktLiteral .
 
 wd:Q268166 rdfs:label "Lorenzo Da Ponte"@en ;
-    wdt:P106 wd:Q214917,
+    wdt:P106 wd:Q1622272,
+        wd:Q214917,
         wd:Q333634,
         wd:Q36180,
         wd:Q36834,
@@ -23676,6 +23726,9 @@ wd:Q273076 rdfs:label "Wynton Marsalis"@en ;
     wdt:P569 "1961-10-18"^^xsd:date ;
     schema:description "American jazz musician and educator"@en .
 
+wd:Q2736102 rdfs:label "Kirkbymoorside"@en ;
+    wdt:P625 "Point(-0.93 54.269)"^^geo:wktLiteral .
+
 wd:Q2736112 rdfs:label "Eastwood"@en ;
     wdt:P625 "Point(-1.306 53.0175)"^^geo:wktLiteral .
 
@@ -23687,7 +23740,8 @@ wd:Q2737410 rdfs:label "Hablot Knight Browne"@en ;
         wd:Q3658608,
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Hablot-browne.jpg> ;
-    wdt:P19 wd:Q148349 ;
+    wdt:P19 wd:Q148349,
+        wd:Q84 ;
     wdt:P20 wd:Q131491 ;
     wdt:P213 "0000000081327611" ;
     wdt:P214 "54219103" ;
@@ -23695,7 +23749,8 @@ wd:Q2737410 rdfs:label "Hablot Knight Browne"@en ;
     wdt:P244 "n50042827" ;
     wdt:P245 "500018295" ;
     wdt:P268 "12285027p" ;
-    wdt:P569 "1815-07-12"^^xsd:date,
+    wdt:P569 "1815-06-15"^^xsd:date,
+        "1815-07-12"^^xsd:date,
         "1815-07-15"^^xsd:date ;
     wdt:P570 "1882-07-08"^^xsd:date ;
     schema:description "British artist (1815-1882)"@en .
@@ -24713,7 +24768,7 @@ wd:Q294773 rdfs:label "Tom Stoppard"@en ;
         wd:Q69423232 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Stoppard.jpg> ;
     wdt:P19 wd:Q171018 ;
-    wdt:P20 wd:Q23159 ;
+    wdt:P20 wd:Q644530 ;
     wdt:P213 "0000000109293653" ;
     wdt:P214 "101362857" ;
     wdt:P227 "118618695" ;
@@ -25003,7 +25058,7 @@ wd:Q297758 rdfs:label "Nathalie Sarraute"@en ;
         wd:Q40348,
         wd:Q4263842,
         wd:Q6625963 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Nathalie%20Sarraute%20-%20portrait%20de%20Fernand%20Michaud%20-%20btv1b103295272.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Nathalie%20Sarraute%20in%20a%20park%2C%201983%20%28cropped%29.jpg> ;
     wdt:P19 wd:Q2630 ;
     wdt:P20 wd:Q194420 ;
     wdt:P213 "0000000121452725" ;
@@ -25022,7 +25077,7 @@ wd:Q2978887 rdfs:label "Clement Clarke Moore"@en ;
         wd:Q49757,
         wd:Q662729 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/The%20Author%20of%20%27A%20Visit%20from%20St.%20Nicholas%27%20-%20Clement%20C.%20Moore.png> ;
-    wdt:P19 wd:Q60 ;
+    wdt:P19 wd:Q11299 ;
     wdt:P20 wd:Q54264 ;
     wdt:P213 "0000000120206856" ;
     wdt:P214 "9864972" ;
@@ -25143,7 +25198,8 @@ wd:Q298703 rdfs:label "E. E. Cummings"@en ;
         wd:Q6625963 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/E.%20E.%20Cummings%20NYWTS.jpg> ;
     wdt:P19 wd:Q49111 ;
-    wdt:P20 wd:Q6297123 ;
+    wdt:P20 wd:Q6297123,
+        wd:Q774849 ;
     wdt:P213 "0000000110384245" ;
     wdt:P214 "12306931" ;
     wdt:P227 "119008378" ;
@@ -25320,6 +25376,8 @@ wd:Q3003231 rdfs:label "Croisset"@en ;
 wd:Q3005257 rdfs:label "Melton"@en ;
     wdt:P625 "Point(1.331663888 52.105752777)"^^geo:wktLiteral .
 
+wd:Q30083730 rdfs:label "social politician"@en .
+
 wd:Q30159190 rdfs:label "Malaya Morskaya Street, 13"@en ;
     wdt:P625 "Point(30.312577385 59.935735641)"^^geo:wktLiteral .
 
@@ -25440,6 +25498,7 @@ wd:Q3043678 rdfs:label "Pierre Étienne Louis Dumont"@en ;
     wdt:P106 wd:Q152002,
         wd:Q333634,
         wd:Q36180,
+        wd:Q4964182,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne%20Dumont%20%28juriste%29.jpg> ;
     wdt:P19 wd:Q71 ;
@@ -25603,9 +25662,6 @@ wd:Q3077838 rdfs:label "Lorine Niedecker"@en ;
 
 wd:Q3083223 rdfs:label "Français libre"@en .
 
-wd:Q3087814 rdfs:label "Sag Harbor"@en ;
-    wdt:P625 "Point(-72.2922 40.9967)"^^geo:wktLiteral .
-
 wd:Q3088895 rdfs:label "Joachim Bouvet"@en ;
     wdt:P106 wd:Q170790,
         wd:Q1734662,
@@ -25620,6 +25676,9 @@ wd:Q3088895 rdfs:label "Joachim Bouvet"@en ;
     wdt:P569 "1656-07-18"^^xsd:date ;
     wdt:P570 "1732-07-28"^^xsd:date ;
     schema:description "French Jesuit active in China"@en .
+
+wd:Q30893742 rdfs:label "Meiselding"@en ;
+    wdt:P625 "Point(14.45 46.86666667)"^^geo:wktLiteral .
 
 wd:Q3097 rdfs:label "Remscheid"@en ;
     wdt:P625 "Point(7.1943544 51.1798706)"^^geo:wktLiteral .
@@ -26200,7 +26259,8 @@ wd:Q312096 rdfs:label "Thomas Lawrence"@en ;
     wdt:P244 "n81008170" ;
     wdt:P245 "500022619" ;
     wdt:P268 "121571118" ;
-    wdt:P569 "1769-04-13"^^xsd:date,
+    wdt:P569 "1769-04-03"^^xsd:date,
+        "1769-04-13"^^xsd:date,
         "1769-05-04"^^xsd:date ;
     wdt:P570 "1830-01-07"^^xsd:date ;
     wdt:P737 wd:Q194402 ;
@@ -26258,6 +26318,31 @@ wd:Q312389 rdfs:label "William Buckland"@en ;
         "1856-08-24"^^xsd:date ;
     schema:description "English clergyman, geologist and palaeontologist (1784-1856)"@en .
 
+wd:Q312392 rdfs:label "Lucio Fontana"@en ;
+    wdt:P106 wd:Q1028181,
+        wd:Q10373653,
+        wd:Q1281618,
+        wd:Q15296811,
+        wd:Q2079935,
+        wd:Q2519376,
+        wd:Q3391743,
+        wd:Q5322166,
+        wd:Q7541856 ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Lucio%20Fontana%20by%20Lothar%20Wolleh.jpg> ;
+    wdt:P19 wd:Q52535 ;
+    wdt:P20 wd:Q40857,
+        wd:Q6285 ;
+    wdt:P213 "0000000081083637" ;
+    wdt:P214 "29590895" ;
+    wdt:P227 "11869216X" ;
+    wdt:P244 "n50023910" ;
+    wdt:P245 "500031629" ;
+    wdt:P268 "12255231v" ;
+    wdt:P569 "1899-02-19"^^xsd:date ;
+    wdt:P570 "1968-09-07"^^xsd:date,
+        "1968"^^xsd:gYear ;
+    schema:description "Italian-Argentine sculptor, painter and theorist, Manifiesto blanco, Spatialism (1899-1968)"@en .
+
 wd:Q312467 rdfs:label "Viktor Shklovsky"@en ;
     wdt:P106 wd:Q11774156,
         wd:Q11774202,
@@ -26311,7 +26396,7 @@ wd:Q312628 rdfs:label "Carlo Levi"@en ;
         wd:Q39631,
         wd:Q551835,
         wd:Q82955 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Monti%20-%20Servizio%20fotografico%20%28Italia%2C%201955%29%20-%20BEIC%206341423.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/FM-2019-1-6-4-45--Niggl-Radloff-B-Carlo-Levi-ONLINE.jpg> ;
     wdt:P19 wd:Q495 ;
     wdt:P20 wd:Q220 ;
     wdt:P213 "0000000121400351" ;
@@ -26361,12 +26446,15 @@ wd:Q312635 rdfs:label "Robert Adam"@en ;
     wdt:P244 "n50035115" ;
     wdt:P245 "500008907" ;
     wdt:P268 "12157117b" ;
-    wdt:P569 "1728-07-03"^^xsd:date ;
+    wdt:P569 "1728-07-03"^^xsd:date,
+        "1728-08-03"^^xsd:date ;
     wdt:P570 "1792-03-03"^^xsd:date ;
     schema:description "British neoclassical architect (1728–1792)"@en .
 
 wd:Q312678 rdfs:label "Philip Miller"@en ;
-    wdt:P106 wd:Q15980158,
+    wdt:P106 wd:Q115793211,
+        wd:Q15980158,
+        wd:Q175151,
         wd:Q2374149,
         wd:Q3140857,
         wd:Q758780,
@@ -26593,7 +26681,8 @@ wd:Q313181 rdfs:label "Carl Gotthard Langhans"@en ;
     wdt:P244 "nr91024187" ;
     wdt:P245 "500001339" ;
     wdt:P268 "16110082j" ;
-    wdt:P569 "1732-12-15"^^xsd:date ;
+    wdt:P569 "1732-12-15"^^xsd:date,
+        "1733"^^xsd:gYear ;
     wdt:P570 "1808-10-01"^^xsd:date ;
     schema:description "Prussian builder and architect (1732-1808)"@en .
 
@@ -27422,14 +27511,16 @@ wd:Q315744 rdfs:label "Pierre Schaeffer"@en ;
     schema:description "French composer and musicologist (1910-1995)"@en .
 
 wd:Q3157595 rdfs:label "Jacob Tonson"@en ;
-    wdt:P106 wd:Q2516866 ;
+    wdt:P106 wd:Q2516866,
+        wd:Q998550 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Tonson.jpg> ;
     wdt:P213 "0000000043979117" ;
     wdt:P214 "330654" ;
     wdt:P227 "136339115" ;
     wdt:P244 "n50013721" ;
     wdt:P268 "155956295" ;
-    wdt:P569 "1655"^^xsd:gYear,
+    wdt:P569 "1655-11-12"^^xsd:date,
+        "1655"^^xsd:gYear,
         "1656"^^xsd:gYear ;
     wdt:P570 "1736-04-02"^^xsd:date ;
     schema:description "English bookseller (1655/6–1736)"@en .
@@ -27486,7 +27577,8 @@ wd:Q316016 rdfs:label "John Singleton Copley"@en ;
     wdt:P244 "n50017577" ;
     wdt:P245 "500009177" ;
     wdt:P268 "12406911q" ;
-    wdt:P569 "1738-07-03"^^xsd:date ;
+    wdt:P569 "1737-07-03"^^xsd:date,
+        "1738-07-03"^^xsd:date ;
     wdt:P570 "1815-09-09"^^xsd:date ;
     schema:description "American painter (1738-1815)"@en .
 
@@ -28180,9 +28272,6 @@ wd:Q320556 rdfs:label "John Guare"@en ;
     wdt:P569 "1938-02-05"^^xsd:date ;
     schema:description "American playwright and screenwriter (born 1938)"@en .
 
-wd:Q32066 rdfs:label "Zell am Main"@en ;
-    wdt:P625 "Point(9.866666666 49.816666666)"^^geo:wktLiteral .
-
 wd:Q320821 rdfs:label "Jack Tworkov"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q11569986,
@@ -28508,6 +28597,7 @@ wd:Q326226 rdfs:label "Wolf Vostell"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q10774753,
         wd:Q11569986,
+        wd:Q11613590,
         wd:Q1281618,
         wd:Q1414443,
         wd:Q18074503,
@@ -29085,7 +29175,8 @@ wd:Q334958 rdfs:label "Pierre Louÿs"@en ;
     wdt:P245 "500080166" ;
     wdt:P268 "11913504j" ;
     wdt:P569 "1870-12-10"^^xsd:date ;
-    wdt:P570 "1925-06-04"^^xsd:date ;
+    wdt:P570 "1925-06-04"^^xsd:date,
+        "1925-06-06"^^xsd:date ;
     schema:description "French writer and poet (1870–1925)"@en .
 
 wd:Q3349700 rdfs:label "Officer of the French Navy"@en .
@@ -29263,6 +29354,7 @@ wd:Q336010 rdfs:label "Charles Nodier"@en ;
         wd:Q13418253,
         wd:Q14972848,
         wd:Q182436,
+        wd:Q18805,
         wd:Q1930187,
         wd:Q3055126,
         wd:Q333634,
@@ -29286,8 +29378,6 @@ wd:Q336010 rdfs:label "Charles Nodier"@en ;
 
 wd:Q3361839 rdfs:label "Rolighed"@en ;
     wdt:P625 "Point(12.5845 55.7039)"^^geo:wktLiteral .
-
-wd:Q336221 rdfs:label "jeweler"@en .
 
 wd:Q3363630 rdfs:label "parapsychologist"@en .
 
@@ -29437,10 +29527,10 @@ wd:Q3371910 rdfs:label "Paul Niger"@en ;
     wdt:P19 wd:Q167024 ;
     wdt:P20 wd:Q996301 ;
     wdt:P213 "0000000000646507" ;
-    wdt:P214 "310635104" ;
+    wdt:P214 "76362378" ;
     wdt:P227 "1022981536" ;
     wdt:P244 "no2013064898" ;
-    wdt:P268 "16689309s" ;
+    wdt:P268 "121915003" ;
     wdt:P569 "1915-12-21"^^xsd:date,
         "1915"^^xsd:gYear ;
     wdt:P570 "1962-06-22"^^xsd:date,
@@ -29490,6 +29580,9 @@ wd:Q3386443 rdfs:label "Pierre Nicolas d'Incarville"@en ;
 
 wd:Q339182 rdfs:label "Saint-Julien"@en ;
     wdt:P625 "Point(4.652222222 46.026111111)"^^geo:wktLiteral .
+
+wd:Q33935 rdfs:label "Tel Aviv"@en ;
+    wdt:P625 "Point(34.78 32.08)"^^geo:wktLiteral .
 
 wd:Q3396445 rdfs:label "Alloway"@en ;
     wdt:P625 "Point(-4.633468 55.432691)"^^geo:wktLiteral .
@@ -29675,7 +29768,8 @@ wd:Q344661 rdfs:label "Alcide d'Orbigny"@en ;
         wd:Q98544732 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Alcide%20Dessalines%20d%27Orbigny%201802.jpg> ;
     wdt:P19 wd:Q631274 ;
-    wdt:P20 wd:Q253939 ;
+    wdt:P20 wd:Q253939,
+        wd:Q47045 ;
     wdt:P213 "0000000121442332" ;
     wdt:P214 "95291019" ;
     wdt:P227 "117139653" ;
@@ -29752,6 +29846,9 @@ wd:Q345379 rdfs:label "Julian Schnabel"@en ;
     wdt:P268 "12151051s" ;
     wdt:P569 "1951-10-26"^^xsd:date ;
     schema:description "American painter and filmmaker (born 1951)"@en .
+
+wd:Q3454164 rdfs:label "Black Bourton"@en ;
+    wdt:P625 "Point(-1.59 51.733)"^^geo:wktLiteral .
 
 wd:Q345455 rdfs:label "Charles François de Cisternay du Fay"@en ;
     wdt:P106 wd:Q169470,
@@ -29894,7 +29991,8 @@ wd:Q347139 rdfs:label "Jean-Baptiste Greuze"@en ;
     wdt:P245 "500000119" ;
     wdt:P268 "12004217p" ;
     wdt:P569 "1725-08-21"^^xsd:date ;
-    wdt:P570 "1805-03-21"^^xsd:date ;
+    wdt:P570 "1805-03-04"^^xsd:date,
+        "1805-03-21"^^xsd:date ;
     schema:description "French painter (1725 – 1805)"@en .
 
 wd:Q3472519 rdfs:label "Sant'Andrea di Barbarana"@en ;
@@ -29902,6 +30000,9 @@ wd:Q3472519 rdfs:label "Sant'Andrea di Barbarana"@en ;
 
 wd:Q3475749 rdfs:label "Stratton"@en ;
     wdt:P625 "Point(-72.9329852 43.0632608)"^^geo:wktLiteral .
+
+wd:Q3475958 rdfs:label "Addison"@en ;
+    wdt:P625 "Point(-67.744166666 44.618333333)"^^geo:wktLiteral .
 
 wd:Q3476563 rdfs:label "Pescadero"@en ;
     wdt:P625 "Point(-122.381388888 37.255)"^^geo:wktLiteral .
@@ -30104,7 +30205,8 @@ wd:Q349865 rdfs:label "William Maclure"@en ;
         wd:Q520549 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/WilliamMaclure.jpg> ;
     wdt:P19 wd:Q654216 ;
-    wdt:P20 wd:Q96 ;
+    wdt:P20 wd:Q2067789,
+        wd:Q96 ;
     wdt:P213 "0000000081247611" ;
     wdt:P214 "719145858098623021903" ;
     wdt:P227 "119237229" ;
@@ -30489,7 +30591,8 @@ wd:Q354804 rdfs:label "Brassaï"@en ;
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Brassai-1681052842.JPG> ;
     wdt:P19 wd:Q82174 ;
-    wdt:P20 wd:Q33959 ;
+    wdt:P20 wd:Q211622,
+        wd:Q33959 ;
     wdt:P213 "000000012146868X" ;
     wdt:P214 "108228627" ;
     wdt:P227 "118839233" ;
@@ -30718,7 +30821,8 @@ wd:Q359383 rdfs:label "Léonide Massine"@en ;
     wdt:P244 "n81033504" ;
     wdt:P245 "500490772" ;
     wdt:P268 "128803020" ;
-    wdt:P569 "1896-08-09"^^xsd:date,
+    wdt:P569 "1896-07-28"^^xsd:date,
+        "1896-08-09"^^xsd:date,
         "1895"^^xsd:gYear ;
     wdt:P570 "1979-03-15"^^xsd:date ;
     schema:description "ballet dancer (1896–1979)"@en .
@@ -30794,7 +30898,8 @@ wd:Q361026 rdfs:label "William Beckford"@en ;
         wd:Q6625963,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/William%20%28Thomas%29%20Beckford.jpg> ;
-    wdt:P19 wd:Q23183 ;
+    wdt:P19 wd:Q23183,
+        wd:Q84 ;
     wdt:P20 wd:Q22889 ;
     wdt:P213 "0000000122758777" ;
     wdt:P214 "4926466" ;
@@ -30802,7 +30907,8 @@ wd:Q361026 rdfs:label "William Beckford"@en ;
     wdt:P244 "n78095665" ;
     wdt:P245 "500062078" ;
     wdt:P268 "11890896m" ;
-    wdt:P569 "1760-10-01"^^xsd:date,
+    wdt:P569 "1760-09-29"^^xsd:date,
+        "1760-10-01"^^xsd:date,
         "1760"^^xsd:gYear ;
     wdt:P570 "1844-05-02"^^xsd:date,
         "1844"^^xsd:gYear ;
@@ -31238,7 +31344,8 @@ wd:Q366217 rdfs:label "Marcel Janco"@en ;
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Janco.jpg> ;
     wdt:P19 wd:Q19660 ;
-    wdt:P20 wd:Q991378 ;
+    wdt:P20 wd:Q33935,
+        wd:Q991378 ;
     wdt:P213 "0000000078359946" ;
     wdt:P214 "29501079" ;
     wdt:P227 "118711695" ;
@@ -31281,7 +31388,7 @@ wd:Q366805 rdfs:label "William Congreve"@en ;
         wd:Q81096,
         wd:Q8178443 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/William%20Congreve%20by%20Sir%20Godfrey%20Kneller%2C%20Bt.jpg> ;
-    wdt:P19 wd:Q39121 ;
+    wdt:P19 wd:Q4860222 ;
     wdt:P20 wd:Q84 ;
     wdt:P213 "000000010879363X" ;
     wdt:P214 "24616924" ;
@@ -31585,6 +31692,9 @@ wd:Q371918 rdfs:label "Eugenio Beltrami"@en ;
     wdt:P570 "1900-02-18"^^xsd:date ;
     schema:description "Italian mathematician (1835–1900)"@en .
 
+wd:Q373077 rdfs:label "Gräfenhainichen"@en ;
+    wdt:P625 "Point(12.455555555 51.729166666)"^^geo:wktLiteral .
+
 wd:Q373097 rdfs:label "John Michell"@en ;
     wdt:P106 wd:Q11063,
         wd:Q1622272,
@@ -31833,6 +31943,9 @@ wd:Q378157 rdfs:label "Edwin Lutyens"@en ;
     wdt:P570 "1944-01-01"^^xsd:date ;
     schema:description "British architect (1869–1944)"@en .
 
+wd:Q3783649 rdfs:label "Hato Rey"@en ;
+    wdt:P625 "Point(-66.0831 18.4239)"^^geo:wktLiteral .
+
 wd:Q379121 rdfs:label "Bad König"@en ;
     wdt:P625 "Point(9.007083333 49.74125)"^^geo:wktLiteral .
 
@@ -32009,7 +32122,8 @@ wd:Q379931 rdfs:label "Pierre Reverdy"@en ;
     wdt:P244 "n50045221" ;
     wdt:P245 "500324784" ;
     wdt:P268 "11921653r" ;
-    wdt:P569 "1889-09-13"^^xsd:date ;
+    wdt:P569 "1889-09-13"^^xsd:date,
+        "1889-10-13"^^xsd:date ;
     wdt:P570 "1960-06-17"^^xsd:date,
         "1960-06-21"^^xsd:date ;
     schema:description "French poet (1889-1960)"@en .
@@ -32062,6 +32176,7 @@ wd:Q380426 rdfs:label "Jacques Lipchitz"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q1281618,
         wd:Q15296811,
+        wd:Q2519376,
         wd:Q3391743,
         wd:Q483501,
         wd:Q644687 ;
@@ -32100,7 +32215,7 @@ wd:Q380494 rdfs:label "Charles Demuth"@en ;
 wd:Q380509 rdfs:label "Thomas Chatterton"@en ;
     wdt:P106 wd:Q36180,
         wd:Q49757 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Chatterton.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Engraving%20Chatterton.jpg> ;
     wdt:P19 wd:Q26498088 ;
     wdt:P20 wd:Q84,
         wd:Q930973 ;
@@ -32222,6 +32337,7 @@ wd:Q381353 rdfs:label "woman of letters"@en .
 
 wd:Q381728 rdfs:label "George Stubbs"@en ;
     wdt:P106 wd:Q1028181,
+        wd:Q10872101,
         wd:Q11569986,
         wd:Q15296811,
         wd:Q15980158 ;
@@ -32336,6 +32452,9 @@ wd:Q382329 rdfs:label "Jacques-Henri Lartigue"@en ;
 
 wd:Q382481 rdfs:label "Büdingen"@en ;
     wdt:P625 "Point(9.1125 50.290833333)"^^geo:wktLiteral .
+
+wd:Q382541 rdfs:label "Doubs"@en ;
+    wdt:P625 "Point(6.35 46.926666666)"^^geo:wktLiteral .
 
 wd:Q382820 rdfs:label "Broglie"@en ;
     wdt:P625 "Point(0.529444444 49.008611111)"^^geo:wktLiteral .
@@ -32478,6 +32597,9 @@ wd:Q389851 rdfs:label "Péter Eötvös"@en ;
     wdt:P569 "1944-01-02"^^xsd:date ;
     wdt:P570 "2024-03-24"^^xsd:date ;
     schema:description "Hungarian composer and conductor (1944–2024)"@en .
+
+wd:Q390583 rdfs:label "Surrey"@en ;
+    wdt:P625 "Point(-122.85 49.1833)"^^geo:wktLiteral .
 
 wd:Q39069833 rdfs:label "harpsichord maker"@en .
 
@@ -32684,7 +32806,8 @@ wd:Q40116 rdfs:label "Nadar"@en ;
     wdt:P244 "n50014563" ;
     wdt:P245 "500005199" ;
     wdt:P268 "119173388" ;
-    wdt:P569 "1820-04-06"^^xsd:date ;
+    wdt:P569 "1820-04-05"^^xsd:date,
+        "1820-04-06"^^xsd:date ;
     wdt:P570 "1910-03-20"^^xsd:date,
         "1910-03-21"^^xsd:date ;
     schema:description "French photographer and balloonist (1820–1910)"@en .
@@ -32801,6 +32924,9 @@ wd:Q40753 rdfs:label "Bosnasco"@en ;
 wd:Q40844 rdfs:label "Breda"@en ;
     wdt:P625 "Point(4.775833333 51.588888888)"^^geo:wktLiteral .
 
+wd:Q40857 rdfs:label "Comabbio"@en ;
+    wdt:P625 "Point(8.683333333 45.766666666)"^^geo:wktLiteral .
+
 wd:Q409 rdfs:label "Bob Marley"@en ;
     wdt:P106 wd:Q177220,
         wd:Q36834,
@@ -32905,9 +33031,6 @@ wd:Q4113359 rdfs:label "Vladperpunkt"@en .
 wd:Q41183 rdfs:label "Aleppo"@en ;
     wdt:P625 "Point(37.16 36.2)"^^geo:wktLiteral .
 
-wd:Q41211 rdfs:label "San Juan"@en ;
-    wdt:P625 "Point(-66.116666666 18.465277777)"^^geo:wktLiteral .
-
 wd:Q4122 rdfs:label "Wolfenbüttel"@en ;
     wdt:P625 "Point(10.536944444 52.162222222)"^^geo:wktLiteral .
 
@@ -33009,7 +33132,8 @@ wd:Q41402 rdfs:label "Gilbert Stuart"@en ;
         wd:Q483501,
         wd:Q765778 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Gilbert%20Stuart%20Selfportrait.jpg> ;
-    wdt:P19 wd:Q2000741 ;
+    wdt:P19 wd:Q2000741,
+        wd:Q7427482 ;
     wdt:P20 wd:Q100 ;
     wdt:P213 "0000000066349660" ;
     wdt:P214 "61689381" ;
@@ -33203,6 +33327,8 @@ wd:Q42651 rdfs:label "Wuxi"@en ;
 wd:Q42716 rdfs:label "Saint-Étienne"@en ;
     wdt:P625 "Point(4.389722222 45.433888888)"^^geo:wktLiteral .
 
+wd:Q42717090 rdfs:label "Member of the Government Council"@en .
+
 wd:Q42747 rdfs:label "Heinrich Böll"@en ;
     wdt:P106 wd:Q115784320,
         wd:Q15949613,
@@ -33251,8 +33377,6 @@ wd:Q4278606 rdfs:label "Malye Derbety"@en ;
 wd:Q4281399 rdfs:label "Mariinsky Hospital for the Poor"@en ;
     wdt:P625 "Point(37.611944444 55.783611111)"^^geo:wktLiteral .
 
-wd:Q42855995 rdfs:label "factory owner"@en .
-
 wd:Q42857 rdfs:label "prophet"@en .
 
 wd:Q42936 rdfs:label "Soncino"@en ;
@@ -33292,7 +33416,8 @@ wd:Q430765 rdfs:label "Roger Caillois"@en ;
         wd:Q49757 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/UNESCO%20History%2C%20Roger%20Caillois%20-%20UNESCO%20-%20PHOTO0000002654%200001%20%28cropped%29.tiff> ;
     wdt:P19 wd:Q41876 ;
-    wdt:P20 wd:Q135104 ;
+    wdt:P20 wd:Q135104,
+        wd:Q90 ;
     wdt:P213 "0000000121030717" ;
     wdt:P214 "92201126" ;
     wdt:P227 "118675281" ;
@@ -33409,7 +33534,8 @@ wd:Q433128 rdfs:label "Edward S. Curtis"@en ;
         wd:Q4773904 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Self%20portrait%20of%20Edward%20Sheriff%20Curtis.jpg> ;
     wdt:P19 wd:Q1570484 ;
-    wdt:P20 wd:Q838791 ;
+    wdt:P20 wd:Q65,
+        wd:Q838791 ;
     wdt:P213 "000000012277999X" ;
     wdt:P214 "31995046" ;
     wdt:P227 "11852304X" ;
@@ -34535,8 +34661,7 @@ wd:Q450998 rdfs:label "August Leopold Crelle"@en ;
     wdt:P227 "116725370" ;
     wdt:P244 "n86860362" ;
     wdt:P268 "10565894v" ;
-    wdt:P569 "1780-03-11"^^xsd:date,
-        "1780-03-17"^^xsd:date ;
+    wdt:P569 "1780-03-11"^^xsd:date ;
     wdt:P570 "1855-10-06"^^xsd:date ;
     schema:description "German mathematician, architect and engineer (1780-1855)"@en .
 
@@ -34586,6 +34711,7 @@ wd:Q45205 rdfs:label "Raoul Dufy"@en ;
         wd:Q1925963,
         wd:Q20857490,
         wd:Q47005195,
+        wd:Q483501,
         wd:Q644687,
         wd:Q674426,
         wd:Q7541856 ;
@@ -34669,7 +34795,8 @@ wd:Q453 rdfs:label "Borken"@en ;
     wdt:P625 "Point(6.858333333 51.843888888)"^^geo:wktLiteral .
 
 wd:Q453272 rdfs:label "Joseph Martin Kraus"@en ;
-    wdt:P106 wd:Q1209498,
+    wdt:P106 wd:Q1002228,
+        wd:Q1209498,
         wd:Q1350157,
         wd:Q158852,
         wd:Q1622272,
@@ -34683,7 +34810,8 @@ wd:Q453272 rdfs:label "Joseph Martin Kraus"@en ;
     wdt:P227 "11856627X" ;
     wdt:P244 "n82223266" ;
     wdt:P268 "138961503" ;
-    wdt:P569 "1756-06-20"^^xsd:date ;
+    wdt:P569 "1756-06-20"^^xsd:date,
+        "1756-07-20"^^xsd:date ;
     wdt:P570 "1792-12-15"^^xsd:date ;
     schema:description "German composer (1756-1792)"@en .
 
@@ -34811,7 +34939,8 @@ wd:Q45412 rdfs:label "Coimbra"@en ;
     wdt:P625 "Point(-8.428888888 40.211111111)"^^geo:wktLiteral .
 
 wd:Q454292 rdfs:label "Alfred Vail"@en ;
-    wdt:P106 wd:Q205375 ;
+    wdt:P106 wd:Q1326886,
+        wd:Q205375 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Vail.jpg> ;
     wdt:P19 wd:Q962499 ;
     wdt:P20 wd:Q962499 ;
@@ -34962,7 +35091,8 @@ wd:Q455931 rdfs:label "George Maciunas"@en ;
         wd:Q11569986,
         wd:Q1281618,
         wd:Q173950,
-        wd:Q42973 ;
+        wd:Q42973,
+        wd:Q483501 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Maciunas.png> ;
     wdt:P19 wd:Q4115712 ;
     wdt:P20 wd:Q100 ;
@@ -35209,7 +35339,8 @@ wd:Q460061 rdfs:label "Herbert Edward Read"@en ;
         wd:Q49757,
         wd:Q6430706 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/W.%20G.%20Constable%20and%20Sir%20Herbert%20Read%20%28cropped%29.jpg> ;
-    wdt:P19 wd:Q18161522 ;
+    wdt:P19 wd:Q18161522,
+        wd:Q2736102 ;
     wdt:P20 wd:Q2025658 ;
     wdt:P213 "0000000121244854" ;
     wdt:P214 "24619891" ;
@@ -35515,7 +35646,8 @@ wd:Q465342 rdfs:label "Wifredo Lam"@en ;
         wd:Q7541856 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Wilfredo%20Lam.jpg> ;
     wdt:P19 wd:Q5030 ;
-    wdt:P20 wd:Q172455 ;
+    wdt:P20 wd:Q172455,
+        wd:Q90 ;
     wdt:P213 "0000000122773408" ;
     wdt:P214 "22152571" ;
     wdt:P227 "119232553" ;
@@ -35744,7 +35876,8 @@ wd:Q468272 rdfs:label "Washington Allston"@en ;
         wd:Q49757,
         wd:Q6625963 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Washington%20Allston.jpeg> ;
-    wdt:P19 wd:Q47716 ;
+    wdt:P19 wd:Q47716,
+        wd:Q603389 ;
     wdt:P20 wd:Q49111 ;
     wdt:P213 "0000000083853930" ;
     wdt:P214 "57408203" ;
@@ -35836,6 +35969,7 @@ wd:Q469269 rdfs:label "Matthew Boulton"@en ;
 wd:Q469934 rdfs:label "Joan Mitchell"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q11569986,
+        wd:Q483501,
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Joan%20Mitchell.jpg> ;
     wdt:P19 wd:Q1297 ;
@@ -35921,6 +36055,9 @@ wd:Q470063 rdfs:label "Mina Loy"@en ;
     wdt:P570 "1966-09-25"^^xsd:date ;
     schema:description "British writer, poet, playwright, novelist, painter, designer of lamps (1882-1966)"@en .
 
+wd:Q47045 rdfs:label "Saint-Denis"@en ;
+    wdt:P625 "Point(55.448055555 -20.878888888)"^^geo:wktLiteral .
+
 wd:Q470557 rdfs:label "Jean Paulhan"@en ;
     wdt:P106 wd:Q1607826,
         wd:Q1930187,
@@ -35958,7 +36095,8 @@ wd:Q470588 rdfs:label "J. J. P. Oud"@en ;
     wdt:P245 "500026000" ;
     wdt:P268 "12398874h" ;
     wdt:P569 "1890-02-09"^^xsd:date ;
-    wdt:P570 "1963-04-05"^^xsd:date ;
+    wdt:P570 "1963-03-05"^^xsd:date,
+        "1963-04-05"^^xsd:date ;
     schema:description "Dutch architect (1890–1963)"@en .
 
 wd:Q470594 rdfs:label "Amherst"@en ;
@@ -36379,6 +36517,8 @@ wd:Q478036 rdfs:label "Schoonhoven"@en ;
 
 wd:Q47812 rdfs:label "Bertel Thorvaldsen"@en ;
     wdt:P106 wd:Q1281618,
+        wd:Q482980,
+        wd:Q483501,
         wd:Q5322166 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Bertel%20Thorvaldsen%20by%20Karl%20Begas%201820.jpg> ;
     wdt:P19 wd:Q1748 ;
@@ -36522,6 +36662,9 @@ wd:Q4854651 rdfs:label "bandmaster"@en .
 wd:Q485708 rdfs:label "Duluth"@en ;
     wdt:P625 "Point(-92.105277777 46.784444444)"^^geo:wktLiteral .
 
+wd:Q4860222 rdfs:label "Bardsey"@en ;
+    wdt:P625 "Point(-1.4426 53.8837)"^^geo:wktLiteral .
+
 wd:Q486096 rdfs:label "Theodore Dreiser"@en ;
     wdt:P106 wd:Q11774202,
         wd:Q1607826,
@@ -36636,7 +36779,8 @@ wd:Q490595 rdfs:label "Daytona Beach"@en ;
 wd:Q49074 rdfs:label "Kurt Vonnegut"@en ;
     wdt:P106 wd:Q36180 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Kurt%20Vonnegut%20by%20Bernard%20Gotfryd%20%281965%29.jpg> ;
-    wdt:P19 wd:Q6346 ;
+    wdt:P19 wd:Q6346,
+        wd:Q6823835 ;
     wdt:P20 wd:Q60 ;
     wdt:P213 "0000000121386537" ;
     wdt:P214 "71398958" ;
@@ -36676,7 +36820,8 @@ wd:Q49080 rdfs:label "Isaak Babel"@en ;
     wdt:P268 "11889767q" ;
     wdt:P569 "1894-07-12"^^xsd:date,
         "1894-07-13"^^xsd:date ;
-    wdt:P570 "1940-01-27"^^xsd:date ;
+    wdt:P570 "1940-01-27"^^xsd:date,
+        "1941-01-27"^^xsd:date ;
     schema:description "Russian language journalist, playwright, literary translator, and short story writer (1894–1940)"@en .
 
 wd:Q490839 rdfs:label "Issaquena County"@en ;
@@ -37029,7 +37174,7 @@ wd:Q4980322 rdfs:label "Barry Cornwall"@en ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Bryan%20Waller%20Procter.jpg> ;
     wdt:P19 wd:Q39121 ;
     wdt:P20 wd:Q84 ;
-    wdt:P213 "000000008107284X" ;
+    wdt:P213 "0000000453017105" ;
     wdt:P214 "27855302" ;
     wdt:P227 "117697575" ;
     wdt:P244 "n50021447" ;
@@ -37379,7 +37524,8 @@ wd:Q507699 rdfs:label "Edward Young"@en ;
     wdt:P106 wd:Q214917,
         wd:Q36180,
         wd:Q4263842,
-        wd:Q49757 ;
+        wd:Q49757,
+        wd:Q955464 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Highmore%20%281692-1780%29%20-%20Edward%20Young%20%281683%E2%80%931765%29%20-%20ASC-132%20-%20All%20Souls%20College.jpg> ;
     wdt:P19 wd:Q255750 ;
     wdt:P20 wd:Q1972764 ;
@@ -37553,6 +37699,9 @@ wd:Q51133 rdfs:label "King Vidor"@en ;
     wdt:P569 "1894-02-08"^^xsd:date ;
     wdt:P570 "1982-11-01"^^xsd:date ;
     schema:description "American film director, film producer, and screenwriter (1894-1982)"@en .
+
+wd:Q51164090 rdfs:label "Annaberg"@en ;
+    wdt:P625 "Point(13.00231 50.58015)"^^geo:wktLiteral .
 
 wd:Q512 rdfs:label "Vladimir Vysotsky"@en ;
     wdt:P106 wd:Q10800557,
@@ -38200,6 +38349,9 @@ wd:Q5246451 rdfs:label "Melbury Sampford"@en ;
 wd:Q5250977 rdfs:label "Deerness"@en ;
     wdt:P625 "Point(-2.75417 58.9458)"^^geo:wktLiteral .
 
+wd:Q52535 rdfs:label "Rosario"@en ;
+    wdt:P625 "Point(-60.639444444 -32.9575)"^^geo:wktLiteral .
+
 wd:Q5253725 rdfs:label "Delhi"@en ;
     wdt:P625 "Point(-74.925277777 42.274166666)"^^geo:wktLiteral .
 
@@ -38639,6 +38791,9 @@ wd:Q531986 rdfs:label "Paul Nougé"@en ;
     wdt:P570 "1967-11-06"^^xsd:date,
         "1967"^^xsd:gYear ;
     schema:description "Belgian writer (1895–1967)"@en .
+
+wd:Q5325377 rdfs:label "Eaglesfield"@en ;
+    wdt:P625 "Point(-3.403 54.64)"^^geo:wktLiteral .
 
 wd:Q5329064 rdfs:label "East Oak Lane"@en ;
     wdt:P625 "Point(-75.1283 40.0525)"^^geo:wktLiteral .
@@ -39237,7 +39392,8 @@ wd:Q546443 rdfs:label "Louis-Jean-Marie Daubenton"@en ;
     wdt:P244 "n88087178" ;
     wdt:P268 "119993430" ;
     wdt:P569 "1716-05-29"^^xsd:date ;
-    wdt:P570 "1800-01-01"^^xsd:date ;
+    wdt:P570 "1788-12-31"^^xsd:date,
+        "1800-01-01"^^xsd:date ;
     schema:description "French scientist"@en .
 
 wd:Q546485 rdfs:label "Castleford"@en ;
@@ -39500,6 +39656,7 @@ wd:Q55069834 rdfs:label "Lorenz Oken"@en ;
         wd:Q3055126,
         wd:Q3243461,
         wd:Q350979,
+        wd:Q36180,
         wd:Q39631,
         wd:Q4964182 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Lorenz%20Oken%20Portrait.jpg> ;
@@ -39715,7 +39872,7 @@ wd:Q551896 rdfs:label "Ludwig Richter"@en ;
     wdt:P268 "12000765z" ;
     wdt:P569 "1803-09-28"^^xsd:date ;
     wdt:P570 "1884-06-19"^^xsd:date ;
-    schema:description "German painter and engraver (1803-1884)"@en .
+    schema:description "German painter and engraver"@en .
 
 wd:Q55193 rdfs:label "Dziga Vertov"@en ;
     wdt:P106 wd:Q222344,
@@ -40258,6 +40415,7 @@ wd:Q558060 rdfs:label "Victor Brauner"@en ;
         wd:Q1281618,
         wd:Q15296811,
         wd:Q1925963,
+        wd:Q483501,
         wd:Q5322166,
         wd:Q627325 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Stamps%20of%20Romania%2C%202003-40.jpg> ;
@@ -40552,6 +40710,8 @@ wd:Q563515 rdfs:label "Arnulf Rainer"@en ;
 
 wd:Q5641340 rdfs:label "Hale's Ford"@en ;
     wdt:P625 "Point(-79.69944444 37.12694444)"^^geo:wktLiteral .
+
+wd:Q56447246 rdfs:label "Building inspector"@en .
 
 wd:Q564495 rdfs:label "Annan"@en ;
     wdt:P625 "Point(-3.266 54.983)"^^geo:wktLiteral .
@@ -40871,13 +41031,17 @@ wd:Q57222 rdfs:label "Georg Wilhelm Steller"@en ;
     schema:description "Explorer and zoologist famous for discovering Steller's Sea Lion"@en .
 
 wd:Q57226 rdfs:label "Louis Spohr"@en ;
-    wdt:P106 wd:Q1259917,
+    wdt:P106 wd:Q1002228,
+        wd:Q1198887,
+        wd:Q1231865,
+        wd:Q1259917,
         wd:Q14915627,
         wd:Q158852,
         wd:Q16145150,
         wd:Q215793,
         wd:Q36834,
         wd:Q48995718,
+        wd:Q61996872,
         wd:Q639669 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Spohr%20portrait.jpg> ;
     wdt:P19 wd:Q2773 ;
@@ -40922,7 +41086,8 @@ wd:Q57239 rdfs:label "Ludwig Tieck"@en ;
     schema:description "German poet, writer, and critic (1773–1853)"@en .
 
 wd:Q57244 rdfs:label "Paul Hindemith"@en ;
-    wdt:P106 wd:Q1259917,
+    wdt:P106 wd:Q1231865,
+        wd:Q1259917,
         wd:Q14915627,
         wd:Q158852,
         wd:Q16031530,
@@ -41287,7 +41452,7 @@ wd:Q577242 rdfs:label "Alfred Leslie"@en ;
         wd:Q3455803,
         wd:Q483501,
         wd:Q644687 ;
-    wdt:P19 wd:Q60 ;
+    wdt:P19 wd:Q18426 ;
     wdt:P20 wd:Q18419 ;
     wdt:P213 "0000000081824116" ;
     wdt:P214 "114270448" ;
@@ -41304,9 +41469,6 @@ wd:Q578267 rdfs:label "Dronryp"@en ;
 
 wd:Q578289 rdfs:label "Waukegan"@en ;
     wdt:P625 "Point(-87.8447938 42.3636331)"^^geo:wktLiteral .
-
-wd:Q57944 rdfs:label "Annaberg-Buchholz"@en ;
-    wdt:P625 "Point(13.0106108 50.5788781)"^^geo:wktLiteral .
 
 wd:Q57945 rdfs:label "Georg Herwegh"@en ;
     wdt:P106 wd:Q3242115,
@@ -41425,7 +41587,8 @@ wd:Q583959 rdfs:label "Edward Kienholz"@en ;
     wdt:P244 "n79148194" ;
     wdt:P245 "500028686" ;
     wdt:P268 "11943698m" ;
-    wdt:P569 "1927-10-23"^^xsd:date ;
+    wdt:P569 "1927-09-23"^^xsd:date,
+        "1927-10-23"^^xsd:date ;
     wdt:P570 "1994-06-10"^^xsd:date ;
     schema:description "American artist (1927-1994)"@en .
 
@@ -41535,6 +41698,7 @@ wd:Q58833 rdfs:label "Peter von Cornelius"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q15296811,
         wd:Q1622272,
+        wd:Q483501,
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20von%20Cornelius.jpg> ;
     wdt:P19 wd:Q1718 ;
@@ -41921,6 +42085,9 @@ wd:Q60247 rdfs:label "Johann Bernhard Basedow"@en ;
         "1790"^^xsd:gYear ;
     schema:description "German philosopher (1724–1790)"@en .
 
+wd:Q603389 rdfs:label "Georgetown"@en ;
+    wdt:P625 "Point(-79.293888888 33.3675)"^^geo:wktLiteral .
+
 wd:Q604222 rdfs:label "Sainte-Adresse"@en ;
     wdt:P625 "Point(0.083333333 49.506388888)"^^geo:wktLiteral .
 
@@ -41983,7 +42150,9 @@ wd:Q60584 rdfs:label "Christian Fürchtegott Gellert"@en ;
     schema:description "German poet"@en .
 
 wd:Q60662 rdfs:label "Franz Xaver von Zach"@en ;
-    wdt:P106 wd:Q11063 ;
+    wdt:P106 wd:Q11063,
+        wd:Q170790,
+        wd:Q189290 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Xaver%2C%20Baron%20Von%20Zach.jpg> ;
     wdt:P19 wd:Q1780 ;
     wdt:P20 wd:Q90 ;
@@ -42075,8 +42244,6 @@ wd:Q60851 rdfs:label "Alfred Andersch"@en ;
 wd:Q6088 rdfs:label "Alessandria"@en ;
     wdt:P625 "Point(8.62 44.913330555)"^^geo:wktLiteral .
 
-wd:Q609016 rdfs:label "hofmeister"@en .
-
 wd:Q609134 rdfs:label "Joinville-le-Pont"@en ;
     wdt:P625 "Point(2.472777777 48.821388888)"^^geo:wktLiteral .
 
@@ -42150,7 +42317,8 @@ wd:Q61266 rdfs:label "Johann Friedrich von Eschscholtz"@en ;
     schema:description "Baltic German physician, naturalist and explorer (1793-1831)"@en .
 
 wd:Q61267 rdfs:label "Johann Heinrich von Mädler"@en ;
-    wdt:P106 wd:Q11063 ;
+    wdt:P106 wd:Q11063,
+        wd:Q170790 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Heinrich%20M%C3%A4dler.jpg> ;
     wdt:P184 wd:Q57294,
         wd:Q76966 ;
@@ -42300,6 +42468,7 @@ wd:Q61852 rdfs:label "Friedrich Melchior, Baron von Grimm"@en ;
         wd:Q4263842,
         wd:Q6051619,
         wd:Q639669,
+        wd:Q6430706,
         wd:Q744738 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Melchior%20von%20Grimm.jpg> ;
     wdt:P19 wd:Q2978 ;
@@ -42534,12 +42703,17 @@ wd:Q62837 rdfs:label "Caspar Friedrich Wolff"@en ;
     wdt:P227 "100706347" ;
     wdt:P244 "nr00015317" ;
     wdt:P268 "12570172w" ;
-    wdt:P569 "1734-01-18"^^xsd:date ;
+    wdt:P569 "1734-01-18"^^xsd:date,
+        "1733"^^xsd:gYear ;
     wdt:P570 "1794-02-22"^^xsd:date ;
     schema:description "German psychologist"@en .
 
+wd:Q6285 rdfs:label "Varese"@en ;
+    wdt:P625 "Point(8.833333333 45.816666666)"^^geo:wktLiteral .
+
 wd:Q62855 rdfs:label "Alexander Braun"@en ;
-    wdt:P106 wd:Q12358881,
+    wdt:P106 wd:Q121594,
+        wd:Q12358881,
         wd:Q1622272,
         wd:Q16334507,
         wd:Q1662561,
@@ -42805,6 +42979,7 @@ wd:Q640787 rdfs:label "Rudolf Schlichter"@en ;
         wd:Q11569986,
         wd:Q15296811,
         wd:Q16947657,
+        wd:Q482980,
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20Schlichter%20Selbstbildnis.jpg> ;
     wdt:P19 wd:Q487921 ;
@@ -42934,6 +43109,9 @@ wd:Q644418 rdfs:label "Arnaldo Momigliano"@en ;
     wdt:P569 "1908-09-05"^^xsd:date ;
     wdt:P570 "1987-09-01"^^xsd:date ;
     schema:description "Italian historian of classical antiquity (1908–1987)"@en .
+
+wd:Q644530 rdfs:label "Blandford Forum"@en ;
+    wdt:P625 "Point(-2.1627 50.8615)"^^geo:wktLiteral .
 
 wd:Q6454 rdfs:label "Calais"@en ;
     wdt:P625 "Point(1.855555555 50.9475)"^^geo:wktLiteral .
@@ -43181,8 +43359,10 @@ wd:Q655213 rdfs:label "Leigh Hunt"@en ;
         wd:Q4263842,
         wd:Q49757 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/James%20Henry%20Leigh%20Hunt%20by%20Samuel%20Laurence.jpg> ;
-    wdt:P19 wd:Q2678895 ;
-    wdt:P20 wd:Q2465220 ;
+    wdt:P19 wd:Q2678895,
+        wd:Q84 ;
+    wdt:P20 wd:Q2465220,
+        wd:Q84 ;
     wdt:P213 "0000000121334622" ;
     wdt:P214 "54166412" ;
     wdt:P227 "118554867" ;
@@ -43267,7 +43447,9 @@ wd:Q660910 rdfs:label "neurophysiology"@en .
 
 wd:Q661176 rdfs:label "Alexander Gardner"@en ;
     wdt:P106 wd:Q11496048,
-        wd:Q33231 ;
+        wd:Q1607826,
+        wd:Q33231,
+        wd:Q336221 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Gardner%20by%20James%20Gardner%20-%201863.jpg> ;
     wdt:P19 wd:Q211870 ;
     wdt:P20 wd:Q61 ;
@@ -43313,9 +43495,6 @@ wd:Q66162 rdfs:label "Thomas Szasz"@en ;
 
 wd:Q66211 rdfs:label "Konolfingen"@en ;
     wdt:P625 "Point(7.616666666 46.883333333)"^^geo:wktLiteral .
-
-wd:Q662243 rdfs:label "Mölbling"@en ;
-    wdt:P625 "Point(14.446388888 46.861666666)"^^geo:wktLiteral .
 
 wd:Q66245 rdfs:label "Oskar Fischinger"@en ;
     wdt:P106 wd:Q1028181,
@@ -43434,7 +43613,8 @@ wd:Q664291 rdfs:label "Larry Rivers"@en ;
     wdt:P245 "500003280" ;
     wdt:P268 "12130387z" ;
     wdt:P569 "1923-08-17"^^xsd:date ;
-    wdt:P570 "2002-08-14"^^xsd:date ;
+    wdt:P570 "2002-07-14"^^xsd:date,
+        "2002-08-14"^^xsd:date ;
     schema:description "American artist (1923-2002)"@en .
 
 wd:Q664300 rdfs:label "Jan Lenica"@en ;
@@ -43492,7 +43672,8 @@ wd:Q666171 rdfs:label "John Marin"@en ;
         wd:Q42973 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/John%20Marin%20by%20Alfred%20Stieglitz%2C%201922.jpg> ;
     wdt:P19 wd:Q589182 ;
-    wdt:P20 wd:Q34694315 ;
+    wdt:P20 wd:Q34694315,
+        wd:Q3475958 ;
     wdt:P213 "000000011575150X" ;
     wdt:P214 "74649315" ;
     wdt:P227 "118781928" ;
@@ -43539,9 +43720,6 @@ wd:Q667585 rdfs:label "Inzing"@en ;
     wdt:P625 "Point(11.2 47.272222222)"^^geo:wktLiteral .
 
 wd:Q66763708 rdfs:label "country singer"@en .
-
-wd:Q66768461 rdfs:label "The Manse"@en ;
-    wdt:P625 "Point(144.983 -37.8597)"^^geo:wktLiteral .
 
 wd:Q667727 rdfs:label "Tupelo"@en ;
     wdt:P625 "Point(-88.703388888 34.257611111)"^^geo:wktLiteral .
@@ -43675,7 +43853,8 @@ wd:Q675 rdfs:label "André-Marie Ampère"@en ;
     wdt:P244 "n85803043" ;
     wdt:P245 "500535177" ;
     wdt:P268 "12050947m" ;
-    wdt:P569 "1775-01-20"^^xsd:date ;
+    wdt:P569 "1775-01-20"^^xsd:date,
+        "1775-01-22"^^xsd:date ;
     wdt:P570 "1836-06-10"^^xsd:date ;
     schema:description "French physicist and mathematician (1775–1836)"@en .
 
@@ -43851,7 +44030,6 @@ wd:Q680 rdfs:label "Alessandro Volta"@en ;
     wdt:P106 wd:Q1622272,
         wd:Q169470,
         wd:Q205375,
-        wd:Q3400985,
         wd:Q593644 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Alessandro%20Volta.jpeg> ;
     wdt:P19 wd:Q1308 ;
@@ -43931,6 +44109,9 @@ wd:Q68136 rdfs:label "Sion"@en ;
 
 wd:Q681425 rdfs:label "Ronsdorf"@en ;
     wdt:P625 "Point(7.2 51.233333333)"^^geo:wktLiteral .
+
+wd:Q6823835 rdfs:label "Methodist Hospital of Indianapolis"@en ;
+    wdt:P625 "Point(-86.1625 39.790278)"^^geo:wktLiteral .
 
 wd:Q68323625 rdfs:label "Ordrup"@en ;
     wdt:P625 "Point(12.5831 55.7647)"^^geo:wktLiteral .
@@ -44035,6 +44216,7 @@ wd:Q687801 rdfs:label "Chiddingly"@en ;
 
 wd:Q68815 rdfs:label "Christian Felix Weiße"@en ;
     wdt:P106 wd:Q113623892,
+        wd:Q1231865,
         wd:Q18814623,
         wd:Q214917,
         wd:Q333634,
@@ -44045,7 +44227,7 @@ wd:Q68815 rdfs:label "Christian Felix Weiße"@en ;
         wd:Q8178443,
         wd:Q876864 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Felix%20Weisse%20%288166055%29.jpg> ;
-    wdt:P19 wd:Q57944 ;
+    wdt:P19 wd:Q51164090 ;
     wdt:P20 wd:Q2360795 ;
     wdt:P213 "0000000121318681" ;
     wdt:P214 "49234688" ;
@@ -44535,10 +44717,14 @@ wd:Q703369 rdfs:label "Walter Sickert"@en ;
 
 wd:Q703458 rdfs:label "Julius Schnorr von Carolsfeld"@en ;
     wdt:P106 wd:Q1028181,
+        wd:Q13418253,
+        wd:Q13570226,
         wd:Q15296811,
         wd:Q1622272,
+        wd:Q182436,
         wd:Q1925963,
         wd:Q3391743,
+        wd:Q483501,
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Julius%20Schorr%20von%20Carolsfeld%2C%20by%20Leonhard%20Gey.jpg> ;
     wdt:P19 wd:Q2079 ;
@@ -44564,6 +44750,7 @@ wd:Q703980 rdfs:label "Marino Marini"@en ;
         wd:Q11569986,
         wd:Q1281618,
         wd:Q15296811,
+        wd:Q1622272,
         wd:Q16947657,
         wd:Q2079935,
         wd:Q3391743,
@@ -44773,7 +44960,8 @@ wd:Q708333 rdfs:label "Mart Stam"@en ;
     wdt:P244 "nr92015082" ;
     wdt:P245 "500013891" ;
     wdt:P569 "1899-08-05"^^xsd:date ;
-    wdt:P570 "1986-02-21"^^xsd:date,
+    wdt:P570 "1986-01-21"^^xsd:date,
+        "1986-02-21"^^xsd:date,
         "1986-02-23"^^xsd:date ;
     schema:description "Dutch architect (1899–1986)"@en .
 
@@ -45497,6 +45685,7 @@ wd:Q721633 rdfs:label "György Kepes"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q1231865,
         wd:Q17391638,
+        wd:Q1792450,
         wd:Q33231,
         wd:Q3391743,
         wd:Q36180,
@@ -45597,10 +45786,11 @@ wd:Q7234072 rdfs:label "postal worker"@en .
 wd:Q72363 rdfs:label "Friedrich Koenig"@en ;
     wdt:P106 wd:Q131524,
         wd:Q205375,
-        wd:Q40881196 ;
+        wd:Q40881196,
+        wd:Q42855995 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20koenig.jpg> ;
     wdt:P19 wd:Q484870 ;
-    wdt:P20 wd:Q32066 ;
+    wdt:P20 wd:Q121434835 ;
     wdt:P213 "000000003111786X" ;
     wdt:P214 "40170400" ;
     wdt:P227 "118564366" ;
@@ -45682,6 +45872,7 @@ wd:Q726087 rdfs:label "Richard Bradley"@en ;
 wd:Q726169 rdfs:label "David Smith"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q1281618,
+        wd:Q2519376,
         wd:Q33231,
         wd:Q3391743,
         wd:Q36180,
@@ -45919,8 +46110,10 @@ wd:Q7294 rdfs:label "Johannes Brahms"@en ;
     schema:description "German composer (1833–1897)"@en .
 
 wd:Q7302 rdfs:label "George Frideric Handel"@en ;
-    wdt:P106 wd:Q1259917,
+    wdt:P106 wd:Q1002228,
+        wd:Q1259917,
         wd:Q1622272,
+        wd:Q215793,
         wd:Q21680731,
         wd:Q36834,
         wd:Q5371902,
@@ -46030,8 +46223,7 @@ wd:Q7324 rdfs:label "James Cook"@en ;
         wd:Q11900058,
         wd:Q12038843,
         wd:Q1344452,
-        wd:Q1734662,
-        wd:Q2374149 ;
+        wd:Q1734662 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Captainjamescookportrait.jpg> ;
     wdt:P19 wd:Q441541 ;
     wdt:P20 wd:Q2879655 ;
@@ -46130,6 +46322,7 @@ wd:Q733161 rdfs:label "Claude Prosper Jolyot de Crébillon"@en ;
     wdt:P244 "n50017130" ;
     wdt:P268 "11898114f" ;
     wdt:P569 "1707-02-13"^^xsd:date,
+        "1707-02-14"^^xsd:date,
         "1707"^^xsd:gYear ;
     wdt:P570 "1777-04-12"^^xsd:date,
         "1777"^^xsd:gYear ;
@@ -46453,7 +46646,7 @@ wd:Q7372803 rdfs:label "Roy Fisher"@en ;
     wdt:P268 "12038541z" ;
     wdt:P569 "1930-06-11"^^xsd:date ;
     wdt:P570 "2017-03-21"^^xsd:date ;
-    schema:description "British artist, bookmaker, and author, born 1930 (1930–2017)"@en .
+    schema:description "British artist, bookmaker, and author (1930–2017)"@en .
 
 wd:Q7373850 rdfs:label "Royal Brompton Hospital"@en ;
     wdt:P625 "Point(-0.1707 51.4894)"^^geo:wktLiteral .
@@ -46582,6 +46775,9 @@ wd:Q742536 rdfs:label "Peter Guthrie Tait"@en ;
     wdt:P570 "1901-07-04"^^xsd:date ;
     schema:description "Scottish mathematical physicist (1831–1901)"@en .
 
+wd:Q7427482 rdfs:label "Saunderstown"@en ;
+    wdt:P625 "Point(-71.4244 41.5078)"^^geo:wktLiteral .
+
 wd:Q744172 rdfs:label "Grimaud"@en ;
     wdt:P625 "Point(6.521666666 43.273333333)"^^geo:wktLiteral .
 
@@ -46613,7 +46809,8 @@ wd:Q744442 rdfs:label "Jean Ignace Isidore Gérard Grandville"@en ;
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Grandville%20%28cropped%29.jpg> ;
     wdt:P19 wd:Q40898 ;
-    wdt:P20 wd:Q234728 ;
+    wdt:P20 wd:Q234728,
+        wd:Q90 ;
     wdt:P213 "0000000121200923" ;
     wdt:P214 "9846982" ;
     wdt:P227 "11854151X" ;
@@ -46651,7 +46848,11 @@ wd:Q746303 rdfs:label "Donji Kraljevec"@en ;
     wdt:P625 "Point(16.65 46.37)"^^geo:wktLiteral .
 
 wd:Q746683 rdfs:label "Edward Turner"@en ;
-    wdt:P106 wd:Q593644 ;
+    wdt:P106 wd:Q13416354,
+        wd:Q1622272,
+        wd:Q520549,
+        wd:Q593644,
+        wd:Q978044 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Turner%20chemist.jpg> ;
     wdt:P19 wd:Q766 ;
     wdt:P20 wd:Q84 ;
@@ -47009,7 +47210,8 @@ wd:Q763507 rdfs:label "Frank Harris"@en ;
     wdt:P244 "n50024951" ;
     wdt:P268 "126772036" ;
     wdt:P569 "1856-02-14"^^xsd:date ;
-    wdt:P570 "1931-08-27"^^xsd:date ;
+    wdt:P570 "1931-08-26"^^xsd:date,
+        "1931-08-27"^^xsd:date ;
     schema:description "Irish-American writer, journalist and publisher (1856–1931)"@en .
 
 wd:Q763568 rdfs:label "Ispoure"@en ;
@@ -47019,9 +47221,12 @@ wd:Q763779 rdfs:label "Protestant reformer"@en .
 
 wd:Q76431 rdfs:label "Johann Gottfried Galle"@en ;
     wdt:P106 wd:Q11063,
-        wd:Q1622272 ;
+        wd:Q1113838,
+        wd:Q1622272,
+        wd:Q2310145 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/JohannGalle.jpg> ;
-    wdt:P19 wd:Q697349 ;
+    wdt:P19 wd:Q373077,
+        wd:Q697349 ;
     wdt:P20 wd:Q1711 ;
     wdt:P213 "0000000110242087" ;
     wdt:P214 "32790698" ;
@@ -47087,7 +47292,7 @@ wd:Q765387 rdfs:label "Herbert Ferber"@en ;
     wdt:P19 wd:Q60 ;
     wdt:P20 wd:Q2431621 ;
     wdt:P213 "000000008346285X" ;
-    wdt:P214 "199618614" ;
+    wdt:P214 "107082855" ;
     wdt:P227 "122619404" ;
     wdt:P244 "n80124803" ;
     wdt:P245 "500068518" ;
@@ -47295,7 +47500,8 @@ wd:Q76853 rdfs:label "Richard Huelsenbeck"@en ;
         wd:Q551835 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/RichardHuelsenbeckIn1920.jpg> ;
     wdt:P19 wd:Q249066 ;
-    wdt:P20 wd:Q69065 ;
+    wdt:P20 wd:Q69065,
+        wd:Q69961 ;
     wdt:P213 "0000000109733022" ;
     wdt:P214 "54345151" ;
     wdt:P227 "118554387" ;
@@ -47303,8 +47509,7 @@ wd:Q76853 rdfs:label "Richard Huelsenbeck"@en ;
     wdt:P245 "500110173" ;
     wdt:P268 "14543483r" ;
     wdt:P569 "1892-04-23"^^xsd:date ;
-    wdt:P570 "1974-04-20"^^xsd:date,
-        "1974-04-30"^^xsd:date ;
+    wdt:P570 "1974-04-20"^^xsd:date ;
     schema:description "German poet, dadaist and psychoanalyst (1892-1974)"@en .
 
 wd:Q768714 rdfs:label "Portadown"@en ;
@@ -47674,10 +47879,11 @@ wd:Q77365 rdfs:label "Walter Ruttmann"@en ;
     schema:description "German film director (1887-1941)"@en .
 
 wd:Q77371 rdfs:label "Friedrich de la Motte Fouqué"@en ;
-    wdt:P106 wd:Q36180,
+    wdt:P106 wd:Q333634,
+        wd:Q36180,
         wd:Q49757,
         wd:Q8178443 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20de%20la%20Motte-Fouqu%C3%A9%20in%20Husarenuniform.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Karl%20von%20der%20Groeben%20-%20Louise%20Seidler.jpg> ;
     wdt:P19 wd:Q3931 ;
     wdt:P20 wd:Q64 ;
     wdt:P213 "0000000110257596" ;
@@ -47742,6 +47948,9 @@ wd:Q773828 rdfs:label "C. L. R. James"@en ;
 wd:Q773853 rdfs:label "Venice"@en ;
     wdt:P625 "Point(-118.459166666 33.990833333)"^^geo:wktLiteral .
 
+wd:Q774849 rdfs:label "North Conway"@en ;
+    wdt:P625 "Point(-71.1281 44.0531)"^^geo:wktLiteral .
+
 wd:Q774914 rdfs:label "Ferriday"@en ;
     wdt:P625 "Point(-91.55456 31.63017)"^^geo:wktLiteral .
 
@@ -47798,7 +48007,8 @@ wd:Q77844 rdfs:label "Heinz Sielmann"@en ;
     schema:description "German zoologist (1917–2006)"@en .
 
 wd:Q7787665 rdfs:label "Thomas Blacklock"@en ;
-    wdt:P106 wd:Q49757 ;
+    wdt:P106 wd:Q14467526,
+        wd:Q49757 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/William%20Bonnar%20%281800-1855%29%20-%20Reverend%20Thomas%20Blacklock%20%281721%E2%80%931791%29%2C%20Minister%20of%20Kirkcudbright%20and%20Poet%20-%20PG%20319%20-%20National%20Galleries%20of%20Scotland.jpg> ;
     wdt:P19 wd:Q564495 ;
     wdt:P20 wd:Q23436 ;
@@ -47862,7 +48072,8 @@ wd:Q780305 rdfs:label "Grandin"@en ;
     wdt:P625 "Point(-97.002777777 47.236111111)"^^geo:wktLiteral .
 
 wd:Q78095 rdfs:label "Franz Taurinus"@en ;
-    wdt:P106 wd:Q170790 ;
+    wdt:P106 wd:Q170790,
+        wd:Q185351 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Taurinus.png> ;
     wdt:P19 wd:Q379121 ;
     wdt:P20 wd:Q365 ;
@@ -47970,7 +48181,8 @@ wd:Q7836 rdfs:label "René Magritte"@en ;
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Ren%C3%A9%20Magritte%20in%201961.jpg> ;
     wdt:P19 wd:Q667790 ;
-    wdt:P20 wd:Q12887 ;
+    wdt:P20 wd:Q12887,
+        wd:Q239 ;
     wdt:P213 "0000000121021220" ;
     wdt:P214 "69008939" ;
     wdt:P227 "118576208" ;
@@ -48353,6 +48565,8 @@ wd:Q793195 rdfs:label "Ayot St Lawrence"@en ;
 wd:Q793283 rdfs:label "Ayrshire"@en ;
     wdt:P625 "Point(-4.635836 55.461053)"^^geo:wktLiteral .
 
+wd:Q7939609 rdfs:label "voice teacher"@en .
+
 wd:Q79417 rdfs:label "Kingsland"@en ;
     wdt:P625 "Point(-92.294166666 33.861388888)"^^geo:wktLiteral .
 
@@ -48439,7 +48653,8 @@ wd:Q80064 rdfs:label "Elias Canetti"@en ;
     wdt:P244 "n79084346" ;
     wdt:P268 "11895020c" ;
     wdt:P569 "1905-07-25"^^xsd:date ;
-    wdt:P570 "1994-08-14"^^xsd:date ;
+    wdt:P570 "1994-08-14"^^xsd:date,
+        "1994-08-24"^^xsd:date ;
     schema:description "Bulgarian-born Swiss and British Jewish modernist novelist, playwright, memoirist, and non-fiction writer (1905–1994)"@en .
 
 wd:Q8010985 rdfs:label "William Harvey"@en ;
@@ -48693,7 +48908,8 @@ wd:Q817275 rdfs:label "Tangier"@en ;
     wdt:P625 "Point(-3.013687 35.277213)"^^geo:wktLiteral .
 
 wd:Q817668 rdfs:label "Benjamin Haydon"@en ;
-    wdt:P106 wd:Q1028181 ;
+    wdt:P106 wd:Q1028181,
+        wd:Q1792450 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Benjamin%20Robert%20Haydon%20by%20Benjamin%20Robert%20Haydon.jpg> ;
     wdt:P19 wd:Q43382 ;
     wdt:P20 wd:Q84 ;
@@ -48841,7 +49057,8 @@ wd:Q82409 rdfs:label "Samuel Taylor Coleridge"@en ;
         wd:Q6430706 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20Taylor%20Coleridge%20at%20age%2042.jpg> ;
     wdt:P19 wd:Q1247828 ;
-    wdt:P20 wd:Q84 ;
+    wdt:P20 wd:Q123947,
+        wd:Q84 ;
     wdt:P213 "0000000122774996" ;
     wdt:P214 "24599809" ;
     wdt:P227 "118521500" ;
@@ -49383,7 +49600,8 @@ wd:Q84503 rdfs:label "Raoul Hausmann"@en ;
     wdt:P268 "11907024j" ;
     wdt:P569 "1886-01-12"^^xsd:date,
         "1886-07-12"^^xsd:date ;
-    wdt:P570 "1971-01-01"^^xsd:date,
+    wdt:P570 "1970-02-01"^^xsd:date,
+        "1971-01-01"^^xsd:date,
         "1971-02-01"^^xsd:date ;
     schema:description "Austrian photographer and sculptor (1886–1971)"@en .
 
@@ -49418,6 +49636,9 @@ wd:Q850869 rdfs:label "San Marino"@en ;
 
 wd:Q852596 rdfs:label "Bácsborsód"@en ;
     wdt:P625 "Point(19.158888888 46.094166666)"^^geo:wktLiteral .
+
+wd:Q852778 rdfs:label "Whitby"@en ;
+    wdt:P625 "Point(-0.6206 54.4858)"^^geo:wktLiteral .
 
 wd:Q853 rdfs:label "Andrei Tarkovsky"@en ;
     wdt:P106 wd:Q10800557,
@@ -49633,6 +49854,7 @@ wd:Q8743 rdfs:label "Thomas Edison"@en ;
         wd:Q2526255,
         wd:Q28389,
         wd:Q3282637,
+        wd:Q5352191,
         wd:Q81096 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Edison2.jpg> ;
     wdt:P19 wd:Q1645063 ;
@@ -49680,7 +49902,8 @@ wd:Q879165 rdfs:label "Bivange"@en ;
     wdt:P625 "Point(6.133333333 49.55)"^^geo:wktLiteral .
 
 wd:Q87919 rdfs:label "Peter Anich"@en ;
-    wdt:P106 wd:Q126838043,
+    wdt:P106 wd:Q11063,
+        wd:Q126838043,
         wd:Q170790,
         wd:Q1734662,
         wd:Q901402 ;
@@ -49711,6 +49934,8 @@ wd:Q8818 rdfs:label "Valencia"@en ;
 wd:Q881836 rdfs:label "reserve officer"@en .
 
 wd:Q88198806 rdfs:label "state political scientist"@en .
+
+wd:Q88200593 rdfs:label "Staatstheoretiker"@en .
 
 wd:Q88208289 rdfs:label "globe maker"@en .
 
@@ -49800,13 +50025,14 @@ wd:Q893336 rdfs:label "Gower Street"@en ;
     wdt:P625 "Point(-0.1326 51.5224)"^^geo:wktLiteral .
 
 wd:Q89390 rdfs:label "Carl Auer von Welsbach"@en ;
-    wdt:P106 wd:Q169470,
+    wdt:P106 wd:Q131524,
+        wd:Q169470,
         wd:Q205375,
         wd:Q593644 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Auer%20von%20Welsbach.jpg> ;
     wdt:P184 wd:Q71031 ;
     wdt:P19 wd:Q1741 ;
-    wdt:P20 wd:Q662243 ;
+    wdt:P20 wd:Q30893742 ;
     wdt:P213 "0000000055353488" ;
     wdt:P214 "57408300" ;
     wdt:P227 "118651013" ;
@@ -49954,8 +50180,7 @@ wd:Q9041 rdfs:label "James Watt"@en ;
     wdt:P245 "500078692" ;
     wdt:P268 "12846832x" ;
     wdt:P569 "1736-01-19"^^xsd:date ;
-    wdt:P570 "1819-08-19"^^xsd:date,
-        "1819-08-25"^^xsd:date ;
+    wdt:P570 "1819-08-25"^^xsd:date ;
     schema:description "British engineer (1736–1819)"@en .
 
 wd:Q9049 rdfs:label "Noam Chomsky"@en ;
@@ -50401,7 +50626,10 @@ wd:Q923582 rdfs:label "Francisco Varela"@en ;
     schema:description "Chilean biologist (1946-2001)"@en .
 
 wd:Q92471 rdfs:label "Franz Jung"@en ;
-    wdt:P106 wd:Q188094,
+    wdt:P106 wd:Q1607826,
+        wd:Q188094,
+        wd:Q1930187,
+        wd:Q3242115,
         wd:Q36180,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Jung%20by%20Ursula%20Richter%2C%201927.jpg> ;
@@ -50711,9 +50939,6 @@ wd:Q936499 rdfs:label "Henry Maudslay"@en ;
     wdt:P570 "1831-02-14"^^xsd:date ;
     schema:description "British engineer"@en .
 
-wd:Q9365159 rdfs:label "Freta Street"@en ;
-    wdt:P625 "Point(21.007819 52.252139)"^^geo:wktLiteral .
-
 wd:Q936639 rdfs:label "Mount Holly"@en ;
     wdt:P625 "Point(-74.7865 39.9953)"^^geo:wktLiteral .
 
@@ -50766,6 +50991,7 @@ wd:Q9386790 rdfs:label "Zamienice"@en ;
 
 wd:Q938823 rdfs:label "Franz Bauer"@en ;
     wdt:P106 wd:Q1028181,
+        wd:Q18805,
         wd:Q2374149,
         wd:Q3148760,
         wd:Q644687 ;
@@ -50960,7 +51186,8 @@ wd:Q951010 rdfs:label "Frank O'Hara"@en ;
         wd:Q674426 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Frank%20O%27Hara%20%28photo%20portrait%29.jpg> ;
     wdt:P19 wd:Q5092 ;
-    wdt:P20 wd:Q3461049 ;
+    wdt:P20 wd:Q1418789,
+        wd:Q3461049 ;
     wdt:P213 "0000000122798365" ;
     wdt:P214 "51698966" ;
     wdt:P227 "118786911" ;
@@ -50969,8 +51196,7 @@ wd:Q951010 rdfs:label "Frank O'Hara"@en ;
     wdt:P268 "119973603" ;
     wdt:P569 "1926-03-27"^^xsd:date,
         "1926"^^xsd:gYear ;
-    wdt:P570 "1966-07-25"^^xsd:date,
-        "1966-07-26"^^xsd:date ;
+    wdt:P570 "1966-07-25"^^xsd:date ;
     schema:description "American poet, art critic and writer (1926-1966)"@en .
 
 wd:Q95143 rdfs:label "Carol Reed"@en ;
@@ -51153,6 +51379,7 @@ wd:Q961325 rdfs:label "Holešov"@en ;
 wd:Q961753 rdfs:label "Félix Vicq-d'Azyr"@en ;
     wdt:P106 wd:Q10872101,
         wd:Q18805,
+        wd:Q2055046,
         wd:Q350979,
         wd:Q39631 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Felix%20vicq%20dazyr.jpg> ;
@@ -51784,6 +52011,9 @@ wd:Q98700834 rdfs:label "Puys"@en ;
 wd:Q987106 rdfs:label "Mount Shasta"@en ;
     wdt:P625 "Point(-122.311388888 41.314444444)"^^geo:wktLiteral .
 
+wd:Q988217 rdfs:label "Rydal"@en ;
+    wdt:P625 "Point(-2.98333 54.4333)"^^geo:wktLiteral .
+
 wd:Q9883 rdfs:label "Zundert"@en ;
     wdt:P625 "Point(4.66 51.4703)"^^geo:wktLiteral .
 
@@ -51928,8 +52158,6 @@ wd:Q999950 rdfs:label "Kaliště"@en ;
 wd:Q1002124 rdfs:label "Lanark"@en ;
     wdt:P625 "Point(-3.77702 55.6749)"^^geo:wktLiteral .
 
-wd:Q1002228 rdfs:label "court chapel master"@en .
-
 wd:Q1010236 rdfs:label "Norristown"@en ;
     wdt:P625 "Point(-75.3417 40.12)"^^geo:wktLiteral .
 
@@ -52041,8 +52269,6 @@ wd:Q104884 rdfs:label "Caspar David Friedrich"@en ;
 
 wd:Q1052562 rdfs:label "Cedars-Sinai Medical Center"@en ;
     wdt:P625 "Point(-118.380676 34.075198)"^^geo:wktLiteral .
-
-wd:Q10527030 rdfs:label "humanist"@en .
 
 wd:Q10539994 rdfs:label "Jerry Leiber"@en ;
     wdt:P106 wd:Q183945,
@@ -53602,6 +53828,9 @@ wd:Q1405446 rdfs:label "Ferdinand Olivier"@en ;
     wdt:P570 "1841-02-11"^^xsd:date ;
     schema:description "German artist (1785-1841)"@en .
 
+wd:Q1418789 rdfs:label "Fire Island"@en ;
+    wdt:P625 "Point(-73.14666667 40.6475)"^^geo:wktLiteral .
+
 wd:Q14280 rdfs:label "Giuseppe Piazzi"@en ;
     wdt:P106 wd:Q11063,
         wd:Q1469535,
@@ -53627,9 +53856,6 @@ wd:Q144792 rdfs:label "Topanga"@en ;
 
 wd:Q1449 rdfs:label "Genoa"@en ;
     wdt:P625 "Point(8.933888888 44.407222222)"^^geo:wktLiteral .
-
-wd:Q145 rdfs:label "United Kingdom"@en ;
-    wdt:P625 "Point(-2.0 54.6)"^^geo:wktLiteral .
 
 wd:Q1463909 rdfs:label "Friedrich von Olivier"@en ;
     wdt:P106 wd:Q1028181,
@@ -54486,6 +54712,8 @@ wd:Q15895020 rdfs:label "aerospace engineer"@en .
 wd:Q159288 rdfs:label "Santa Barbara"@en ;
     wdt:P625 "Point(-119.714166666 34.425833333)"^^geo:wktLiteral .
 
+wd:Q15936497 rdfs:label "Africanist"@en .
+
 wd:Q159409 rdfs:label "Louise Bourgeois"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q10373653,
@@ -55078,6 +55306,7 @@ wd:Q170076 rdfs:label "Jean Dubuffet"@en ;
         wd:Q17391638,
         wd:Q1925963,
         wd:Q2079935,
+        wd:Q2519376,
         wd:Q3391743,
         wd:Q36180,
         wd:Q483501,
@@ -55523,9 +55752,6 @@ wd:Q180932 rdfs:label "François Boucher"@en ;
 
 wd:Q181043 rdfs:label "dissident"@en .
 
-wd:Q18125 rdfs:label "Manchester"@en ;
-    wdt:P625 "Point(-2.245277777 53.479444444)"^^geo:wktLiteral .
-
 wd:Q1816652 rdfs:label "Nyack"@en ;
     wdt:P625 "Point(-73.9225 41.0925)"^^geo:wktLiteral .
 
@@ -55569,7 +55795,8 @@ wd:Q184212 rdfs:label "Théodore Géricault"@en ;
         wd:Q16947657,
         wd:Q1925963,
         wd:Q2079935,
-        wd:Q3391743 ;
+        wd:Q3391743,
+        wd:Q483501 ;
     wdt:P1066 wd:Q362704 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Horace%20Vernet%2C%20Jean-Louis-Andr%C3%A9-Th%C3%A9odore%20Gericault%2C%20probably%201822%20or%201823%2C%201998.84%2C%20MET.jpg> ;
     wdt:P19 wd:Q30974 ;
@@ -56012,8 +56239,7 @@ wd:Q191305 rdfs:label "Gérard de Nerval"@en ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Nadar%201820-1910%20portraits%20G%C3%A9rard%20de%20Nerval.jpg> ;
     wdt:P19 wd:Q2845760,
         wd:Q90 ;
-    wdt:P20 wd:Q2845760,
-        wd:Q90 ;
+    wdt:P20 wd:Q2845760 ;
     wdt:P213 "0000000121243763" ;
     wdt:P214 "24596532" ;
     wdt:P227 "118587013" ;
@@ -56278,7 +56504,8 @@ wd:Q201477 rdfs:label "Jean-Antoine-Nicolas de Caritat de Condorcet"@en ;
     wdt:P268 "118975118" ;
     wdt:P569 "1743-09-17"^^xsd:date ;
     wdt:P570 "1794-03-28"^^xsd:date,
-        "1794-03-29"^^xsd:date ;
+        "1794-03-29"^^xsd:date,
+        "1794-04-29"^^xsd:date ;
     wdt:P737 wd:Q153232 ;
     schema:description "French philosopher, mathematician, and political scientist (1743–1794)"@en .
 
@@ -56422,7 +56649,7 @@ wd:Q205162 rdfs:label "Isaiah Berlin"@en ;
         wd:Q201788,
         wd:Q2306091,
         wd:Q4964182 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/IsaiahBerlin1983.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Isaiah%20Berlin%20British%20Information%20Services%20card%20%28cropped%29.jpg> ;
     wdt:P19 wd:Q1773 ;
     wdt:P20 wd:Q4674298 ;
     wdt:P213 "0000000121251691" ;
@@ -56563,10 +56790,10 @@ wd:Q207380 rdfs:label "Isambard Kingdom Brunel"@en ;
     wdt:P106 wd:Q13582652,
         wd:Q1906857,
         wd:Q42973,
-        wd:Q66711686,
+        wd:Q43667137,
         wd:Q81096 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/IKBrunelChains.jpg> ;
-    wdt:P19 wd:Q72259 ;
+    wdt:P19 wd:Q1228829 ;
     wdt:P20 wd:Q189960 ;
     wdt:P213 "0000000066758632" ;
     wdt:P214 "25385167" ;
@@ -56577,7 +56804,7 @@ wd:Q207380 rdfs:label "Isambard Kingdom Brunel"@en ;
     wdt:P268 "145446481" ;
     wdt:P569 "1806-04-09"^^xsd:date ;
     wdt:P570 "1859-09-15"^^xsd:date ;
-    schema:description "British mechanical and civil engineer (1806-1859)"@en .
+    schema:description "British mechanical and civil engineer (1806–1859)"@en .
 
 wd:Q20739288 rdfs:label "neurobiologist"@en .
 
@@ -56610,7 +56837,8 @@ wd:Q207672 rdfs:label "William Wilberforce"@en ;
         wd:Q36180,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/William%20wilberforce.jpg> ;
-    wdt:P19 wd:Q8000088 ;
+    wdt:P19 wd:Q128147,
+        wd:Q8000088 ;
     wdt:P20 wd:Q84 ;
     wdt:P213 "0000000122783569" ;
     wdt:P214 "36925883" ;
@@ -56865,8 +57093,12 @@ wd:Q213465 rdfs:label "Guildford"@en ;
 wd:Q213530 rdfs:label "Ferdinand Hiller"@en ;
     wdt:P106 wd:Q158852,
         wd:Q1622272,
+        wd:Q2675537,
+        wd:Q36180,
         wd:Q36834,
         wd:Q486748,
+        wd:Q61996872,
+        wd:Q639669,
         wd:Q6430706 ;
     wdt:P1066 wd:Q151953 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20Hiller2.jpg> ;
@@ -56962,6 +57194,9 @@ wd:Q213783 rdfs:label "Franz Josef Gerstner"@en ;
         "1832-07-25"^^xsd:date ;
     schema:description "Czech physicist and mathematician"@en .
 
+wd:Q213883 rdfs:label "Villers-Cotterêts"@en ;
+    wdt:P625 "Point(3.090277777 49.253055555)"^^geo:wktLiteral .
+
 wd:Q213905 rdfs:label "Stefan Wolpe"@en ;
     wdt:P106 wd:Q1622272,
         wd:Q36834 ;
@@ -57016,7 +57251,8 @@ wd:Q214666 rdfs:label "Léon Bakst"@en ;
         wd:Q644687 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Bakst%2C%20Self-Portrait%2C%201906%2C%20Tretyakov%20Gallery%209077.jpg> ;
     wdt:P19 wd:Q181376 ;
-    wdt:P20 wd:Q193920 ;
+    wdt:P20 wd:Q193920,
+        wd:Q90 ;
     wdt:P213 "000000010904258X" ;
     wdt:P214 "56729112" ;
     wdt:P227 "118702009" ;
@@ -57189,8 +57425,6 @@ wd:Q216638 rdfs:label "Wakefield"@en ;
 wd:Q21694753 rdfs:label "semiologist"@en .
 
 wd:Q217105 rdfs:label "political prisoner"@en .
-
-wd:Q21711493 rdfs:label "Christiania"@en .
 
 wd:Q217159 rdfs:label "Pithiviers"@en ;
     wdt:P625 "Point(2.251944444 48.171944444)"^^geo:wktLiteral .
@@ -57480,6 +57714,7 @@ wd:Q223744 rdfs:label "Farinelli"@en ;
     wdt:P268 "12456297c" ;
     wdt:P569 "1705-01-24"^^xsd:date ;
     wdt:P570 "1782-07-15"^^xsd:date,
+        "1782-09-16"^^xsd:date,
         "1785-07-15"^^xsd:date ;
     schema:description "Italian singer (1705-1782)"@en .
 
@@ -57600,9 +57835,6 @@ wd:Q23109 rdfs:label "Norfolk"@en ;
 wd:Q23140 rdfs:label "Warwickshire"@en ;
     wdt:P625 "Point(-1.583333333 52.333333333)"^^geo:wktLiteral .
 
-wd:Q23159 rdfs:label "Dorset"@en ;
-    wdt:P625 "Point(-2.333333333 50.833333333)"^^geo:wktLiteral .
-
 wd:Q23165 rdfs:label "Gloucestershire"@en ;
     wdt:P625 "Point(-2.2 51.8)"^^geo:wktLiteral .
 
@@ -57692,9 +57924,6 @@ wd:Q232972 rdfs:label "Sonia Delaunay"@en ;
 
 wd:Q23298 rdfs:label "Kent"@en ;
     wdt:P625 "Point(0.73 51.19)"^^geo:wktLiteral .
-
-wd:Q23306 rdfs:label "Greater London"@en ;
-    wdt:P625 "Point(-0.1 51.52)"^^geo:wktLiteral .
 
 wd:Q233088 rdfs:label "Marie Laurencin"@en ;
     wdt:P106 wd:Q1020606,
@@ -57962,7 +58191,8 @@ wd:Q235066 rdfs:label "Laurie Anderson"@en ;
         wd:Q578109,
         wd:Q639669 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/LaurieAnderson-StudioHarcourt-1987.png> ;
-    wdt:P19 wd:Q1297 ;
+    wdt:P19 wd:Q1297,
+        wd:Q1530761 ;
     wdt:P213 "0000000109653807" ;
     wdt:P214 "39646022" ;
     wdt:P227 "119296187" ;
@@ -58066,7 +58296,7 @@ wd:Q237575 rdfs:label "Maria Edgeworth"@en ;
         wd:Q4853732,
         wd:Q6625963 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Edgeworth%20by%20John%20Downman%201807.jpg> ;
-    wdt:P19 wd:Q23169 ;
+    wdt:P19 wd:Q3454164 ;
     wdt:P20 wd:Q2668583 ;
     wdt:P213 "0000000121022469" ;
     wdt:P214 "71477273" ;
@@ -58075,7 +58305,8 @@ wd:Q237575 rdfs:label "Maria Edgeworth"@en ;
     wdt:P244 "n79061006" ;
     wdt:P245 "500215240" ;
     wdt:P268 "12401653m" ;
-    wdt:P569 "1768-01-01"^^xsd:date,
+    wdt:P569 "1767-01-01"^^xsd:date,
+        "1768-01-01"^^xsd:date,
         "1767"^^xsd:gYear,
         "1768"^^xsd:gYear ;
     wdt:P570 "1849-05-22"^^xsd:date,
@@ -58301,7 +58532,8 @@ wd:Q2422365 rdfs:label "Thomas Beddoes"@en ;
     wdt:P106 wd:Q39631,
         wd:Q593644 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Beddoes%20by%20Edward%20Bird%20RGNb10343520.01.fp%20portrait%20Beddoes.tif> ;
-    wdt:P19 wd:Q23103 ;
+    wdt:P19 wd:Q23103,
+        wd:Q2569297 ;
     wdt:P213 "0000000081432673" ;
     wdt:P214 "64080402" ;
     wdt:P227 "100425429" ;
@@ -58387,6 +58619,9 @@ wd:Q2496261 rdfs:label "book binding designer"@en .
 
 wd:Q249852 rdfs:label "Bourg-la-Reine"@en ;
     wdt:P625 "Point(2.315833333 48.778055555)"^^geo:wktLiteral .
+
+wd:Q2500974 rdfs:label "Richmond"@en ;
+    wdt:P625 "Point(-0.301 51.456)"^^geo:wktLiteral .
 
 wd:Q25132 rdfs:label "Paul Thomas Anderson"@en ;
     wdt:P106 wd:Q1414443,
@@ -58533,6 +58768,7 @@ wd:Q256175 rdfs:label "Barbizon"@en ;
 
 wd:Q25820 rdfs:label "Thomas Young"@en ;
     wdt:P106 wd:Q11063,
+        wd:Q12013238,
         wd:Q1350189,
         wd:Q14467526,
         wd:Q1622272,
@@ -58575,7 +58811,8 @@ wd:Q25872 rdfs:label "Alexander Glazounov"@en ;
     wdt:P227 "118695312" ;
     wdt:P244 "n80079449" ;
     wdt:P268 "13894532s" ;
-    wdt:P569 "1865-08-10"^^xsd:date ;
+    wdt:P569 "1865-07-19"^^xsd:date,
+        "1865-08-10"^^xsd:date ;
     wdt:P570 "1936-03-21"^^xsd:date ;
     schema:description "Russian composer, music teacher and conductor (1865-1936)"@en .
 
@@ -58645,7 +58882,8 @@ wd:Q2599 rdfs:label "Paul McCartney"@en ;
         wd:Q855091 ;
     wdt:P1327 wd:Q1203 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20McCartney%20in%20October%202018.jpg> ;
-    wdt:P19 wd:Q26643857 ;
+    wdt:P19 wd:Q24826,
+        wd:Q26643857 ;
     wdt:P213 "0000000121452530" ;
     wdt:P214 "100252012" ;
     wdt:P227 "118575708" ;
@@ -58894,7 +59132,8 @@ wd:Q271666 rdfs:label "James Mill"@en ;
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/James%20Mill.jpg> ;
     wdt:P19 wd:Q202177 ;
-    wdt:P20 wd:Q288781 ;
+    wdt:P20 wd:Q288781,
+        wd:Q84 ;
     wdt:P213 "0000000108987741" ;
     wdt:P214 "49286530" ;
     wdt:P227 "118783963" ;
@@ -59429,6 +59668,9 @@ wd:Q3047162 rdfs:label "Joseph Johnson"@en ;
     wdt:P570 "1809-12-20"^^xsd:date ;
     schema:description "London bookseller and publisher (1738-1809)"@en .
 
+wd:Q3087814 rdfs:label "Sag Harbor"@en ;
+    wdt:P625 "Point(-72.2922 40.9967)"^^geo:wktLiteral .
+
 wd:Q309482 rdfs:label "Naum Gabo"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q11287574,
@@ -59457,8 +59699,7 @@ wd:Q309482 rdfs:label "Naum Gabo"@en ;
     wdt:P268 "12122499h" ;
     wdt:P3373 wd:Q381950 ;
     wdt:P569 "1890-08-05"^^xsd:date ;
-    wdt:P570 "1977-08-23"^^xsd:date,
-        "1973"^^xsd:gYear ;
+    wdt:P570 "1977-08-23"^^xsd:date ;
     schema:description "Russian-American sculptor (1890–1977)"@en .
 
 wd:Q310111 rdfs:label "Christopher Isherwood"@en ;
@@ -59471,9 +59712,10 @@ wd:Q310111 rdfs:label "Christopher Isherwood"@en ;
         wd:Q36180,
         wd:Q6625963 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Isherwood%20en%20route%20to%20China%2C%201938.%20%287893554712%29%20%28cropped1%29.jpg> ;
-    wdt:P19 wd:Q23064 ;
+    wdt:P19 wd:Q18125,
+        wd:Q23064 ;
     wdt:P20 wd:Q47164 ;
-    wdt:P213 "0000000122820067" ;
+    wdt:P213 "0000000453051194" ;
     wdt:P214 "76317308" ;
     wdt:P227 "118710958" ;
     wdt:P244 "n79073501" ;
@@ -59577,7 +59819,8 @@ wd:Q310476 rdfs:label "Fats Waller"@en ;
     schema:description "American jazz pianist and composer (1904–1943)"@en .
 
 wd:Q310518 rdfs:label "Franz Xaver Süssmayr"@en ;
-    wdt:P106 wd:Q115793211,
+    wdt:P106 wd:Q1002228,
+        wd:Q115793211,
         wd:Q1259917,
         wd:Q158852,
         wd:Q1643514,
@@ -59875,9 +60118,6 @@ wd:Q312631 rdfs:label "Alexander Rodchenko"@en ;
 wd:Q3130 rdfs:label "Sydney"@en ;
     wdt:P625 "Point(151.21 -33.867777777)"^^geo:wktLiteral .
 
-wd:Q313189 rdfs:label "Schöneberg"@en ;
-    wdt:P625 "Point(13.349722222 52.483055555)"^^geo:wktLiteral .
-
 wd:Q313376 rdfs:label "Albert Roussel"@en ;
     wdt:P106 wd:Q14915627,
         wd:Q158852,
@@ -60018,7 +60258,8 @@ wd:Q315210 rdfs:label "Maurice Blanchot"@en ;
     wdt:P244 "n50009903" ;
     wdt:P245 "500255219" ;
     wdt:P268 "118922922" ;
-    wdt:P569 "1907-09-22"^^xsd:date ;
+    wdt:P569 "1907-09-22"^^xsd:date,
+        "1907-12-22"^^xsd:date ;
     wdt:P570 "2003-02-20"^^xsd:date ;
     schema:description "French writer, philosopher, and literary theorist (1907–2003)"@en .
 
@@ -60155,7 +60396,8 @@ wd:Q316307 rdfs:label "Giovanni Battista Piranesi"@en ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Pietro%20Labruzzi%20portrait%20of%20Giovanni%20Battista%20Piranesi.jpg> ;
     wdt:P19 wd:Q1068131,
         wd:Q641 ;
-    wdt:P20 wd:Q220 ;
+    wdt:P20 wd:Q220,
+        wd:Q641 ;
     wdt:P213 "0000000121179992" ;
     wdt:P214 "2546239" ;
     wdt:P227 "118594575" ;
@@ -60175,8 +60417,9 @@ wd:Q316427 rdfs:label "Morton Feldman"@en ;
         wd:Q92261883 ;
     wdt:P1066 wd:Q213905 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Persconferentie%20componist%20Morton%20Feldman%20in%20concertgebouw%20Amsterdam%20in%20verband%20m%2C%20Bestanddeelnr%20928-6142.jpg> ;
-    wdt:P19 wd:Q60 ;
-    wdt:P20 wd:Q40435 ;
+    wdt:P19 wd:Q18424 ;
+    wdt:P20 wd:Q40435,
+        wd:Q60 ;
     wdt:P213 "000000012275969X" ;
     wdt:P214 "5120580" ;
     wdt:P227 "118817124" ;
@@ -60442,7 +60685,8 @@ wd:Q324944 rdfs:label "Philippe Sollers"@en ;
     wdt:P26 wd:Q159876 ;
     wdt:P268 "11925112r" ;
     wdt:P569 "1936-11-28"^^xsd:date ;
-    wdt:P570 "2023-05-05"^^xsd:date,
+    wdt:P570 "2023-03-05"^^xsd:date,
+        "2023-05-05"^^xsd:date,
         "2023-05-06"^^xsd:date ;
     schema:description "French philosopher (1936–2023)"@en .
 
@@ -60718,6 +60962,8 @@ wd:Q336151 rdfs:label "John Cheever"@en ;
     wdt:P569 "1912-05-27"^^xsd:date ;
     wdt:P570 "1982-06-18"^^xsd:date ;
     schema:description "American novelist and short story writer (1912-1982)"@en .
+
+wd:Q336221 rdfs:label "jeweler"@en .
 
 wd:Q337343 rdfs:label "Alfredo Casella"@en ;
     wdt:P106 wd:Q1350157,
@@ -61207,7 +61453,8 @@ wd:Q367396 rdfs:label "Roland Petit"@en ;
 
 wd:Q369263 rdfs:label "John Trumbull"@en ;
     wdt:P106 wd:Q1028181,
-        wd:Q42973 ;
+        wd:Q42973,
+        wd:Q483501 ;
     wdt:P1066 wd:Q313498 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Self%20Portrait%20by%20John%20Trumbull%20circa%201802.jpeg> ;
     wdt:P19 wd:Q2446284 ;
@@ -61246,7 +61493,8 @@ wd:Q374492 rdfs:label "Franz Kline"@en ;
     wdt:P268 "14651443d" ;
     wdt:P569 "1910-05-03"^^xsd:date,
         "1910-05-23"^^xsd:date ;
-    wdt:P570 "1962-05-03"^^xsd:date ;
+    wdt:P570 "1962-05-03"^^xsd:date,
+        "1962-05-13"^^xsd:date ;
     wdt:P802 wd:Q159566 ;
     schema:description "American painter (1910-1962)"@en .
 
@@ -61750,6 +61998,8 @@ wd:Q42596 rdfs:label "Frédéric Mistral"@en ;
     wdt:P570 "1914-03-25"^^xsd:date ;
     schema:description "Provençal writer, poet, lexicographer and founder of Le Félibrige (1830–1914)"@en .
 
+wd:Q42855995 rdfs:label "factory owner"@en .
+
 wd:Q4292405 rdfs:label "Léon Metchnikoff"@en ;
     wdt:P106 wd:Q1371378,
         wd:Q1622272,
@@ -61779,6 +62029,8 @@ wd:Q432299 rdfs:label "Johann Adam Hiller"@en ;
         wd:Q1350157,
         wd:Q14915627,
         wd:Q158852,
+        wd:Q16031530,
+        wd:Q16145150,
         wd:Q20198542,
         wd:Q2675537,
         wd:Q330679,
@@ -61855,9 +62107,6 @@ wd:Q433093 rdfs:label "Jane Marcet"@en ;
     wdt:P569 "1769-01-01"^^xsd:date ;
     wdt:P570 "1858-06-28"^^xsd:date ;
     schema:description "British writer of scientific books"@en .
-
-wd:Q43382 rdfs:label "Plymouth"@en ;
-    wdt:P625 "Point(-4.142222222 50.371388888)"^^geo:wktLiteral .
 
 wd:Q43668 rdfs:label "Louisville"@en ;
     wdt:P625 "Point(-85.751388888 38.256111111)"^^geo:wktLiteral .
@@ -62446,6 +62695,7 @@ wd:Q450236 rdfs:label "Roberto Matta"@en ;
         wd:Q1281618,
         wd:Q16947657,
         wd:Q1925963,
+        wd:Q2519376,
         wd:Q3391743,
         wd:Q42973,
         wd:Q483501,
@@ -62463,7 +62713,7 @@ wd:Q450236 rdfs:label "Roberto Matta"@en ;
     wdt:P569 "1911-11-11"^^xsd:date ;
     wdt:P570 "2002-11-23"^^xsd:date,
         "2002"^^xsd:gYear ;
-    schema:description "Chilean painter (1911-2002)"@en .
+    schema:description "Chilean painter (1911–2002)"@en .
 
 wd:Q451348 rdfs:label "Donald Winnicott"@en ;
     wdt:P106 wd:Q1919436,
@@ -62527,7 +62777,8 @@ wd:Q454945 rdfs:label "Charles Willson Peale"@en ;
     schema:description "American painter (1741–1827)"@en .
 
 wd:Q455212 rdfs:label "Johann Baptist Cramer"@en ;
-    wdt:P106 wd:Q2516866,
+    wdt:P106 wd:Q1231865,
+        wd:Q2516866,
         wd:Q36834,
         wd:Q43845,
         wd:Q486748 ;
@@ -63109,6 +63360,7 @@ wd:Q494125 rdfs:label "Chaville"@en ;
 
 wd:Q49760 rdfs:label "Peter Brook"@en ;
     wdt:P106 wd:Q10379007,
+        wd:Q1776724,
         wd:Q18814623,
         wd:Q2526255,
         wd:Q28054786,
@@ -63196,8 +63448,7 @@ wd:Q5121550 rdfs:label "Judaic scholar"@en .
 wd:Q5128980 rdfs:label "Claude Niépce"@en ;
     wdt:P106 wd:Q81096 ;
     wdt:P19 wd:Q203645 ;
-    wdt:P20 wd:Q1740301,
-        wd:Q21 ;
+    wdt:P20 wd:Q1740301 ;
     wdt:P213 "0000000066489962" ;
     wdt:P214 "32111920" ;
     wdt:P227 "120610159" ;
@@ -63651,7 +63902,7 @@ wd:Q547914 rdfs:label "Nelson Algren"@en ;
         wd:Q6625963 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Nelson%20Algren%20NYWTS.jpg> ;
     wdt:P19 wd:Q12439 ;
-    wdt:P20 wd:Q60 ;
+    wdt:P20 wd:Q3087814 ;
     wdt:P213 "000000012279062X" ;
     wdt:P214 "44294455" ;
     wdt:P227 "118644726" ;
@@ -63768,7 +64019,8 @@ wd:Q551512 rdfs:label "Claude Lanzmann"@en ;
         wd:Q4964182,
         wd:Q69423232 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Claude%20lanzmann.jpg> ;
-    wdt:P19 wd:Q212566 ;
+    wdt:P19 wd:Q212566,
+        wd:Q90 ;
     wdt:P20 wd:Q171689 ;
     wdt:P213 "0000000114786348" ;
     wdt:P214 "100268136" ;
@@ -63890,7 +64142,8 @@ wd:Q560488 rdfs:label "Jack Butler Yeats"@en ;
 
 wd:Q560792 rdfs:label "Allan Ramsay"@en ;
     wdt:P106 wd:Q1028181,
-        wd:Q15296811 ;
+        wd:Q15296811,
+        wd:Q483501 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Allan%20Ramsay%201713-1784.jpg> ;
     wdt:P19 wd:Q23436 ;
     wdt:P20 wd:Q179224 ;
@@ -64064,6 +64317,7 @@ wd:Q57235 rdfs:label "Clemens Brentano"@en ;
     wdt:P268 "12013292d" ;
     wdt:P3373 wd:Q57236 ;
     wdt:P569 "1778-09-08"^^xsd:date,
+        "1778-09-09"^^xsd:date,
         "1778"^^xsd:gYear ;
     wdt:P570 "1842-07-28"^^xsd:date,
         "1842"^^xsd:gYear ;
@@ -64257,6 +64511,7 @@ wd:Q58062 rdfs:label "Georg Forster"@en ;
         wd:Q3579035,
         wd:Q36180,
         wd:Q4773904,
+        wd:Q82955,
         wd:Q901402,
         wd:Q98544732 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Georg%20Forster.jpg> ;
@@ -64278,14 +64533,14 @@ wd:Q584301 rdfs:label "bassist"@en .
 wd:Q584443 rdfs:label "Berkeley"@en ;
     wdt:P625 "Point(-2.459 51.691)"^^geo:wktLiteral .
 
-wd:Q585 rdfs:label "Oslo"@en ;
-    wdt:P625 "Point(10.738888888 59.913333333)"^^geo:wktLiteral .
-
 wd:Q58577 rdfs:label "Werner von Siemens"@en ;
     wdt:P106 wd:Q131524,
         wd:Q151197,
+        wd:Q169470,
         wd:Q205375,
-        wd:Q66711686,
+        wd:Q43667137,
+        wd:Q5352191,
+        wd:Q6606110,
         wd:Q81096,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Wvs%201885.jpg> ;
@@ -64305,8 +64560,10 @@ wd:Q58577 rdfs:label "Werner von Siemens"@en ;
 
 wd:Q58588 rdfs:label "Johann Friedrich Blumenbach"@en ;
     wdt:P106 wd:Q10872101,
+        wd:Q1225716,
         wd:Q1622272,
         wd:Q1662561,
+        wd:Q18805,
         wd:Q2055046,
         wd:Q350979,
         wd:Q39631,
@@ -64443,7 +64700,8 @@ wd:Q5928 rdfs:label "Jimi Hendrix"@en ;
         wd:Q855091 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Jimi%20Hendrix%20%281967%29%20%28cropped%29.jpg> ;
     wdt:P19 wd:Q5083 ;
-    wdt:P20 wd:Q288781 ;
+    wdt:P20 wd:Q288781,
+        wd:Q84 ;
     wdt:P213 "0000000110259073" ;
     wdt:P214 "44485262" ;
     wdt:P227 "11854909X" ;
@@ -64501,7 +64759,9 @@ wd:Q60406 rdfs:label "Tobias Mayer"@en ;
         wd:Q1622272,
         wd:Q169470,
         wd:Q170790,
-        wd:Q1734662 ;
+        wd:Q1734662,
+        wd:Q19788990,
+        wd:Q901402 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Tobias%20Meyer%2C%20seul%20portrait%20en%20couleurs%20connu.jpg> ;
     wdt:P185 wd:Q122999 ;
     wdt:P19 wd:Q61890 ;
@@ -64531,6 +64791,8 @@ wd:Q60428 rdfs:label "Johann Wilhelm Hittorf"@en ;
     wdt:P569 "1824-03-27"^^xsd:date ;
     wdt:P570 "1914-11-28"^^xsd:date ;
     schema:description "German physicist (1824–1914)"@en .
+
+wd:Q60472581 rdfs:label "mining scientist"@en .
 
 wd:Q60528 rdfs:label "Helene Weigel"@en ;
     wdt:P106 wd:Q10800557,
@@ -64585,6 +64847,8 @@ wd:Q608293 rdfs:label "Woodstock"@en ;
 
 wd:Q60882192 rdfs:label "Canon"@en ;
     wdt:P625 "Point(-0.092222222 49.073888888)"^^geo:wktLiteral .
+
+wd:Q609016 rdfs:label "hofmeister"@en .
 
 wd:Q611644 rdfs:label "Catholic bishop"@en .
 
@@ -64743,8 +65007,10 @@ wd:Q623386 rdfs:label "ghostwriter"@en .
 wd:Q62377 rdfs:label "Carl Wilhelm Siemens"@en ;
     wdt:P106 wd:Q1326886,
         wd:Q18576582,
+        wd:Q18805,
         wd:Q205375,
         wd:Q43845,
+        wd:Q6606110,
         wd:Q81096 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm%20Siemens.jpg> ;
     wdt:P19 wd:Q1818291 ;
@@ -64769,14 +65035,19 @@ wd:Q626124 rdfs:label "La Porcherie"@en ;
     wdt:P625 "Point(1.544166666 45.580833333)"^^geo:wktLiteral .
 
 wd:Q63182 rdfs:label "Christian Gottlob Heyne"@en ;
-    wdt:P106 wd:Q13311320,
+    wdt:P106 wd:Q10527030,
+        wd:Q121594,
+        wd:Q13311320,
+        wd:Q13418253,
         wd:Q1622272,
         wd:Q16267607,
         wd:Q1792450,
         wd:Q182436,
+        wd:Q19788990,
         wd:Q2468727,
         wd:Q3621491,
-        wd:Q4773904 ;
+        wd:Q4773904,
+        wd:Q49757 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Gottlob%20Heyne%20Tischbein%201772.jpg> ;
     wdt:P19 wd:Q2795 ;
     wdt:P20 wd:Q3033 ;
@@ -64791,7 +65062,9 @@ wd:Q63182 rdfs:label "Christian Gottlob Heyne"@en ;
     schema:description "German classical philologist (1729-1812)"@en .
 
 wd:Q63747 rdfs:label "Adolph Strecker"@en ;
-    wdt:P106 wd:Q1622272,
+    wdt:P106 wd:Q121594,
+        wd:Q1622272,
+        wd:Q2055046,
         wd:Q593644 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Strecker%20Adolph%20bw.jpg> ;
     wdt:P184 wd:Q16571 ;
@@ -64823,8 +65096,7 @@ wd:Q642513 rdfs:label "John Giorno"@en ;
         wd:Q639669 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/John-Giorno.jpg> ;
     wdt:P19 wd:Q60 ;
-    wdt:P20 wd:Q11299,
-        wd:Q70923764 ;
+    wdt:P20 wd:Q70923764 ;
     wdt:P213 "0000000078296578" ;
     wdt:P214 "84168002" ;
     wdt:P227 "123070252" ;
@@ -64883,7 +65155,9 @@ wd:Q646225 rdfs:label "Woking"@en ;
     wdt:P625 "Point(-0.561111111 51.316111111)"^^geo:wktLiteral .
 
 wd:Q64773 rdfs:label "Johann Samuel König"@en ;
-    wdt:P106 wd:Q1622272,
+    wdt:P106 wd:Q121594,
+        wd:Q1622272,
+        wd:Q169470,
         wd:Q170790,
         wd:Q182436,
         wd:Q185351,
@@ -65070,8 +65344,6 @@ wd:Q6625 rdfs:label "Agen"@en ;
 wd:Q665489 rdfs:label "Royal Tunbridge Wells"@en ;
     wdt:P625 "Point(0.263 51.132)"^^geo:wktLiteral .
 
-wd:Q66711686 rdfs:label "railway engineer"@en .
-
 wd:Q6673651 rdfs:label "literary scholar"@en .
 
 wd:Q667640 rdfs:label "Johann Caspar Füssli"@en ;
@@ -65241,9 +65513,6 @@ wd:Q695239 rdfs:label "Ben Shahn"@en ;
     wdt:P802 wd:Q159566 ;
     schema:description "American painter, graphic designer and photographer of Lithuanian descent (1898–1969)"@en .
 
-wd:Q69961 rdfs:label "Muralto"@en ;
-    wdt:P625 "Point(8.8 46.166666666)"^^geo:wktLiteral .
-
 wd:Q702259 rdfs:label "Elberfeld"@en ;
     wdt:P625 "Point(7.149167 51.257222)"^^geo:wktLiteral .
 
@@ -65322,7 +65591,8 @@ wd:Q704585 rdfs:label "Johan Jongkind"@en ;
         wd:Q483501 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Johan%20Barthold%20Jongkind%2001.jpg> ;
     wdt:P19 wd:Q2063264 ;
-    wdt:P20 wd:Q864123 ;
+    wdt:P20 wd:Q1069745,
+        wd:Q864123 ;
     wdt:P213 "0000000081297424" ;
     wdt:P214 "51697804" ;
     wdt:P227 "118776398" ;
@@ -65416,7 +65686,8 @@ wd:Q7068 rdfs:label "Julien Offray de La Mettrie"@en ;
     schema:description "French physician and philosopher (1709–1751)"@en .
 
 wd:Q708011 rdfs:label "Jean-Antoine Chaptal"@en ;
-    wdt:P106 wd:Q593644,
+    wdt:P106 wd:Q39631,
+        wd:Q593644,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Antoine%20Chaptal%20%281756-1832%29%2C%20comte%20de%20Chanteloup.jpg> ;
     wdt:P184 wd:Q39607 ;
@@ -65442,7 +65713,8 @@ wd:Q70989 rdfs:label "Hugo Ball"@en ;
         wd:Q36180,
         wd:Q487596,
         wd:Q4964182,
-        wd:Q49757 ;
+        wd:Q49757,
+        wd:Q6430706 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Hugoball.jpg> ;
     wdt:P19 wd:Q14849 ;
     wdt:P20 wd:Q2629030,
@@ -65471,7 +65743,8 @@ wd:Q710199 rdfs:label "Stephen Heller"@en ;
     wdt:P227 "118773852" ;
     wdt:P244 "n81059795" ;
     wdt:P268 "13933185z" ;
-    wdt:P569 "1813-05-15"^^xsd:date ;
+    wdt:P569 "1813-05-15"^^xsd:date,
+        "1813-05-16"^^xsd:date ;
     wdt:P570 "1888-01-14"^^xsd:date ;
     schema:description "Classical pianist and composer (1813–1888)"@en .
 
@@ -65574,6 +65847,9 @@ wd:Q718406 rdfs:label "Tommaso Giordani"@en ;
 
 wd:Q719 rdfs:label "Saginaw"@en ;
     wdt:P625 "Point(-83.9500261 43.4199247)"^^geo:wktLiteral .
+
+wd:Q72259 rdfs:label "Portsmouth"@en ;
+    wdt:P625 "Point(-1.087222222 50.805833333)"^^geo:wktLiteral .
 
 wd:Q723621 rdfs:label "Paul Nizan"@en ;
     wdt:P106 wd:Q11774202,
@@ -65714,7 +65990,8 @@ wd:Q7351 rdfs:label "Robert Schumann"@en ;
         wd:Q36180,
         wd:Q36834,
         wd:Q4164507,
-        wd:Q486748 ;
+        wd:Q486748,
+        wd:Q61996872 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Robert-schumann.jpg> ;
     wdt:P19 wd:Q3778 ;
     wdt:P20 wd:Q153759 ;
@@ -65934,7 +66211,7 @@ wd:Q7546 rdfs:label "Ingmar Bergman"@en ;
 wd:Q755741 rdfs:label "Silver Spring"@en ;
     wdt:P625 "Point(-77.020791 39.002441)"^^geo:wktLiteral .
 
-wd:Q75845 rdfs:label "Friedrich Bessel"@en ;
+wd:Q75845 rdfs:label "Friedrich Wilhelm Bessel"@en ;
     wdt:P106 wd:Q11063,
         wd:Q116994205,
         wd:Q1622272,
@@ -65982,6 +66259,7 @@ wd:Q7608570 rdfs:label "Stephen Alexander"@en ;
     wdt:P1038 wd:Q157043 ;
     wdt:P106 wd:Q11063,
         wd:Q1622272,
+        wd:Q185351,
         wd:Q482980 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Stephen%20Alexander.png> ;
     wdt:P19 wd:Q331380 ;
@@ -66025,7 +66303,8 @@ wd:Q76360 rdfs:label "August Wilhelm von Hofmann"@en ;
     wdt:P244 "n83120540" ;
     wdt:P268 "125599798" ;
     wdt:P569 "1818-04-08"^^xsd:date ;
-    wdt:P570 "1892-05-05"^^xsd:date ;
+    wdt:P570 "1892-05-02"^^xsd:date,
+        "1892-05-05"^^xsd:date ;
     schema:description "German chemist (1818–1892)"@en .
 
 wd:Q76442 rdfs:label "Johann Christoph Gottsched"@en ;
@@ -66283,7 +66562,11 @@ wd:Q76966 rdfs:label "Johann Elert Bode"@en ;
 
 wd:Q77073 rdfs:label "Lothar Meyer"@en ;
     wdt:P106 wd:Q1622272,
-        wd:Q593644 ;
+        wd:Q169470,
+        wd:Q39631,
+        wd:Q4964182,
+        wd:Q593644,
+        wd:Q6051619 ;
     wdt:P1066 wd:Q76784 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Lothar%20Meyer%201883.jpg> ;
     wdt:P184 wd:Q71031 ;
@@ -66603,7 +66886,7 @@ wd:Q81130 rdfs:label "Anders Celsius"@en ;
     wdt:P569 "1701-11-11"^^xsd:date,
         "1701-12-08"^^xsd:date ;
     wdt:P570 "1744-05-06"^^xsd:date ;
-    schema:description "Swedish astronomer, physicist, and naturalist (1701-1744)"@en .
+    schema:description "Swedish astronomer, physicist, and naturalist (1701–1744)"@en .
 
 wd:Q812906 rdfs:label "Beaconsfield"@en ;
     wdt:P625 "Point(-0.634680555 51.600872222)"^^geo:wktLiteral .
@@ -66953,7 +67236,7 @@ wd:Q8814 rdfs:label "Augustin-Louis Cauchy"@en ;
         wd:Q169470,
         wd:Q170790,
         wd:Q81096 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Augustin-Louis%20Cauchy%201901.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/French%20School%20-%20Portrait%20of%20Augustin-Louis%20Cauchy%20%281789-1857%29.jpg> ;
     wdt:P19 wd:Q90 ;
     wdt:P20 wd:Q370498 ;
     wdt:P213 "0000000110293909" ;
@@ -67379,7 +67662,8 @@ wd:Q9695 rdfs:label "Henry Purcell"@en ;
     wdt:P1066 wd:Q311110 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Purcell%20by%20John%20Closterman.jpg> ;
     wdt:P19 wd:Q189960 ;
-    wdt:P20 wd:Q189960 ;
+    wdt:P20 wd:Q189960,
+        wd:Q84 ;
     wdt:P213 "0000000121188274" ;
     wdt:P214 "5118737" ;
     wdt:P227 "118742973" ;
@@ -67424,7 +67708,8 @@ wd:Q982251 rdfs:label "Samuel Palmer"@en ;
         wd:Q10862983,
         wd:Q11569986,
         wd:Q15296811,
-        wd:Q175151 ;
+        wd:Q175151,
+        wd:Q483501 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20Palmer%20-%20Self-Portrait%20-%20WGA16951.jpg> ;
     wdt:P19 wd:Q3046636 ;
     wdt:P20 wd:Q1851095 ;
@@ -67582,6 +67867,8 @@ wd:Q1045096 rdfs:label "South Kensington"@en ;
 wd:Q104853163 rdfs:label "meteorological observer"@en .
 
 wd:Q10498147 rdfs:label "scientific explorer"@en .
+
+wd:Q10527030 rdfs:label "humanist"@en .
 
 wd:Q105320 rdfs:label "Berthe Morisot"@en ;
     wdt:P1038 wd:Q40599 ;
@@ -67826,11 +68113,6 @@ wd:Q1192339 rdfs:label "Ewan MacColl"@en ;
     wdt:P569 "1915-01-25"^^xsd:date ;
     wdt:P570 "1989-10-22"^^xsd:date ;
     schema:description "British folk singer, songwriter, communist, labour activist, actor, poet, playwright, and record producer (1915–1989)"@en .
-
-wd:Q11935 rdfs:label "Locarno"@en ;
-    wdt:P625 "Point(8.799722222 46.166388888)"^^geo:wktLiteral .
-
-wd:Q12013238 rdfs:label "ophthalmologist"@en .
 
 wd:Q12038843 rdfs:label "seafarer"@en .
 
@@ -68188,9 +68470,6 @@ wd:Q1275943 rdfs:label "George Henry Lewes"@en ;
 
 wd:Q12765408 rdfs:label "epidemiologist"@en .
 
-wd:Q128147 rdfs:label "Kingston upon Hull"@en ;
-    wdt:P625 "Point(-0.3325 53.744444444)"^^geo:wktLiteral .
-
 wd:Q128560 rdfs:label "Graham Greene"@en ;
     wdt:P106 wd:Q18814623,
         wd:Q1930187,
@@ -68271,10 +68550,6 @@ wd:Q131761 rdfs:label "Humphry Davy"@en ;
     wdt:P802 wd:Q8750 ;
     schema:description "British chemist"@en .
 
-wd:Q132050 rdfs:label "governor"@en .
-
-wd:Q1326886 rdfs:label "electrical engineer"@en .
-
 wd:Q133054 rdfs:label "Sylvia Plath"@en ;
     wdt:P106 wd:Q11774202,
         wd:Q15296811,
@@ -68298,8 +68573,6 @@ wd:Q133054 rdfs:label "Sylvia Plath"@en ;
     wdt:P570 "1963-02-11"^^xsd:date ;
     wdt:P737 wd:Q981448 ;
     schema:description "American poet and writer (1932–1963)"@en .
-
-wd:Q13311320 rdfs:label "court counsel"@en .
 
 wd:Q1335 rdfs:label "Montevideo"@en ;
     wdt:P625 "Point(-56.191311111 -34.905916666)"^^geo:wktLiteral .
@@ -68705,8 +68978,6 @@ wd:Q154594 rdfs:label "Lucian Freud"@en ;
     wdt:P569 "1922-12-08"^^xsd:date ;
     wdt:P570 "2011-07-20"^^xsd:date ;
     schema:description "British painter and agravar (1922-2011)"@en .
-
-wd:Q15462162 rdfs:label "cultural historian"@en .
 
 wd:Q15472169 rdfs:label "patron of the arts"@en .
 
@@ -69584,6 +69855,9 @@ wd:Q18045619 rdfs:label "Timothy Quay"@en ;
 
 wd:Q18120029 rdfs:label "bibliophile"@en .
 
+wd:Q18125 rdfs:label "Manchester"@en ;
+    wdt:P625 "Point(-2.245277777 53.479444444)"^^geo:wktLiteral .
+
 wd:Q1813 rdfs:label "Saint-Tropez"@en ;
     wdt:P625 "Point(6.638611111 43.269722222)"^^geo:wktLiteral .
 
@@ -69850,8 +70124,10 @@ wd:Q194402 rdfs:label "Joshua Reynolds"@en ;
         wd:Q3391743,
         wd:Q36180 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Joshua%20Reynolds%20-%20Self-Portrait%20-%20Google%20Art%20Project%20%282315517%29FXD.jpg> ;
-    wdt:P19 wd:Q7205889 ;
-    wdt:P20 wd:Q84 ;
+    wdt:P19 wd:Q43382,
+        wd:Q7205889 ;
+    wdt:P20 wd:Q2500974,
+        wd:Q84 ;
     wdt:P213 "0000000108815237" ;
     wdt:P214 "27081216" ;
     wdt:P227 "118744771" ;
@@ -69934,7 +70210,8 @@ wd:Q202703 rdfs:label "Nicolas Louis de Lacaille"@en ;
     wdt:P227 "119174596" ;
     wdt:P244 "n86827895" ;
     wdt:P268 "12124353d" ;
-    wdt:P569 "1713-03-15"^^xsd:date ;
+    wdt:P569 "1713-03-15"^^xsd:date,
+        "1713-05-15"^^xsd:date ;
     wdt:P570 "1762-03-21"^^xsd:date ;
     wdt:P802 wd:Q39607 ;
     schema:description "French astronomer"@en .
@@ -70639,9 +70916,6 @@ wd:Q2467332 rdfs:label "Joseph-Michel Montgolfier"@en ;
     wdt:P570 "1810-06-26"^^xsd:date ;
     schema:description "French inventor, older of the 18th-century Montgolfier brothers"@en .
 
-wd:Q24826 rdfs:label "Liverpool"@en ;
-    wdt:P625 "Point(-2.991666666 53.407222222)"^^geo:wktLiteral .
-
 wd:Q2568679 rdfs:label "Wieland Herzfelde"@en ;
     wdt:P106 wd:Q1622272,
         wd:Q2516866,
@@ -70999,7 +71273,8 @@ wd:Q30572 rdfs:label "Friedrich Mohs"@en ;
         wd:Q1622272,
         wd:Q169470,
         wd:Q170790,
-        wd:Q18524075 ;
+        wd:Q18524075,
+        wd:Q60472581 ;
     wdt:P1066 wd:Q58751 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/FriedrichMohs.jpg> ;
     wdt:P184 wd:Q58751 ;
@@ -71283,11 +71558,15 @@ wd:Q313055 rdfs:label "Alfred Stieglitz"@en ;
         "1946"^^xsd:gYear ;
     schema:description "American photographer (1864–1946)"@en .
 
+wd:Q313189 rdfs:label "Schöneberg"@en ;
+    wdt:P625 "Point(13.349722222 52.483055555)"^^geo:wktLiteral .
+
 wd:Q313386 rdfs:label "Gilbert Ryle"@en ;
     wdt:P106 wd:Q4964182 ;
     wdt:P185 wd:Q215263 ;
     wdt:P19 wd:Q131491 ;
-    wdt:P20 wd:Q34217 ;
+    wdt:P20 wd:Q34217,
+        wd:Q852778 ;
     wdt:P213 "0000000108665160" ;
     wdt:P214 "7396707" ;
     wdt:P227 "118793845" ;
@@ -71483,7 +71762,8 @@ wd:Q318364 rdfs:label "Merce Cunningham"@en ;
         wd:Q639669,
         wd:Q805221 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Merce%20Cunningham%20April%2016%2C%201919-%20July%2026%2C%202009.png> ;
-    wdt:P19 wd:Q868700 ;
+    wdt:P19 wd:Q61,
+        wd:Q868700 ;
     wdt:P20 wd:Q60 ;
     wdt:P213 "0000000122804331" ;
     wdt:P214 "56747674" ;
@@ -71615,7 +71895,8 @@ wd:Q3365727 rdfs:label "Johan Ludwig Lund"@en ;
     wdt:P214 "47545665" ;
     wdt:P227 "129365785" ;
     wdt:P245 "500009556" ;
-    wdt:P569 "1777-10-16"^^xsd:date ;
+    wdt:P569 "1777-09-16"^^xsd:date,
+        "1777-10-16"^^xsd:date ;
     wdt:P570 "1867-03-03"^^xsd:date ;
     schema:description "Danish painter (1777-1867)"@en .
 
@@ -71671,6 +71952,7 @@ wd:Q34661 rdfs:label "Gustav Klimt"@en ;
         wd:Q1925963,
         wd:Q2079935,
         wd:Q20857490,
+        wd:Q483501,
         wd:Q5322166 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Klimt%20in%201887.jpg> ;
     wdt:P19 wd:Q687025 ;
@@ -71856,7 +72138,8 @@ wd:Q361386 rdfs:label "Edward Frankland"@en ;
     schema:description "English chemist (1825–1899)"@en .
 
 wd:Q362704 rdfs:label "Pierre-Narcisse Guérin"@en ;
-    wdt:P106 wd:Q1028181 ;
+    wdt:P106 wd:Q1028181,
+        wd:Q16947657 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Lef%C3%A8vre%2C%20Robert%20-%20Pierre%20Narcisse%20Gu%C3%A9rin.jpg> ;
     wdt:P19 wd:Q90 ;
     wdt:P20 wd:Q220 ;
@@ -71896,8 +72179,6 @@ wd:Q3640160 rdfs:label "marine biologist"@en .
 
 wd:Q3718 rdfs:label "Dakar"@en ;
     wdt:P625 "Point(-17.432 14.672555555)"^^geo:wktLiteral .
-
-wd:Q372436 rdfs:label "statesperson"@en .
 
 wd:Q372984 rdfs:label "Charles Lamb"@en ;
     wdt:P106 wd:Q15949613,
@@ -72105,6 +72386,9 @@ wd:Q38873 rdfs:label "Lou Andreas-Salomem"@en ;
         wd:Q9358 ;
     schema:description "German-Russian essayist, philosopher, and psychoanalyst (1861–1937)"@en .
 
+wd:Q39121 rdfs:label "Leeds"@en ;
+    wdt:P625 "Point(-1.543611111 53.7975)"^^geo:wktLiteral .
+
 wd:Q39818 rdfs:label "mime"@en .
 
 wd:Q39931 rdfs:label "Pierre-Auguste Renoir"@en ;
@@ -72119,6 +72403,7 @@ wd:Q39931 rdfs:label "Pierre-Auguste Renoir"@en ;
         wd:Q2079935,
         wd:Q20857490,
         wd:Q24056480,
+        wd:Q483501,
         wd:Q644687 ;
     wdt:P1066 wd:Q180278 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Auguste%20Renoir%2C%20uncropped%20image.jpg> ;
@@ -72226,7 +72511,8 @@ wd:Q41284 rdfs:label "John Dalton"@en ;
         wd:Q2374149,
         wd:Q593644 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/John%20Dalton.%20Line%20engraving%20by%20W.%20H.%20Worthington%2C%201823%2C%20afte%20Wellcome%20V0006489.jpg> ;
-    wdt:P19 wd:Q23360 ;
+    wdt:P19 wd:Q23360,
+        wd:Q5325377 ;
     wdt:P20 wd:Q18125 ;
     wdt:P213 "0000000083848146" ;
     wdt:P214 "56739674" ;
@@ -72281,8 +72567,6 @@ wd:Q41532 rdfs:label "Carl Jung"@en ;
 
 wd:Q41876 rdfs:label "Reims"@en ;
     wdt:P625 "Point(4.028611111 49.265277777)"^^geo:wktLiteral .
-
-wd:Q42603 rdfs:label "priest"@en .
 
 wd:Q42831 rdfs:label "Ivan Turgenev"@en ;
     wdt:P106 wd:Q12144794,
@@ -72357,10 +72641,11 @@ wd:Q433483 rdfs:label "Stefan Themerson"@en ;
     wdt:P570 "1988-09-06"^^xsd:date ;
     schema:description "Polish writer, philosopher and filmmaker (1910–1988)"@en .
 
+wd:Q43382 rdfs:label "Plymouth"@en ;
+    wdt:P625 "Point(-4.142222222 50.371388888)"^^geo:wktLiteral .
+
 wd:Q43453 rdfs:label "Plzeň"@en ;
     wdt:P625 "Point(13.3825 49.741388888)"^^geo:wktLiteral .
-
-wd:Q43667137 rdfs:label "railway engineer"@en .
 
 wd:Q439204 rdfs:label "H. L. Mencken"@en ;
     wdt:P106 wd:Q11774202,
@@ -72774,7 +73059,8 @@ wd:Q46633 rdfs:label "Charles Babbage"@en ;
         wd:Q82594 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Babbage%20-%201860.jpg> ;
     wdt:P19 wd:Q1231883 ;
-    wdt:P20 wd:Q123634 ;
+    wdt:P20 wd:Q123634,
+        wd:Q84 ;
     wdt:P213 "0000000108645872" ;
     wdt:P214 "4963723" ;
     wdt:P227 "118505459" ;
@@ -72862,7 +73148,8 @@ wd:Q472639 rdfs:label "William Jackson Hooker"@en ;
         wd:Q98544732 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/William%20Jackson%20Hooker%20by%20Spiridione%20Gambardella.jpg> ;
     wdt:P19 wd:Q130191 ;
-    wdt:P20 wd:Q1740301 ;
+    wdt:P20 wd:Q1740301,
+        wd:Q390583 ;
     wdt:P213 "0000000121311746" ;
     wdt:P214 "46874997" ;
     wdt:P227 "11698094X" ;
@@ -72888,13 +73175,13 @@ wd:Q47434 rdfs:label "Edmond Halley"@en ;
         wd:Q4964182 ;
     wdt:P1066 wd:Q242388,
         wd:Q46830 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Edmond%20Halley%20072.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Edmund%20Halley.jpg> ;
     wdt:P184 wd:Q242388,
         wd:Q46830 ;
     wdt:P19 wd:Q2146341 ;
     wdt:P20 wd:Q179385 ;
     wdt:P213 "0000000080777282" ;
-    wdt:P214 "71400665" ;
+    wdt:P214 "7161451273564100043" ;
     wdt:P227 "118720066" ;
     wdt:P244 "n50018459" ;
     wdt:P268 "119960783" ;
@@ -73040,7 +73327,7 @@ wd:Q511841 rdfs:label "Giovanni Battista Morgagni"@en ;
         wd:Q2055046,
         wd:Q3368718,
         wd:Q39631 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Morgagni%20portrait.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Contemporary%20Portrait%20of%20Giovanni%20Battista%20Morgagni.jpg> ;
     wdt:P184 wd:Q603325 ;
     wdt:P185 wd:Q605096 ;
     wdt:P19 wd:Q13367 ;
@@ -73134,7 +73421,8 @@ wd:Q544485 rdfs:label "Virgil Thomson"@en ;
 
 wd:Q545047 rdfs:label "James McKeen Cattell"@en ;
     wdt:P106 wd:Q1622272,
-        wd:Q212980 ;
+        wd:Q212980,
+        wd:Q2516866 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/James%20McKeen%20Cattell.jpg> ;
     wdt:P184 wd:Q75814 ;
     wdt:P185 wd:Q309765 ;
@@ -73402,6 +73690,7 @@ wd:Q57281 rdfs:label "August Wilhelm von Schlegel"@en ;
         wd:Q17337766,
         wd:Q1792450,
         wd:Q18524037,
+        wd:Q19788990,
         wd:Q214917,
         wd:Q2504617,
         wd:Q333634,
@@ -73421,7 +73710,8 @@ wd:Q57281 rdfs:label "August Wilhelm von Schlegel"@en ;
     wdt:P244 "n50004731" ;
     wdt:P268 "121630922" ;
     wdt:P3373 wd:Q157271 ;
-    wdt:P569 "1767-09-08"^^xsd:date,
+    wdt:P569 "1767-09-05"^^xsd:date,
+        "1767-09-08"^^xsd:date,
         "1767"^^xsd:gYear ;
     wdt:P570 "1845-05-12"^^xsd:date ;
     schema:description "German poet, translator, critic, and writer (1767–1845)"@en .
@@ -73491,6 +73781,9 @@ wd:Q58068 rdfs:label "Johann Georg Gmelin"@en ;
     schema:description "German and Russian scientist (1709-1755)"@en .
 
 wd:Q58481158 rdfs:label "print collector"@en .
+
+wd:Q585 rdfs:label "Oslo"@en ;
+    wdt:P625 "Point(10.738888888 59.913333333)"^^geo:wktLiteral .
 
 wd:Q589182 rdfs:label "Rutherford"@en ;
     wdt:P625 "Point(-74.106 40.8203)"^^geo:wktLiteral .
@@ -73982,6 +74275,9 @@ wd:Q698066 rdfs:label "Sigismund von Neukomm"@en ;
         "1858-04-09"^^xsd:date ;
     schema:description "Austrian composer and pianist (1778–1858)"@en .
 
+wd:Q69961 rdfs:label "Muralto"@en ;
+    wdt:P625 "Point(8.8 46.166666666)"^^geo:wktLiteral .
+
 wd:Q705282 rdfs:label "Raymond Duchamp-Villon"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q1281618 ;
@@ -74094,9 +74390,6 @@ wd:Q722347 rdfs:label "Walter J. Ong"@en ;
     wdt:P570 "2003-08-12"^^xsd:date ;
     schema:description "American philosopher and historian (1912–2003)"@en .
 
-wd:Q72259 rdfs:label "Portsmouth"@en ;
-    wdt:P625 "Point(-1.087222222 50.805833333)"^^geo:wktLiteral .
-
 wd:Q7229 rdfs:label "Mary-Anne Paulzzze Lavoisier"@en ;
     wdt:P106 wd:Q18805,
         wd:Q333634,
@@ -74120,7 +74413,8 @@ wd:Q7229 rdfs:label "Mary-Anne Paulzzze Lavoisier"@en ;
     schema:description "French chemist and painter (1758-1836)"@en .
 
 wd:Q723701 rdfs:label "Marcel Griaule"@en ;
-    wdt:P106 wd:Q2083925,
+    wdt:P106 wd:Q15936497,
+        wd:Q2083925,
         wd:Q4773904 ;
     wdt:P1066 wd:Q295393 ;
     wdt:P1327 wd:Q1106713 ;
@@ -74485,6 +74779,7 @@ wd:Q76556 rdfs:label "Richard Dedekind"@en ;
 wd:Q76707 rdfs:label "Wilhelm Eduard Weber"@en ;
     wdt:P106 wd:Q1622272,
         wd:Q169470,
+        wd:Q19788990,
         wd:Q4964182 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm%20Eduard%20Weber%20IIa.jpg> ;
     wdt:P19 wd:Q6837 ;
@@ -74523,7 +74818,7 @@ wd:Q76726 rdfs:label "Peter Behrens"@en ;
         wd:Q644687,
         wd:Q739437 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Behrens%20by%20Rudolf%20D%C3%BChrkoop%20-%20MKG.jpg> ;
-    wdt:P19 wd:Q1055 ;
+    wdt:P19 wd:Q1564 ;
     wdt:P20 wd:Q64 ;
     wdt:P213 "0000000109165301" ;
     wdt:P214 "74643773" ;
@@ -74851,8 +75146,6 @@ wd:Q82122 rdfs:label "Jean-Baptiste de Lamarck"@en ;
     wdt:P570 "1829-12-18"^^xsd:date ;
     schema:description "French naturalist (1744-1829)"@en .
 
-wd:Q83307 rdfs:label "minister"@en .
-
 wd:Q83326 rdfs:label "Béla Bartók"@en ;
     wdt:P106 wd:Q14915627,
         wd:Q16145150,
@@ -74935,14 +75228,15 @@ wd:Q8755 rdfs:label "Colin MacLaurin"@en ;
         wd:Q170790 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Colin%20maclaurin.jpg> ;
     wdt:P185 wd:Q192927 ;
-    wdt:P19 wd:Q66768461 ;
+    wdt:P19 wd:Q15238475 ;
     wdt:P20 wd:Q23436 ;
     wdt:P213 "0000000083440896" ;
     wdt:P214 "61658346" ;
     wdt:P227 "117517747" ;
     wdt:P244 "n82134386" ;
     wdt:P268 "12534513m" ;
-    wdt:P569 "1698"^^xsd:gYear ;
+    wdt:P569 "1698-02-01"^^xsd:date,
+        "1698"^^xsd:gYear ;
     wdt:P570 "1746-06-14"^^xsd:date ;
     wdt:P802 wd:Q192927 ;
     schema:description "Scottish mathematician (1698–1746)"@en .
@@ -75292,13 +75586,16 @@ wd:Q10873124 rdfs:label "chess player"@en .
 
 wd:Q109120509 rdfs:label "zoological collector"@en .
 
-wd:Q1113838 rdfs:label "climatologist"@en .
-
 wd:Q11486702 rdfs:label "architectural historian"@en .
 
 wd:Q11499929 rdfs:label "man of letters"@en .
 
 wd:Q1183704 rdfs:label "decorative painter"@en .
+
+wd:Q11935 rdfs:label "Locarno"@en ;
+    wdt:P625 "Point(8.799722222 46.166388888)"^^geo:wktLiteral .
+
+wd:Q12013238 rdfs:label "ophthalmologist"@en .
 
 wd:Q1203 rdfs:label "John Lennon"@en ;
     wdt:P106 wd:Q10774753,
@@ -75448,6 +75745,9 @@ wd:Q1249210 rdfs:label "Edmond de Goncourt"@en ;
 
 wd:Q12797895 rdfs:label "occultist"@en .
 
+wd:Q128147 rdfs:label "Kingston upon Hull"@en ;
+    wdt:P625 "Point(-0.3325 53.744444444)"^^geo:wktLiteral .
+
 wd:Q12902372 rdfs:label "flautist"@en .
 
 wd:Q1297719 rdfs:label "moralist"@en .
@@ -75518,6 +75818,10 @@ wd:Q131861 rdfs:label "Sergei Rachmaninoff"@en ;
     wdt:P570 "1943-03-28"^^xsd:date ;
     schema:description "Russian composer, pianist and conductor (1873–1943)"@en .
 
+wd:Q132050 rdfs:label "governor"@en .
+
+wd:Q1326886 rdfs:label "electrical engineer"@en .
+
 wd:Q132805 rdfs:label "Thomas Hardy"@en ;
     wdt:P106 wd:Q28389,
         wd:Q36180,
@@ -75538,6 +75842,8 @@ wd:Q132805 rdfs:label "Thomas Hardy"@en ;
     wdt:P570 "1928-01-11"^^xsd:date,
         "1928"^^xsd:gYear ;
     schema:description "English novelist and poet (1840–1928)"@en .
+
+wd:Q13311320 rdfs:label "court counsel"@en .
 
 wd:Q133855 rdfs:label "Guillaume Apollinaire"@en ;
     wdt:P106 wd:Q10798782,
@@ -75581,8 +75887,6 @@ wd:Q1340 rdfs:label "Antonio Vivaldi"@en ;
     wdt:P570 "1741-07-28"^^xsd:date ;
     wdt:P737 wd:Q164475 ;
     schema:description "Italian composer and violinist (1678–1741)"@en .
-
-wd:Q1340643 rdfs:label "master builder"@en .
 
 wd:Q135216826 rdfs:label "translator of William Shakespeare"@en .
 
@@ -75772,6 +76076,8 @@ wd:Q153232 rdfs:label "Jean Le Rond d'Alembert"@en ;
     wdt:P569 "1717-11-16"^^xsd:date ;
     wdt:P570 "1783-10-29"^^xsd:date ;
     schema:description "French mathematician, mechanician, physicist, philosopher and music theorist (1717-1783)"@en .
+
+wd:Q15462162 rdfs:label "cultural historian"@en .
 
 wd:Q154842 rdfs:label "Max Ernst"@en ;
     wdt:P106 wd:Q1028181,
@@ -76004,6 +76310,8 @@ wd:Q159758 rdfs:label "J. M. W. Turner"@en ;
     wdt:P570 "1851-12-19"^^xsd:date ;
     schema:description "English painter and draftsman (c.1775–1851)"@en .
 
+wd:Q15994177 rdfs:label "political theorist"@en .
+
 wd:Q161741 rdfs:label "1st arrondissement of Paris"@en ;
     wdt:P625 "Point(2.342059 48.859947)"^^geo:wktLiteral .
 
@@ -76207,9 +76515,6 @@ wd:Q179109 rdfs:label "Roland Barthes"@en ;
 
 wd:Q179351 rdfs:label "City of Westminster"@en ;
     wdt:P625 "Point(-0.137222222 51.4975)"^^geo:wktLiteral .
-
-wd:Q179385 rdfs:label "Greenwich"@en ;
-    wdt:P625 "Point(0.0 51.48)"^^geo:wktLiteral .
 
 wd:Q180819 rdfs:label "Lev Vygotsky"@en ;
     wdt:P106 wd:Q1231865,
@@ -76529,8 +76834,6 @@ wd:Q207718 rdfs:label "Isaac Barrow"@en ;
     wdt:P802 wd:Q935 ;
     schema:description "English Christian theologian, and mathematician (1630-1677)"@en .
 
-wd:Q20826540 rdfs:label "scholar"@en .
-
 wd:Q2090 rdfs:label "Nuremberg"@en ;
     wdt:P625 "Point(11.0775 49.453888888)"^^geo:wktLiteral .
 
@@ -76561,7 +76864,7 @@ wd:Q209684 rdfs:label "John Field"@en ;
     wdt:P569 "1782-07-26"^^xsd:date ;
     wdt:P570 "1837-01-23"^^xsd:date ;
     wdt:P802 wd:Q181885 ;
-    schema:description "Irish pianist, composer, and teacher"@en .
+    schema:description "Irish pianist, composer, and teacher (1782-1837)"@en .
 
 wd:Q2119 rdfs:label "Mannheim"@en ;
     wdt:P625 "Point(8.466111111 49.487777777)"^^geo:wktLiteral .
@@ -76589,7 +76892,7 @@ wd:Q214969 rdfs:label "Willard Van Orman Quine"@en ;
     wdt:P268 "119209013" ;
     wdt:P569 "1908-06-25"^^xsd:date ;
     wdt:P570 "2000-12-25"^^xsd:date ;
-    schema:description "American philosopher and logician (1900–2000)"@en .
+    schema:description "American philosopher and logician (1908–2000)"@en .
 
 wd:Q215556 rdfs:label "Paul Dukas"@en ;
     wdt:P106 wd:Q1231865,
@@ -76678,6 +76981,7 @@ wd:Q219551 rdfs:label "Ferruccio Busoni"@en ;
         wd:Q36834,
         wd:Q486748,
         wd:Q55960555,
+        wd:Q61996872,
         wd:Q639669 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/FerruccioBusoni1913.jpg> ;
     wdt:P19 wd:Q6697 ;
@@ -76781,7 +77085,8 @@ wd:Q242388 rdfs:label "John Flamsteed"@en ;
     wdt:P1066 wd:Q935 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/John%20Flamsteed%20%28Gem%C3%A4lde%29.jpg> ;
     wdt:P19 wd:Q2458566 ;
-    wdt:P20 wd:Q5000662 ;
+    wdt:P20 wd:Q179385,
+        wd:Q5000662 ;
     wdt:P213 "0000000083889028" ;
     wdt:P214 "64164356" ;
     wdt:P227 "119325748" ;
@@ -76794,10 +77099,14 @@ wd:Q242388 rdfs:label "John Flamsteed"@en ;
 
 wd:Q24262584 rdfs:label "Bible translator"@en .
 
+wd:Q24826 rdfs:label "Liverpool"@en ;
+    wdt:P625 "Point(-2.991666666 53.407222222)"^^geo:wktLiteral .
+
 wd:Q252311 rdfs:label "Farkas Bolyai"@en ;
     wdt:P106 wd:Q11063,
         wd:Q170790,
         wd:Q205375,
+        wd:Q36180,
         wd:Q49757 ;
     wdt:P1327 wd:Q6722 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Farkas%20Bolyai.jpg> ;
@@ -76841,7 +77150,8 @@ wd:Q272512 rdfs:label "Joseph Black"@en ;
     wdt:P244 "n50008556" ;
     wdt:P268 "130067797" ;
     wdt:P569 "1728-04-16"^^xsd:date ;
-    wdt:P570 "1799-12-06"^^xsd:date ;
+    wdt:P570 "1799-11-10"^^xsd:date,
+        "1799-12-06"^^xsd:date ;
     wdt:P802 wd:Q656478 ;
     schema:description "Scottish physicist and chemist (1728–1799)"@en .
 
@@ -76943,8 +77253,12 @@ wd:Q3126 rdfs:label "Erlangen"@en ;
     wdt:P625 "Point(11.005 49.5925)"^^geo:wktLiteral .
 
 wd:Q312788 rdfs:label "Nicola Porpora"@en ;
-    wdt:P106 wd:Q16145150,
-        wd:Q36834 ;
+    wdt:P106 wd:Q1002228,
+        wd:Q158852,
+        wd:Q16145150,
+        wd:Q215793,
+        wd:Q36834,
+        wd:Q7939609 ;
     wdt:P1066 wd:Q1339827 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Nicola%20Antonio%20Porpora.jpg> ;
     wdt:P19 wd:Q2634 ;
@@ -77133,16 +77447,16 @@ wd:Q34739 rdfs:label "Dayton"@en ;
 
 wd:Q34787 rdfs:label "Friedrich Engels"@en ;
     wdt:P106 wd:Q131524,
-        wd:Q15994177,
         wd:Q188094,
         wd:Q1930187,
         wd:Q201788,
         wd:Q2306091,
         wd:Q28692502,
+        wd:Q30083730,
         wd:Q3242115,
         wd:Q36180,
-        wd:Q482980,
-        wd:Q4964182 ;
+        wd:Q4964182,
+        wd:Q6051619 ;
     wdt:P1327 wd:Q9061 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Engels%20portrait%20%28cropped%29.jpg> ;
     wdt:P19 wd:Q153974 ;
@@ -77187,6 +77501,8 @@ wd:Q351394 rdfs:label "Felip Pedrell"@en ;
 wd:Q36091 rdfs:label "Minneapolis"@en ;
     wdt:P625 "Point(-93.269166666 44.981944444)"^^geo:wktLiteral .
 
+wd:Q372436 rdfs:label "statesperson"@en .
+
 wd:Q379219 rdfs:label "Pierre Varignon"@en ;
     wdt:P106 wd:Q121594,
         wd:Q1622272,
@@ -77208,9 +77524,6 @@ wd:Q379219 rdfs:label "Pierre Varignon"@en ;
     wdt:P570 "1722-12-23"^^xsd:date ;
     wdt:P802 wd:Q310779 ;
     schema:description "French mathematician"@en .
-
-wd:Q39121 rdfs:label "Leeds"@en ;
-    wdt:P625 "Point(-1.543611111 53.7975)"^^geo:wktLiteral .
 
 wd:Q39297398 rdfs:label "Utrecht"@en ;
     wdt:P625 "Point(5.12222 52.09083)"^^geo:wktLiteral .
@@ -77319,6 +77632,8 @@ wd:Q42299 rdfs:label "Bernhard Riemann"@en ;
 
 wd:Q42462 rdfs:label "York"@en ;
     wdt:P625 "Point(-1.083333333 53.95)"^^geo:wktLiteral .
+
+wd:Q42603 rdfs:label "priest"@en .
 
 wd:Q42807 rdfs:label "Nîmes"@en ;
     wdt:P625 "Point(4.359722222 43.838333333)"^^geo:wktLiteral .
@@ -77442,7 +77757,9 @@ wd:Q44481 rdfs:label "Pierre-Simon Laplace"@en ;
     schema:description "French mathematician and astronomer (1749–1827)"@en .
 
 wd:Q445970 rdfs:label "David Gilly"@en ;
-    wdt:P106 wd:Q42973 ;
+    wdt:P106 wd:Q1340643,
+        wd:Q1734662,
+        wd:Q42973 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/David%20Gilly.jpg> ;
     wdt:P19 wd:Q16008 ;
     wdt:P20 wd:Q64 ;
@@ -77554,7 +77871,8 @@ wd:Q45970 rdfs:label "Czesław Miłosz"@en ;
     wdt:P227 "118733974" ;
     wdt:P244 "n50033350" ;
     wdt:P268 "11916194z" ;
-    wdt:P569 "1911-06-30"^^xsd:date ;
+    wdt:P569 "1911-01-30"^^xsd:date,
+        "1911-06-30"^^xsd:date ;
     wdt:P570 "2004-08-14"^^xsd:date ;
     wdt:P737 wd:Q157309,
         wd:Q185832,
@@ -77722,8 +78040,7 @@ wd:Q490381 rdfs:label "Michael Haydn"@en ;
     wdt:P244 "n79124588" ;
     wdt:P268 "13895054z" ;
     wdt:P3373 wd:Q7349 ;
-    wdt:P569 "1737-09-14"^^xsd:date,
-        "1737"^^xsd:gYear ;
+    wdt:P569 "1737"^^xsd:gYear ;
     wdt:P570 "1806-08-10"^^xsd:date ;
     wdt:P802 wd:Q154812,
         wd:Q698066 ;
@@ -77898,8 +78215,6 @@ wd:Q518945 rdfs:label "Enrico Cecchetti"@en ;
 wd:Q523240 rdfs:label "Concord"@en ;
     wdt:P625 "Point(-71.349444444 42.460277777)"^^geo:wktLiteral .
 
-wd:Q5352191 rdfs:label "technician"@en .
-
 wd:Q546 rdfs:label "Trieste"@en ;
     wdt:P625 "Point(13.770277777 45.650277777)"^^geo:wktLiteral .
 
@@ -77965,12 +78280,15 @@ wd:Q573120 rdfs:label "Jean Wahl"@en ;
 
 wd:Q57554 rdfs:label "Georg Christoph Lichtenberg"@en ;
     wdt:P106 wd:Q11063,
+        wd:Q121594,
         wd:Q1297719,
         wd:Q1622272,
         wd:Q169470,
         wd:Q170790,
+        wd:Q18805,
         wd:Q36180,
-        wd:Q4964182 ;
+        wd:Q4964182,
+        wd:Q49757 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Georg%20Christoph%20Lichtenberg.jpg> ;
     wdt:P185 wd:Q6694 ;
     wdt:P19 wd:Q569633 ;
@@ -78073,7 +78391,8 @@ wd:Q61996187 rdfs:label "classical pianist"@en .
 
 wd:Q62973 rdfs:label "Friedrich Gilly"@en ;
     wdt:P106 wd:Q289612,
-        wd:Q42973 ;
+        wd:Q42973,
+        wd:Q56447246 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Bildnis%20des%20Architekten%20Friedrich%20Gilly%20%281772-1800%29.png> ;
     wdt:P19 wd:Q878458 ;
     wdt:P20 wd:Q384544 ;
@@ -78105,6 +78424,7 @@ wd:Q691234 rdfs:label "Carl Schmidt"@en ;
     wdt:P106 wd:Q105186,
         wd:Q121594,
         wd:Q1622272,
+        wd:Q19788990,
         wd:Q2055046,
         wd:Q2114605,
         wd:Q39631,
@@ -78148,7 +78468,7 @@ wd:Q69776 rdfs:label "Germaine Krull"@en ;
     schema:description "German photographer (1897–1985)"@en .
 
 wd:Q6986 rdfs:label "Gotha"@en ;
-    wdt:P625 "Point(10.718333333 50.948888888)"^^geo:wktLiteral .
+    wdt:P625 "Point(10.701388888 50.949444444)"^^geo:wktLiteral .
 
 wd:Q7085 rdfs:label "Niels Bohr"@en ;
     wdt:P106 wd:Q1622272,
@@ -78284,7 +78604,7 @@ wd:Q7286 rdfs:label "Émilie du Châtelet"@en ;
         wd:Q4964182 ;
     wdt:P1066 wd:Q164374,
         wd:Q28937 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Emilie%20Chatelet%20portrait%20by%20Latour.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Tonnelier%20de%20Breteuil%2C%20Emilie.jpg> ;
     wdt:P19 wd:Q90 ;
     wdt:P20 wd:Q208794 ;
     wdt:P213 "0000000083447828" ;
@@ -78298,7 +78618,7 @@ wd:Q7286 rdfs:label "Émilie du Châtelet"@en ;
     wdt:P737 wd:Q9047,
         wd:Q9068,
         wd:Q935 ;
-    schema:description "Era chiná physicist, and author (1706-1749)"@en .
+    schema:description "French mathematician, physicist, and author (1706-1749)"@en .
 
 wd:Q7374 rdfs:label "Alfred Hitchcock"@en ;
     wdt:P106 wd:Q10800557,
@@ -78351,7 +78671,8 @@ wd:Q76420 rdfs:label "Georg Cantor"@en ;
 wd:Q76564 rdfs:label "Carl Gustav Jacob Jacobi"@en ;
     wdt:P106 wd:Q1622272,
         wd:Q169470,
-        wd:Q170790 ;
+        wd:Q170790,
+        wd:Q3243461 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Gustav%20Jacob%20Jacobi%20portrait%201843%20%28cropped%29.jpg> ;
     wdt:P185 wd:Q60397,
         wd:Q65205 ;
@@ -78373,11 +78694,14 @@ wd:Q76576 rdfs:label "Friedrich Schleiermacher"@en ;
         wd:Q1234713,
         wd:Q13416354,
         wd:Q1622272,
+        wd:Q19788990,
         wd:Q2374149,
         wd:Q333634,
         wd:Q36180,
         wd:Q432386,
-        wd:Q4964182 ;
+        wd:Q4964182,
+        wd:Q6051619,
+        wd:Q88200593 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Daniel%20Ernst%20Schleiermacher.jpg> ;
     wdt:P19 wd:Q1799 ;
     wdt:P20 wd:Q64 ;
@@ -78564,9 +78888,11 @@ wd:Q77888 rdfs:label "Wilhelm von Humboldt"@en ;
         wd:Q1930187,
         wd:Q193391,
         wd:Q201788,
+        wd:Q20826540,
         wd:Q333634,
         wd:Q36180,
         wd:Q37226,
+        wd:Q372436,
         wd:Q4773904,
         wd:Q4964182,
         wd:Q82955,
@@ -78586,9 +78912,6 @@ wd:Q77888 rdfs:label "Wilhelm von Humboldt"@en ;
     wdt:P570 "1835-04-08"^^xsd:date,
         "1835"^^xsd:gYear ;
     schema:description "Prussian philosopher, government official, diplomat, and educator (1767–1835)"@en .
-
-wd:Q784536 rdfs:label "Auteuil"@en ;
-    wdt:P625 "Point(2.266666666 48.85)"^^geo:wktLiteral .
 
 wd:Q78485 rdfs:label "Anna Freud"@en ;
     wdt:P1038 wd:Q154594 ;
@@ -78770,6 +79093,8 @@ wd:Q83297 rdfs:label "John William Strutt"@en ;
     wdt:P570 "1919-06-30"^^xsd:date ;
     schema:description "English physicist (1842–1919)"@en .
 
+wd:Q83307 rdfs:label "minister"@en .
+
 wd:Q83331 rdfs:label "Louis de Broglie"@en ;
     wdt:P106 wd:Q169470 ;
     wdt:P1066 wd:Q18443 ;
@@ -78810,7 +79135,10 @@ wd:Q83598 rdfs:label "Hermann Joseph Muller"@en ;
     schema:description "American biologist (1890–1967)"@en .
 
 wd:Q84250 rdfs:label "Josef Hoffmann"@en ;
-    wdt:P106 wd:Q11455387,
+    wdt:P106 wd:Q1028181,
+        wd:Q103893954,
+        wd:Q11455387,
+        wd:Q11479517,
         wd:Q1281618,
         wd:Q15296811,
         wd:Q1622272,
@@ -78951,8 +79279,6 @@ wd:Q9381 rdfs:label "Adam Smith"@en ;
     wdt:P737 wd:Q13575 ;
     schema:description "Scottish moral philosopher and political economist (1723–1790)"@en .
 
-wd:Q978044 rdfs:label "executive"@en .
-
 wd:Q986210 rdfs:label "Englewood"@en ;
     wdt:P625 "Point(-73.975801 40.893343)"^^geo:wktLiteral .
 
@@ -78963,13 +79289,13 @@ wd:Q990145 rdfs:label "Clarksdale"@en ;
 
 wd:Q10297252 rdfs:label "crime fiction writer"@en .
 
-wd:Q103893954 rdfs:label "interior architect"@en .
-
 wd:Q10497074 rdfs:label "military flight engineer"@en .
 
 wd:Q105652947 rdfs:label "soul musician"@en .
 
 wd:Q10669499 rdfs:label "naval officer"@en .
+
+wd:Q1113838 rdfs:label "climatologist"@en .
 
 wd:Q1214796 rdfs:label "double-bassist"@en .
 
@@ -79057,6 +79383,8 @@ wd:Q1339827 rdfs:label "Gaetano Greco"@en ;
         wd:Q312788,
         wd:Q314221 ;
     schema:description "Italian composer"@en .
+
+wd:Q1340643 rdfs:label "master builder"@en .
 
 wd:Q1350189 rdfs:label "Egyptologist"@en .
 
@@ -79211,8 +79539,6 @@ wd:Q15432439 rdfs:label "garden designer"@en .
 wd:Q155647 rdfs:label "astrologer"@en .
 
 wd:Q15623737 rdfs:label "glaciologist"@en .
-
-wd:Q15994177 rdfs:label "political theorist"@en .
 
 wd:Q160640 rdfs:label "Raymond Aron"@en ;
     wdt:P106 wd:Q121594,
@@ -79386,6 +79712,9 @@ wd:Q1779 rdfs:label "Louis Armstrong"@en ;
 wd:Q1792 rdfs:label "Gdańsk"@en ;
     wdt:P625 "Point(18.6540233 54.3482907)"^^geo:wktLiteral .
 
+wd:Q179385 rdfs:label "Greenwich"@en ;
+    wdt:P625 "Point(0.0 51.48)"^^geo:wktLiteral .
+
 wd:Q180727 rdfs:label "John Cage"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q14915627,
@@ -79435,6 +79764,7 @@ wd:Q184735 rdfs:label "Bernard Bolzano"@en ;
         wd:Q21550346,
         wd:Q250867,
         wd:Q37226,
+        wd:Q42603,
         wd:Q4964182 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/BBolzano.jpg> ;
     wdt:P184 wd:Q213783 ;
@@ -79659,6 +79989,8 @@ wd:Q208230 rdfs:label "Claude Bernard"@en ;
     wdt:P570 "1878-02-10"^^xsd:date ;
     wdt:P737 wd:Q263387 ;
     schema:description "French physiologist (1813-1878)"@en .
+
+wd:Q20826540 rdfs:label "scholar"@en .
 
 wd:Q228822 rdfs:label "Ruth Benedict"@en ;
     wdt:P106 wd:Q4773904 ;
@@ -80065,6 +80397,8 @@ wd:Q435674 rdfs:label "Antoine de Jussieu"@en ;
     wdt:P802 wd:Q43273 ;
     schema:description "French botanist (1686-1758)"@en .
 
+wd:Q43667137 rdfs:label "railway engineer"@en .
+
 wd:Q46373 rdfs:label "Edgar Degas"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q11569986,
@@ -80101,9 +80435,11 @@ wd:Q47152 rdfs:label "Mary Shelley"@en ;
         wd:Q6625963,
         wd:Q864380 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Rothwell%20%281800-1868%29%20-%20Mary%20Wollstonecraft%20Shelley%20-%20NPG%201235%20-%20National%20Portrait%20Gallery.jpg> ;
-    wdt:P19 wd:Q149573 ;
+    wdt:P19 wd:Q149573,
+        wd:Q84 ;
     wdt:P20 wd:Q170478,
-        wd:Q2962865 ;
+        wd:Q2962865,
+        wd:Q84 ;
     wdt:P213 "0000000120981238" ;
     wdt:P214 "6293" ;
     wdt:P22 wd:Q188569 ;
@@ -80145,7 +80481,8 @@ wd:Q50020 rdfs:label "John Stuart Mill"@en ;
     wdt:P244 "n79007044" ;
     wdt:P268 "11916111f" ;
     wdt:P569 "1806-05-20"^^xsd:date ;
-    wdt:P570 "1873-05-08"^^xsd:date ;
+    wdt:P570 "1873-05-07"^^xsd:date,
+        "1873-05-08"^^xsd:date ;
     wdt:P737 wd:Q45546 ;
     schema:description "British philosopher and political economist (1806–1873)"@en .
 
@@ -80311,6 +80648,7 @@ wd:Q57236 rdfs:label "Bettina von Arnim"@en ;
         wd:Q3068305,
         wd:Q36180,
         wd:Q36834,
+        wd:Q49757,
         wd:Q644687,
         wd:Q6625963 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Bettina%20von%20Arnim%20portrait.jpg> ;
@@ -80394,12 +80732,13 @@ wd:Q58328 rdfs:label "Jean-Baptiste Biot"@en ;
     wdt:P569 "1774-04-21"^^xsd:date ;
     wdt:P570 "1862-02-03"^^xsd:date ;
     wdt:P802 wd:Q711509 ;
-    schema:description "French scientist (1774-1862)"@en .
+    schema:description "French scientist (1774–1862)"@en .
 
 wd:Q58575 rdfs:label "Friedrich Wöhler"@en ;
     wdt:P106 wd:Q1622272,
         wd:Q2919046,
-        wd:Q593644 ;
+        wd:Q593644,
+        wd:Q6051619 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20W%C3%B6hler%20Litho.jpg> ;
     wdt:P184 wd:Q151911,
         wd:Q60639 ;
@@ -80453,7 +80792,8 @@ wd:Q60025 rdfs:label "Hannah Arendt"@en ;
         wd:Q201788,
         wd:Q2306091,
         wd:Q36180,
-        wd:Q4964182 ;
+        wd:Q4964182,
+        wd:Q6051619 ;
     wdt:P1066 wd:Q48301,
         wd:Q76509 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Hannah%20Arendt%20auf%20dem%201.%20Kulturkritikerkongress%2C%20Barbara%20Niggl%20Radloff%2C%20FM-2019-1-5-9-16%20%28cropped%29.jpg> ;
@@ -80546,12 +80886,14 @@ wd:Q62518 rdfs:label "Eilhard Mitscherlich"@en ;
     wdt:P1038 wd:Q62108 ;
     wdt:P106 wd:Q13416354,
         wd:Q1622272,
+        wd:Q1731155,
+        wd:Q19788990,
         wd:Q593644 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Eilhard%20Mitscherlich%20foto%20%28cropped%29.jpg> ;
     wdt:P184 wd:Q77309 ;
     wdt:P185 wd:Q44318 ;
     wdt:P19 wd:Q1979968 ;
-    wdt:P20 wd:Q64 ;
+    wdt:P20 wd:Q313189 ;
     wdt:P213 "0000000063076759" ;
     wdt:P214 "56725309" ;
     wdt:P227 "11858281X" ;
@@ -80797,6 +81139,9 @@ wd:Q767 rdfs:label "Stéphane Mallarmé"@en ;
 
 wd:Q7783170 rdfs:label "thermodynamicist"@en .
 
+wd:Q784536 rdfs:label "Auteuil"@en ;
+    wdt:P625 "Point(2.266666666 48.85)"^^geo:wktLiteral .
+
 wd:Q80440 rdfs:label "Anna Akhmatova"@en ;
     wdt:P106 wd:Q17167049,
         wd:Q333634,
@@ -80902,6 +81247,10 @@ wd:Q93343 rdfs:label "Percy Bysshe Shelley"@en ;
     schema:description "British Romantic poet (1792–1822)"@en .
 
 wd:Q937857 rdfs:label "association football player"@en .
+
+wd:Q978044 rdfs:label "executive"@en .
+
+wd:Q103893954 rdfs:label "interior architect"@en .
 
 wd:Q104919 rdfs:label "Gabriel Fauré"@en ;
     wdt:P106 wd:Q14915627,
@@ -81252,7 +81601,8 @@ wd:Q1711 rdfs:label "Potsdam"@en ;
     wdt:P625 "Point(13.0591397 52.4009309)"^^geo:wktLiteral .
 
 wd:Q183087 rdfs:label "Alessandro Scarlatti"@en ;
-    wdt:P106 wd:Q36834,
+    wdt:P106 wd:Q158852,
+        wd:Q36834,
         wd:Q5371902 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Alessandro%20Scarlatti.jpg> ;
     wdt:P19 wd:Q2656 ;
@@ -81340,9 +81690,6 @@ wd:Q184226 rdfs:label "Gilles Deleuze"@en ;
         wd:Q9364 ;
     schema:description "French philosopher (1925–1995)"@en .
 
-wd:Q18424 rdfs:label "Queens"@en ;
-    wdt:P625 "Point(-73.828055555 40.713611111)"^^geo:wktLiteral .
-
 wd:Q186360 rdfs:label "nurse"@en .
 
 wd:Q1899 rdfs:label "Kyiv"@en ;
@@ -81376,8 +81723,7 @@ wd:Q212639 rdfs:label "Maurice Merleau-Ponty"@en ;
         wd:Q951066 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Merleau-Ponty.jpg> ;
     wdt:P19 wd:Q207587 ;
-    wdt:P20 wd:Q245546,
-        wd:Q90 ;
+    wdt:P20 wd:Q245546 ;
     wdt:P213 "0000000122779922" ;
     wdt:P214 "31991436" ;
     wdt:P227 "118818619" ;
@@ -81396,16 +81742,10 @@ wd:Q212639 rdfs:label "Maurice Merleau-Ponty"@en ;
 wd:Q22889 rdfs:label "Bath"@en ;
     wdt:P625 "Point(-2.359722222 51.381388888)"^^geo:wktLiteral .
 
-wd:Q23154 rdfs:label "Bristol"@en ;
-    wdt:P625 "Point(-2.5975 51.453611111)"^^geo:wktLiteral .
-
 wd:Q2468727 rdfs:label "classical scholar"@en .
 
 wd:Q24879 rdfs:label "Bremen"@en ;
     wdt:P625 "Point(8.807222222 53.075833333)"^^geo:wktLiteral .
-
-wd:Q25610 rdfs:label "Hampstead"@en ;
-    wdt:P625 "Point(-0.1744 51.5541)"^^geo:wktLiteral .
 
 wd:Q2845753 rdfs:label "former 2nd arrondissement of Paris"@en ;
     wdt:P625 "Point(2.340506 48.872674)"^^geo:wktLiteral .
@@ -81455,8 +81795,7 @@ wd:Q311594 rdfs:label "Philippe Pinel"@en ;
     wdt:P185 wd:Q3592011,
         wd:Q517981 ;
     wdt:P19 wd:Q1644749 ;
-    wdt:P20 wd:Q15149909,
-        wd:Q90 ;
+    wdt:P20 wd:Q15149909 ;
     wdt:P213 "0000000083757826" ;
     wdt:P214 "41845123" ;
     wdt:P227 "117688126" ;
@@ -81587,7 +81926,7 @@ wd:Q327722 rdfs:label "Louis Jacques Thénard"@en ;
     wdt:P569 "1777-05-04"^^xsd:date ;
     wdt:P570 "1857-06-21"^^xsd:date ;
     wdt:P802 wd:Q458245 ;
-    schema:description "French chemist (1777-1857)"@en .
+    schema:description "French chemist (1777–1857)"@en .
 
 wd:Q333438 rdfs:label "Louis Nicolas Vauquelin"@en ;
     wdt:P106 wd:Q105186,
@@ -81596,7 +81935,7 @@ wd:Q333438 rdfs:label "Louis Nicolas Vauquelin"@en ;
         wd:Q593644,
         wd:Q82955 ;
     wdt:P1066 wd:Q446875 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Nicolas%20Vauquelin%203.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Louis-Nicolas%20Vauquelin.jpg> ;
     wdt:P184 wd:Q446875 ;
     wdt:P185 wd:Q327722 ;
     wdt:P19 wd:Q862545 ;
@@ -81699,9 +82038,11 @@ wd:Q37193 rdfs:label "Robert Koch"@en ;
     wdt:P106 wd:Q15816836,
         wd:Q1622272,
         wd:Q205375,
+        wd:Q24017732,
         wd:Q33231,
         wd:Q39631,
         wd:Q4002666,
+        wd:Q42717090,
         wd:Q482980,
         wd:Q593644,
         wd:Q864503 ;
@@ -81788,7 +82129,8 @@ wd:Q42511 rdfs:label "H. G. Wells"@en ;
         wd:Q6625963 ;
     wdt:P1066 wd:Q184366 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/H.G.%20Wells%20by%20Beresford.jpg> ;
-    wdt:P19 wd:Q122892 ;
+    wdt:P19 wd:Q122892,
+        wd:Q84 ;
     wdt:P20 wd:Q84 ;
     wdt:P213 "0000000122832703" ;
     wdt:P214 "97006424" ;
@@ -81833,7 +82175,8 @@ wd:Q45546 rdfs:label "William Wordsworth"@en ;
         wd:Q822146 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Wordsworth%20on%20Helvellyn%20by%20Benjamin%20Robert%20Haydon.jpg> ;
     wdt:P19 wd:Q241684 ;
-    wdt:P20 wd:Q782981 ;
+    wdt:P20 wd:Q782981,
+        wd:Q988217 ;
     wdt:P213 "0000000121278691" ;
     wdt:P214 "35723133" ;
     wdt:P227 "118635212" ;
@@ -81866,7 +82209,7 @@ wd:Q46139 rdfs:label "Man Ray"@en ;
         wd:Q5322166,
         wd:Q69319917,
         wd:Q7042855 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Man%20Ray%20Salvador%20Dali%20%28cropped%29.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Man%20Ray%20Paris%201934.jpg> ;
     wdt:P19 wd:Q1345 ;
     wdt:P20 wd:Q245546 ;
     wdt:P213 "0000000120988958" ;
@@ -81886,6 +82229,8 @@ wd:Q4991371 rdfs:label "soldier"@en .
 
 wd:Q5083 rdfs:label "Seattle"@en ;
     wdt:P625 "Point(-122.33 47.605)"^^geo:wktLiteral .
+
+wd:Q5352191 rdfs:label "technician"@en .
 
 wd:Q56236186 rdfs:label "carpets designer"@en .
 
@@ -81975,7 +82320,8 @@ wd:Q61078 rdfs:label "Walter Benjamin"@en ;
     wdt:P245 "500220359" ;
     wdt:P268 "11891218d" ;
     wdt:P569 "1892-07-15"^^xsd:date ;
-    wdt:P570 "1940-09-26"^^xsd:date ;
+    wdt:P570 "1940-09-26"^^xsd:date,
+        "1940-09-27"^^xsd:date ;
     wdt:P737 wd:Q138850,
         wd:Q151523,
         wd:Q38757,
@@ -82220,6 +82566,8 @@ wd:Q9648008 rdfs:label "banjoist"@en .
 wd:Q994372 rdfs:label "East Hampton"@en ;
     wdt:P625 "Point(-72.1848 40.96343)"^^geo:wktLiteral .
 
+wd:Q1002228 rdfs:label "court chapel master"@en .
+
 wd:Q102585 rdfs:label "Johann Gottlieb Fichte"@en ;
     wdt:P106 wd:Q1622272,
         wd:Q36180,
@@ -82249,8 +82597,6 @@ wd:Q102585 rdfs:label "Johann Gottlieb Fichte"@en ;
 wd:Q10379007 rdfs:label "theatrologist"@en .
 
 wd:Q11774156 rdfs:label "memoirist"@en .
-
-wd:Q1198887 rdfs:label "music director"@en .
 
 wd:Q122392 rdfs:label "Jacob Bernoulli"@en ;
     wdt:P106 wd:Q1622272,
@@ -82377,6 +82723,9 @@ wd:Q180099 rdfs:label "Margaret Mead"@en ;
         "1978"^^xsd:gYear ;
     schema:description "American anthropologist (1901-1978)"@en .
 
+wd:Q18424 rdfs:label "Queens"@en ;
+    wdt:P625 "Point(-73.828055555 40.713611111)"^^geo:wktLiteral .
+
 wd:Q186264 rdfs:label "Darius Milhaud"@en ;
     wdt:P106 wd:Q1350157,
         wd:Q1415090,
@@ -82418,8 +82767,7 @@ wd:Q186748 rdfs:label "Dante Gabriel Rossetti"@en ;
         wd:Q531721 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/-Dante%20Gabriel%20Rossetti-%20MET%20DP-386-287%20%28cropped%29.jpg> ;
     wdt:P19 wd:Q84 ;
-    wdt:P20 wd:Q145,
-        wd:Q865021 ;
+    wdt:P20 wd:Q865021 ;
     wdt:P213 "0000000121296670" ;
     wdt:P214 "41848725" ;
     wdt:P227 "118749900" ;
@@ -82434,8 +82782,6 @@ wd:Q186748 rdfs:label "Dante Gabriel Rossetti"@en ;
 wd:Q18930236 rdfs:label "philosopher of language"@en .
 
 wd:Q1906857 rdfs:label "mechanical engineer"@en .
-
-wd:Q19788990 rdfs:label "professor"@en .
 
 wd:Q19829980 rdfs:label "religious studies scholar"@en .
 
@@ -82495,7 +82841,8 @@ wd:Q215161 rdfs:label "Charles-Marie Widor"@en ;
     schema:description "French organist and composer (1844–1937)"@en .
 
 wd:Q215333 rdfs:label "Carl Czerny"@en ;
-    wdt:P106 wd:Q14915627,
+    wdt:P106 wd:Q1231865,
+        wd:Q14915627,
         wd:Q158852,
         wd:Q16031530,
         wd:Q16145150,
@@ -82552,7 +82899,8 @@ wd:Q216406 rdfs:label "Edward Burne-Jones"@en ;
     schema:description "British Pre-Raphaelite painter (1833-1898)"@en .
 
 wd:Q22670 rdfs:label "Friedrich Schiller"@en ;
-    wdt:P106 wd:Q1622272,
+    wdt:P106 wd:Q121594,
+        wd:Q1622272,
         wd:Q182436,
         wd:Q1930187,
         wd:Q201788,
@@ -82585,6 +82933,9 @@ wd:Q22670 rdfs:label "Friedrich Schiller"@en ;
         wd:Q9312 ;
     schema:description "German playwright, poet, philosopher and historian (1759–1805)"@en .
 
+wd:Q23154 rdfs:label "Bristol"@en ;
+    wdt:P625 "Point(-2.5975 51.453611111)"^^geo:wktLiteral .
+
 wd:Q23434 rdfs:label "Ernest Hemingway"@en ;
     wdt:P106 wd:Q12144794,
         wd:Q15949613,
@@ -82614,6 +82965,9 @@ wd:Q23434 rdfs:label "Ernest Hemingway"@en ;
 
 wd:Q25395 rdfs:label "Newark"@en ;
     wdt:P625 "Point(-74.172222222 40.735555555)"^^geo:wktLiteral .
+
+wd:Q25610 rdfs:label "Hampstead"@en ;
+    wdt:P625 "Point(-0.1744 51.5541)"^^geo:wktLiteral .
 
 wd:Q27532437 rdfs:label "suffragist"@en .
 
@@ -82854,7 +83208,8 @@ wd:Q5679 rdfs:label "Lord Byron"@en ;
         wd:Q822146,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Byron%201813%20by%20Phillips.jpg> ;
-    wdt:P19 wd:Q179351 ;
+    wdt:P19 wd:Q179351,
+        wd:Q84 ;
     wdt:P20 wd:Q642810 ;
     wdt:P213 "0000000121031939" ;
     wdt:P214 "95230688" ;
@@ -82930,8 +83285,7 @@ wd:Q7186 rdfs:label "Marie Curie"@en ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Curie%20%281900%29%20%28cropped%29.jpg> ;
     wdt:P184 wd:Q133232 ;
     wdt:P185 wd:Q468371 ;
-    wdt:P19 wd:Q270,
-        wd:Q9365159 ;
+    wdt:P19 wd:Q270 ;
     wdt:P20 wd:Q2364887 ;
     wdt:P213 "0000000121401274" ;
     wdt:P214 "76353174" ;
@@ -83056,7 +83410,7 @@ wd:Q951066 rdfs:label "Léon Brunschvicg"@en ;
     wdt:P802 wd:Q515633 ;
     schema:description "French philosopher (1869–1944)"@en .
 
-wd:Q11479517 rdfs:label "handicrafter"@en .
+wd:Q1198887 rdfs:label "music director"@en .
 
 wd:Q125249 rdfs:label "William James"@en ;
     wdt:P106 wd:Q1622272,
@@ -83343,6 +83697,8 @@ wd:Q33760 rdfs:label "Bertrand Russell"@en ;
 wd:Q340 rdfs:label "Montreal"@en ;
     wdt:P625 "Point(-73.5868411 45.5033426)"^^geo:wktLiteral .
 
+wd:Q3400985 rdfs:label "academic"@en .
+
 wd:Q34618 rdfs:label "Gustave Courbet"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q1281618,
@@ -83367,7 +83723,9 @@ wd:Q35548 rdfs:label "Paul Cézanne"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q11569986,
         wd:Q15296811,
-        wd:Q16947657 ;
+        wd:Q16947657,
+        wd:Q483501,
+        wd:Q8178443 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Paul-Cezanne.jpg> ;
     wdt:P19 wd:Q47465 ;
     wdt:P20 wd:Q47465 ;
@@ -83421,13 +83779,15 @@ wd:Q38757 rdfs:label "Bertolt Brecht"@en ;
         wd:Q36180,
         wd:Q39020112,
         wd:Q4263842,
+        wd:Q487596,
         wd:Q49757,
         wd:Q639669,
         wd:Q8178443,
         wd:Q822146 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-W0409-300%2C%20Bertolt%20Brecht.jpg> ;
     wdt:P19 wd:Q2749 ;
-    wdt:P20 wd:Q56037 ;
+    wdt:P20 wd:Q56037,
+        wd:Q64 ;
     wdt:P213 "0000000121178009" ;
     wdt:P214 "2467372" ;
     wdt:P227 "118514768" ;
@@ -83550,7 +83910,8 @@ wd:Q58751 rdfs:label "Abraham Gottlob Werner"@en ;
     wdt:P106 wd:Q13416354,
         wd:Q1622272,
         wd:Q4932206,
-        wd:Q520549 ;
+        wd:Q520549,
+        wd:Q60472581 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Gottlob%20Werner.jpg> ;
     wdt:P185 wd:Q30572 ;
     wdt:P19 wd:Q989829 ;
@@ -83628,7 +83989,8 @@ wd:Q61064 rdfs:label "Wassily Kandinsky"@en ;
     wdt:P245 "500021093" ;
     wdt:P268 "11909375r" ;
     wdt:P3342 wd:Q44007 ;
-    wdt:P569 "1866-12-04"^^xsd:date ;
+    wdt:P569 "1866-12-04"^^xsd:date,
+        "1866-12-28"^^xsd:date ;
     wdt:P570 "1944-12-13"^^xsd:date,
         "1944-12-14"^^xsd:date ;
     wdt:P737 wd:Q1511,
@@ -83695,7 +84057,7 @@ wd:Q7197 rdfs:label "Simone de Beauvoir"@en ;
         wd:Q48930480,
         wd:Q4964182,
         wd:Q6625963 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Simone%20de%20Beauvoir2.png> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/French%20Existentialist%20and%20Writer%20Simone%20De%20Beauvoir.jpg> ;
     wdt:P19 wd:Q245546 ;
     wdt:P20 wd:Q187153 ;
     wdt:P213 "0000000120984228" ;
@@ -83913,8 +84275,7 @@ wd:Q93227 rdfs:label "Nikolai Rimsky-Korsakov"@en ;
     wdt:P244 "n79107991" ;
     wdt:P268 "11922003s" ;
     wdt:P569 "1844-03-18"^^xsd:date ;
-    wdt:P570 "1908-06-20"^^xsd:date,
-        "1908-06-21"^^xsd:date ;
+    wdt:P570 "1908-06-21"^^xsd:date ;
     wdt:P802 wd:Q243837,
         wd:Q25872,
         wd:Q7314 ;
@@ -83964,7 +84325,7 @@ wd:Q937 rdfs:label "Albert Einstein"@en ;
         wd:Q991 ;
     schema:description "German-born theoretical physicist (1879–1955)"@en .
 
-wd:Q998550 rdfs:label "bookseller"@en .
+wd:Q11479517 rdfs:label "handicrafter"@en .
 
 wd:Q11496048 rdfs:label "war photographer"@en .
 
@@ -84077,8 +84438,6 @@ wd:Q16571 rdfs:label "Justus von Liebig"@en ;
         wd:Q76784 ;
     schema:description "German chemist (1803-1873)"@en .
 
-wd:Q16611574 rdfs:label "social reformer"@en .
-
 wd:Q170509 rdfs:label "Henry James"@en ;
     wdt:P106 wd:Q1209498,
         wd:Q15949613,
@@ -84089,7 +84448,7 @@ wd:Q170509 rdfs:label "Henry James"@en ;
         wd:Q6625963,
         wd:Q876864 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Henry%20James%20by%20John%20Singer%20Sargent%20cleaned.jpg> ;
-    wdt:P19 wd:Q60 ;
+    wdt:P19 wd:Q11299 ;
     wdt:P20 wd:Q743535 ;
     wdt:P213 "0000000121280310" ;
     wdt:P214 "36920030" ;
@@ -84143,9 +84502,6 @@ wd:Q183167 rdfs:label "G. K. Chesterton"@en ;
     wdt:P737 wd:Q165792,
         wd:Q333106 ;
     schema:description "English author and Christian apologist (1874–1936)"@en .
-
-wd:Q18426 rdfs:label "The Bronx"@en ;
-    wdt:P625 "Point(-73.886111111 40.837222222)"^^geo:wktLiteral .
 
 wd:Q193673 rdfs:label "Muzio Clementi"@en ;
     wdt:P106 wd:Q1259917,
@@ -84215,8 +84571,6 @@ wd:Q288781 rdfs:label "Kensington"@en ;
     wdt:P625 "Point(-0.1909 51.5004)"^^geo:wktLiteral .
 
 wd:Q327029 rdfs:label "mechanic"@en .
-
-wd:Q3400985 rdfs:label "academic"@en .
 
 wd:Q3409375 rdfs:label "Anglican priest"@en .
 
@@ -84289,7 +84643,8 @@ wd:Q39607 rdfs:label "Antoine Lavoisier"@en ;
     wdt:P185 wd:Q312587,
         wd:Q446875,
         wd:Q708011 ;
-    wdt:P19 wd:Q90 ;
+    wdt:P19 wd:Q213883,
+        wd:Q90 ;
     wdt:P20 wd:Q189503 ;
     wdt:P213 "0000000121179175" ;
     wdt:P214 "2495579" ;
@@ -84436,8 +84791,6 @@ wd:Q60070 rdfs:label "Friedrich Wilhelm Joseph Schelling"@en ;
     wdt:P802 wd:Q60074 ;
     schema:description "German philosopher (1775–1854)"@en .
 
-wd:Q6606110 rdfs:label "industrialist"@en .
-
 wd:Q7243 rdfs:label "Leo Tolstoy"@en ;
     wdt:P106 wd:Q11774202,
         wd:Q12144794,
@@ -84487,6 +84840,7 @@ wd:Q7604 rdfs:label "Leonhard Euler"@en ;
         wd:Q170790,
         wd:Q205375,
         wd:Q36180,
+        wd:Q39631,
         wd:Q901,
         wd:Q901402,
         wd:Q978044 ;
@@ -84511,8 +84865,12 @@ wd:Q7604 rdfs:label "Leonhard Euler"@en ;
 wd:Q77309 rdfs:label "Friedrich Stromeyer"@en ;
     wdt:P106 wd:Q105186,
         wd:Q1622272,
+        wd:Q18805,
+        wd:Q205375,
         wd:Q2374149,
-        wd:Q593644 ;
+        wd:Q39631,
+        wd:Q593644,
+        wd:Q901 ;
     wdt:P1066 wd:Q333438,
         wd:Q57230 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Stromeyer.jpg> ;
@@ -84534,6 +84892,8 @@ wd:Q77309 rdfs:label "Friedrich Stromeyer"@en ;
     wdt:P802 wd:Q71031 ;
     schema:description "German Chemist"@en .
 
+wd:Q998550 rdfs:label "bookseller"@en .
+
 wd:Q1022 rdfs:label "Stuttgart"@en ;
     wdt:P625 "Point(9.18 48.7775)"^^geo:wktLiteral .
 
@@ -84545,7 +84905,7 @@ wd:Q118865 rdfs:label "clarinetist"@en .
 
 wd:Q12119633 rdfs:label "immunologist"@en .
 
-wd:Q1227195 rdfs:label "political economist"@en .
+wd:Q1227195 rdfs:label "Master's Degree in Economics"@en .
 
 wd:Q12718 rdfs:label "Auguste Comte"@en ;
     wdt:P106 wd:Q170790,
@@ -84637,6 +84997,8 @@ wd:Q1524 rdfs:label "Athens"@en ;
 
 wd:Q15839206 rdfs:label "molecular biologist"@en .
 
+wd:Q16611574 rdfs:label "social reformer"@en .
+
 wd:Q182589 rdfs:label "William Morris"@en ;
     wdt:P106 wd:Q1028181,
         wd:Q11479517,
@@ -84670,6 +85032,9 @@ wd:Q182589 rdfs:label "William Morris"@en ;
     wdt:P569 "1834-03-24"^^xsd:date ;
     wdt:P570 "1896-10-03"^^xsd:date ;
     schema:description "textile designer, artist, writer, printer (1834–1896)"@en .
+
+wd:Q18426 rdfs:label "The Bronx"@en ;
+    wdt:P625 "Point(-73.886111111 40.837222222)"^^geo:wktLiteral .
 
 wd:Q188176 rdfs:label "William S. Burroughs"@en ;
     wdt:P106 wd:Q1028181,
@@ -84809,7 +85174,7 @@ wd:Q36661 rdfs:label "Henrik Ibsen"@en ;
         wd:Q8178443 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Henrik%20Ibsen%20by%20Gustav%20Borgen%20NFB-19778.jpg> ;
     wdt:P19 wd:Q12003312 ;
-    wdt:P20 wd:Q21711493 ;
+    wdt:P20 wd:Q585 ;
     wdt:P213 "0000000121385710" ;
     wdt:P214 "71378383" ;
     wdt:P227 "118555286" ;
@@ -84901,6 +85266,7 @@ wd:Q46096 rdfs:label "Felix Mendelssohn"@en ;
         wd:Q158852,
         wd:Q16145150,
         wd:Q1622272,
+        wd:Q215793,
         wd:Q36180,
         wd:Q36834,
         wd:Q486748,
@@ -84910,7 +85276,7 @@ wd:Q46096 rdfs:label "Felix Mendelssohn"@en ;
         wd:Q452414,
         wd:Q460587,
         wd:Q58857 ;
-    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Mendelssohn%20Bartholdy%20by%20Eduard%20Magnus%20%281833%29.jpg> ;
+    wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Mendelssohn%20Bartholdy%20by%20Eduard%20Magnus%20%281846%29.jpg> ;
     wdt:P19 wd:Q1055 ;
     wdt:P20 wd:Q2079 ;
     wdt:P213 "0000000121181195" ;
@@ -85032,7 +85398,8 @@ wd:Q7349 rdfs:label "Joseph Haydn"@en ;
     schema:description "Austrian composer (1732–1809)"@en .
 
 wd:Q76784 rdfs:label "August Kekulé"@en ;
-    wdt:P106 wd:Q1231865,
+    wdt:P106 wd:Q121594,
+        wd:Q1231865,
         wd:Q1622272,
         wd:Q593644 ;
     wdt:P1066 wd:Q164824,
@@ -85050,6 +85417,7 @@ wd:Q76784 rdfs:label "August Kekulé"@en ;
     wdt:P569 "1829-09-07"^^xsd:date,
         "1829"^^xsd:gYear ;
     wdt:P570 "1896-07-13"^^xsd:date,
+        "1896-08-13"^^xsd:date,
         "1896"^^xsd:gYear ;
     wdt:P802 wd:Q102822,
         wd:Q57078,
@@ -85225,8 +85593,6 @@ wd:Q16867 rdfs:label "Edgar Allan Poe"@en ;
     wdt:P570 "1849-10-07"^^xsd:date ;
     schema:description "American writer and literary critic (1809–1849)"@en .
 
-wd:Q1731155 rdfs:label "orientalist"@en .
-
 wd:Q1891 rdfs:label "Bologna"@en ;
     wdt:P625 "Point(11.342777777 44.493888888)"^^geo:wktLiteral .
 
@@ -85305,8 +85671,6 @@ wd:Q313093 rdfs:label "Herman Boerhaave"@en ;
         wd:Q61462 ;
     schema:description "Dutch botanist, chemist, humanist, and physician (1668–1738)"@en .
 
-wd:Q3242115 rdfs:label "revolutionary"@en .
-
 wd:Q3368718 rdfs:label "pathologist"@en .
 
 wd:Q34006 rdfs:label "Hollywood"@en ;
@@ -85352,7 +85716,18 @@ wd:Q433741 rdfs:label "Georges Canguilhem"@en ;
     schema:description "French philosopher (1904-1995)"@en .
 
 wd:Q44272 rdfs:label "Michel Foucault"@en ;
-    wdt:P106 wd:Q4964182 ;
+    wdt:P106 wd:Q121594,
+        wd:Q1371378,
+        wd:Q15462162,
+        wd:Q1622272,
+        wd:Q201788,
+        wd:Q212980,
+        wd:Q2306091,
+        wd:Q28389,
+        wd:Q36180,
+        wd:Q4263842,
+        wd:Q4773904,
+        wd:Q4964182 ;
     wdt:P1066 wd:Q184169,
         wd:Q212639,
         wd:Q433741,
@@ -85418,7 +85793,7 @@ wd:Q529 rdfs:label "Louis Pasteur"@en ;
     wdt:P570 "1895-09-28"^^xsd:date ;
     wdt:P802 wd:Q1063929,
         wd:Q286440 ;
-    schema:description "French chemist and microbiologist (1822-1895)"@en .
+    schema:description "French chemist and microbiologist (1822–1895)"@en .
 
 wd:Q535 rdfs:label "Victor Hugo"@en ;
     wdt:P106 wd:Q11774202,
@@ -85437,7 +85812,8 @@ wd:Q535 rdfs:label "Victor Hugo"@en ;
         wd:Q8178443,
         wd:Q82955 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Hugo%20by%20%C3%89tienne%20Carjat%201876%20-%20full.jpg> ;
-    wdt:P19 wd:Q37776 ;
+    wdt:P19 wd:Q37776,
+        wd:Q382541 ;
     wdt:P20 wd:Q90 ;
     wdt:P213 "0000000121200982" ;
     wdt:P214 "9847974" ;
@@ -85478,7 +85854,7 @@ wd:Q5589 rdfs:label "Henri Matisse"@en ;
     wdt:P570 "1954-11-03"^^xsd:date ;
     schema:description "French artist (1869–1954)"@en .
 
-wd:Q61996872 rdfs:label "musicographer"@en .
+wd:Q6606110 rdfs:label "industrialist"@en .
 
 wd:Q76857 rdfs:label "Franz Boas"@en ;
     wdt:P106 wd:Q12347522,
@@ -85573,6 +85949,8 @@ wd:Q16334507 rdfs:label "bryologist"@en .
 
 wd:Q164236 rdfs:label "war correspondent"@en .
 
+wd:Q1731155 rdfs:label "orientalist"@en .
+
 wd:Q17486330 rdfs:label "historian of mathematics"@en .
 
 wd:Q175129 rdfs:label "13th arrondissement of Paris"@en ;
@@ -85583,10 +85961,9 @@ wd:Q1754 rdfs:label "Stockholm"@en ;
 
 wd:Q2059704 rdfs:label "television director"@en .
 
-wd:Q239 rdfs:label "Brussels"@en ;
-    wdt:P625 "Point(4.351666666 50.846666666)"^^geo:wktLiteral .
-
 wd:Q245068 rdfs:label "comedian"@en .
+
+wd:Q3242115 rdfs:label "revolutionary"@en .
 
 wd:Q365 rdfs:label "Cologne"@en ;
     wdt:P625 "Point(6.957777777 50.942222222)"^^geo:wktLiteral .
@@ -85627,9 +86004,6 @@ wd:Q57992 rdfs:label "Johannes Peter Müller"@en ;
         wd:Q77130 ;
     schema:description "German physiologist, comparative anatomist, ichthyologist, and herpetologist (1801-1858)"@en .
 
-wd:Q61 rdfs:label "Washington, D.C."@en ;
-    wdt:P625 "Point(-77.036666666 38.895)"^^geo:wktLiteral .
-
 wd:Q6882 rdfs:label "James Joyce"@en ;
     wdt:P106 wd:Q12144794,
         wd:Q1930187,
@@ -85656,8 +86030,6 @@ wd:Q6882 rdfs:label "James Joyce"@en ;
 wd:Q860918 rdfs:label "Esperantist"@en .
 
 wd:Q9334029 rdfs:label "satirist"@en .
-
-wd:Q955464 rdfs:label "parson"@en .
 
 wd:Q9711 rdfs:label "Honoré de Balzac"@en ;
     wdt:P106 wd:Q11774202,
@@ -85705,14 +86077,15 @@ wd:Q1650915 rdfs:label "researcher"@en .
 wd:Q1731 rdfs:label "Dresden"@en ;
     wdt:P625 "Point(13.7381437 51.0493286)"^^geo:wktLiteral .
 
-wd:Q175151 rdfs:label "printer"@en .
-
 wd:Q191066 rdfs:label "15th arrondissement of Paris"@en ;
     wdt:P625 "Point(2.300291666 48.841327777)"^^geo:wktLiteral .
 
 wd:Q2095549 rdfs:label "aircraft pilot"@en .
 
 wd:Q21550346 rdfs:label "aesthetician"@en .
+
+wd:Q239 rdfs:label "Brussels"@en ;
+    wdt:P625 "Point(4.351666666 50.846666666)"^^geo:wktLiteral .
 
 wd:Q275118 rdfs:label "9th arrondissement of Paris"@en ;
     wdt:P625 "Point(2.336966666 48.878280555)"^^geo:wktLiteral .
@@ -85723,8 +86096,6 @@ wd:Q2807 rdfs:label "Madrid"@en ;
 wd:Q2914170 rdfs:label "street artist"@en .
 
 wd:Q3068305 rdfs:label "salonnière"@en .
-
-wd:Q3243461 rdfs:label "collector"@en .
 
 wd:Q33959 rdfs:label "Nice"@en ;
     wdt:P625 "Point(7.268333333 43.701944444)"^^geo:wktLiteral .
@@ -85794,8 +86165,8 @@ wd:Q5686 rdfs:label "Charles Dickens"@en ;
         wd:Q79025 ;
     schema:description "English novelist and social critic (1812–1870)"@en .
 
-wd:Q641 rdfs:label "Venice"@en ;
-    wdt:P625 "Point(12.331944444 45.439722222)"^^geo:wktLiteral .
+wd:Q61 rdfs:label "Washington, D.C."@en ;
+    wdt:P625 "Point(-77.036666666 38.895)"^^geo:wktLiteral .
 
 wd:Q7199 rdfs:label "Marcel Proust"@en ;
     wdt:P106 wd:Q11774202,
@@ -85806,7 +86177,7 @@ wd:Q7199 rdfs:label "Marcel Proust"@en ;
         wd:Q6625963 ;
     wdt:P1066 wd:Q42156 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Proust%201895.jpg> ;
-    wdt:P19 wd:Q194420 ;
+    wdt:P19 wd:Q784536 ;
     wdt:P20 wd:Q194420 ;
     wdt:P213 "0000000121003911" ;
     wdt:P214 "32001793" ;
@@ -85821,6 +86192,8 @@ wd:Q7199 rdfs:label "Marcel Proust"@en ;
 
 wd:Q739437 rdfs:label "poster artist"@en .
 
+wd:Q955464 rdfs:label "parson"@en .
+
 wd:Q974144 rdfs:label "educator"@en .
 
 wd:Q1229025 rdfs:label "typographer"@en .
@@ -85833,6 +86206,8 @@ wd:Q16389557 rdfs:label "philosopher of science"@en .
 
 wd:Q1715 rdfs:label "Hanover"@en ;
     wdt:P625 "Point(9.738611111 52.374444444)"^^geo:wktLiteral .
+
+wd:Q175151 rdfs:label "printer"@en .
 
 wd:Q254 rdfs:label "Wolfgang Amadeus Mozart"@en ;
     wdt:P106 wd:Q1259917,
@@ -85865,6 +86240,8 @@ wd:Q254 rdfs:label "Wolfgang Amadeus Mozart"@en ;
         wd:Q2422110,
         wd:Q310518 ;
     schema:description "Austrian composer of the Classical period (1756–1791)"@en .
+
+wd:Q3243461 rdfs:label "collector"@en .
 
 wd:Q3501317 rdfs:label "fashion designer"@en .
 
@@ -85935,7 +86312,8 @@ wd:Q5879 rdfs:label "Johann Wolfgang von Goethe"@en ;
         wd:Q6625963,
         wd:Q6673651,
         wd:Q8178443,
-        wd:Q82955 ;
+        wd:Q82955,
+        wd:Q83307 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Goethe%20%28Stieler%201828%29.jpg> ;
     wdt:P19 wd:Q1794 ;
     wdt:P20 wd:Q3955 ;
@@ -85957,6 +86335,9 @@ wd:Q5879 rdfs:label "Johann Wolfgang von Goethe"@en ;
 
 wd:Q62 rdfs:label "San Francisco"@en ;
     wdt:P625 "Point(-122.419444444 37.775)"^^geo:wktLiteral .
+
+wd:Q641 rdfs:label "Venice"@en ;
+    wdt:P625 "Point(12.331944444 45.439722222)"^^geo:wktLiteral .
 
 wd:Q6527 rdfs:label "Jean-Jacques Rousseau"@en ;
     wdt:P106 wd:Q11774202,
@@ -86002,7 +86383,8 @@ wd:Q935 rdfs:label "Isaac Newton"@en ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/GodfreyKneller-IsaacNewton-1689.jpg> ;
     wdt:P184 wd:Q207718 ;
     wdt:P19 wd:Q3316008 ;
-    wdt:P20 wd:Q288781 ;
+    wdt:P20 wd:Q288781,
+        wd:Q84 ;
     wdt:P213 "0000000120997897" ;
     wdt:P214 "22146457" ;
     wdt:P227 "118587544" ;
@@ -86025,6 +86407,8 @@ wd:Q163948 rdfs:label "10th arrondissement of Paris"@en ;
     wdt:P625 "Point(2.357852777 48.875508333)"^^geo:wktLiteral .
 
 wd:Q16742096 rdfs:label "nuclear physicist"@en .
+
+wd:Q19788990 rdfs:label "professor"@en .
 
 wd:Q2133309 rdfs:label "interior designer"@en .
 
@@ -86062,6 +86446,8 @@ wd:Q37160 rdfs:label "David Hume"@en ;
 
 wd:Q49111 rdfs:label "Cambridge"@en ;
     wdt:P625 "Point(-71.106111111 42.375)"^^geo:wktLiteral .
+
+wd:Q61996872 rdfs:label "musicographer"@en .
 
 wd:Q991 rdfs:label "Fyodor Dostoyevsky"@en ;
     wdt:P106 wd:Q11774202,
@@ -86116,9 +86502,11 @@ wd:Q266569 rdfs:label "animator"@en .
 wd:Q3579035 rdfs:label "travel writer"@en .
 
 wd:Q71031 rdfs:label "Robert Bunsen"@en ;
-    wdt:P106 wd:Q1622272,
+    wdt:P106 wd:Q121594,
+        wd:Q1622272,
         wd:Q169470,
         wd:Q18805,
+        wd:Q19788990,
         wd:Q205375,
         wd:Q37226,
         wd:Q5421176,
@@ -86167,7 +86555,8 @@ wd:Q744738 rdfs:label "encyclopédistes"@en .
 
 wd:Q105186 rdfs:label "pharmacist"@en .
 
-wd:Q115793211 rdfs:label "independent publisher"@en .
+wd:Q1055 rdfs:label "Hamburg"@en ;
+    wdt:P625 "Point(10.0 53.55)"^^geo:wktLiteral .
 
 wd:Q1794 rdfs:label "Frankfurt"@en ;
     wdt:P625 "Point(8.682222222 50.110555555)"^^geo:wktLiteral .
@@ -86180,8 +86569,7 @@ wd:Q28692502 rdfs:label "women's rights activist"@en .
 wd:Q5092 rdfs:label "Baltimore"@en ;
     wdt:P625 "Point(-76.615 39.286388888)"^^geo:wktLiteral .
 
-wd:Q1055 rdfs:label "Hamburg"@en ;
-    wdt:P625 "Point(10.0 53.55)"^^geo:wktLiteral .
+wd:Q115793211 rdfs:label "independent publisher"@en .
 
 wd:Q1238570 rdfs:label "political scientist"@en .
 
@@ -86190,8 +86578,6 @@ wd:Q13582652 rdfs:label "civil engineer"@en .
 wd:Q17337766 rdfs:label "theatre critic"@en .
 
 wd:Q23833535 rdfs:label "French resistance fighter"@en .
-
-wd:Q2675537 rdfs:label "music teacher"@en .
 
 wd:Q9364 rdfs:label "Jean-Paul Sartre"@en ;
     wdt:P106 wd:Q11774202,
@@ -86271,9 +86657,9 @@ wd:Q140619 rdfs:label "Nadia Boulanger"@en ;
         wd:Q746182 ;
     schema:description "French musician, conductor, and teacher (1887-1979)"@en .
 
-wd:Q1734662 rdfs:label "cartographer"@en .
-
 wd:Q20857490 rdfs:label "pastellist"@en .
+
+wd:Q2675537 rdfs:label "music teacher"@en .
 
 wd:Q2732142 rdfs:label "statistician"@en .
 
@@ -86287,9 +86673,9 @@ wd:Q774306 rdfs:label "surgeon"@en .
 
 wd:Q82594 rdfs:label "computer scientist"@en .
 
-wd:Q19350898 rdfs:label "theoretical physicist"@en .
+wd:Q1734662 rdfs:label "cartographer"@en .
 
-wd:Q2310145 rdfs:label "meteorologist"@en .
+wd:Q19350898 rdfs:label "theoretical physicist"@en .
 
 wd:Q259463 rdfs:label "7th arrondissement of Paris"@en ;
     wdt:P625 "Point(2.312777777 48.859166666)"^^geo:wktLiteral .
@@ -86358,6 +86744,8 @@ wd:Q1345 rdfs:label "Philadelphia"@en ;
 
 wd:Q14565331 rdfs:label "logician"@en .
 
+wd:Q2310145 rdfs:label "meteorologist"@en .
+
 wd:Q3410028 rdfs:label "psychoanalyst"@en .
 
 wd:Q78 rdfs:label "Basel"@en ;
@@ -86367,12 +86755,14 @@ wd:Q9215 rdfs:label "Sigmund Freud"@en ;
     wdt:P1038 wd:Q154594 ;
     wdt:P106 wd:Q11774202,
         wd:Q3410028,
+        wd:Q39631,
         wd:Q783906 ;
     wdt:P1066 wd:Q20710,
         wd:Q72374 ;
     wdt:P18 <http://commons.wikimedia.org/wiki/Special:FilePath/Sigmund%20Freud%2C%20by%20Max%20Halberstadt%20%28cropped%29.jpg> ;
     wdt:P19 wd:Q654019 ;
-    wdt:P20 wd:Q84 ;
+    wdt:P20 wd:Q25610,
+        wd:Q84 ;
     wdt:P213 "0000000121272193" ;
     wdt:P214 "34456780" ;
     wdt:P227 "118535315" ;
@@ -86489,21 +86879,18 @@ wd:Q9235 rdfs:label "Georg Wilhelm Friedrich Hegel"@en ;
         wd:Q9312 ;
     schema:description "German philosopher and theologian (1770–1831)"@en .
 
-wd:Q1371378 rdfs:label "ethnologist"@en .
-
 wd:Q1748 rdfs:label "Copenhagen"@en ;
     wdt:P625 "Point(12.568888888 55.676111111)"^^geo:wktLiteral .
 
 wd:Q21550489 rdfs:label "conceptual artist"@en .
-
-wd:Q215793 rdfs:label "chapelmaster"@en .
 
 wd:Q3621491 rdfs:label "archaeologist"@en .
 
 wd:Q578109 rdfs:label "television producer"@en .
 
 wd:Q9047 rdfs:label "Gottfried Wilhelm Leibniz"@en ;
-    wdt:P106 wd:Q14565331,
+    wdt:P106 wd:Q1234713,
+        wd:Q14565331,
         wd:Q14915627,
         wd:Q16031530,
         wd:Q16185210,
@@ -86522,6 +86909,7 @@ wd:Q9047 rdfs:label "Gottfried Wilhelm Leibniz"@en ;
         wd:Q4964182,
         wd:Q49757,
         wd:Q520549,
+        wd:Q6051619,
         wd:Q635734,
         wd:Q81096 ;
     wdt:P1066 wd:Q39599 ;
@@ -86604,30 +86992,35 @@ wd:Q9358 rdfs:label "Friedrich Nietzsche"@en ;
 wd:Q100 rdfs:label "Boston"@en ;
     wdt:P625 "Point(-71.057777777 42.360277777)"^^geo:wktLiteral .
 
-wd:Q13570226 rdfs:label "literary historian"@en .
+wd:Q1371378 rdfs:label "ethnologist"@en .
 
 wd:Q15980158 rdfs:label "non-fiction writer"@en .
-
-wd:Q189290 rdfs:label "military officer"@en .
-
-wd:Q211346 rdfs:label "psychiatrist"@en .
-
-wd:Q7541856 rdfs:label "ceramicist"@en .
-
-wd:Q13416354 rdfs:label "mineralogist"@en .
 
 wd:Q194420 rdfs:label "16th arrondissement of Paris"@en ;
     wdt:P625 "Point(2.276488888 48.863611111)"^^geo:wktLiteral .
 
+wd:Q211346 rdfs:label "psychiatrist"@en .
+
+wd:Q13570226 rdfs:label "literary historian"@en .
+
+wd:Q189290 rdfs:label "military officer"@en .
+
 wd:Q2079 rdfs:label "Leipzig"@en ;
     wdt:P625 "Point(12.3747329 51.3406321)"^^geo:wktLiteral .
 
-wd:Q901402 rdfs:label "geographer"@en .
+wd:Q7541856 rdfs:label "ceramicist"@en .
 
 wd:Q11455387 rdfs:label "furniture designer"@en .
 
+wd:Q13416354 rdfs:label "mineralogist"@en .
+
+wd:Q215793 rdfs:label "chapelmaster"@en .
+
+wd:Q901402 rdfs:label "geographer"@en .
+
 wd:Q9061 rdfs:label "Karl Marx"@en ;
-    wdt:P106 wd:Q188094,
+    wdt:P106 wd:Q16611574,
+        wd:Q188094,
         wd:Q1930187,
         wd:Q201788,
         wd:Q2306091,
@@ -86725,10 +87118,16 @@ wd:Q627325 rdfs:label "graphic designer"@en .
 
 wd:Q11613590 rdfs:label "theatre designer"@en .
 
-wd:Q131524 rdfs:label "entrepreneur"@en .
-
 wd:Q1297 rdfs:label "Chicago"@en ;
     wdt:P625 "Point(-87.627777777 41.881944444)"^^geo:wktLiteral .
+
+wd:Q131524 rdfs:label "entrepreneur"@en .
+
+wd:Q17167049 rdfs:label "literary scholar"@en .
+
+wd:Q17391638 rdfs:label "art theorist"@en .
+
+wd:Q18074503 rdfs:label "installation artist"@en .
 
 wd:Q18419 rdfs:label "Brooklyn"@en ;
     wdt:P625 "Point(-73.949722222 40.650833333)"^^geo:wktLiteral .
@@ -86737,17 +87136,9 @@ wd:Q10872101 rdfs:label "anatomist"@en .
 
 wd:Q1225716 rdfs:label "ornithologist"@en .
 
-wd:Q17167049 rdfs:label "literary scholar"@en .
-
-wd:Q17391638 rdfs:label "art theorist"@en .
-
-wd:Q1776724 rdfs:label "theatre manager"@en .
-
-wd:Q18074503 rdfs:label "installation artist"@en .
-
 wd:Q1259917 rdfs:label "violinist"@en .
 
-wd:Q2519376 rdfs:label "jewelry designer"@en .
+wd:Q1776724 rdfs:label "theatre manager"@en .
 
 wd:Q40348 rdfs:label "lawyer"@en .
 
@@ -86757,28 +87148,30 @@ wd:Q10862983 rdfs:label "etcher"@en .
 
 wd:Q13418253 rdfs:label "philologist"@en .
 
+wd:Q1350157 rdfs:label "music critic"@en .
+
 wd:Q65 rdfs:label "Los Angeles"@en ;
     wdt:P625 "Point(-118.24368 34.05223)"^^geo:wktLiteral .
-
-wd:Q1350157 rdfs:label "music critic"@en .
 
 wd:Q10798782 rdfs:label "television actor"@en .
 
 wd:Q1726 rdfs:label "Munich"@en ;
     wdt:P625 "Point(11.575 48.1375)"^^geo:wktLiteral .
 
-wd:Q182436 rdfs:label "librarian"@en .
-
-wd:Q487596 rdfs:label "dramaturge"@en .
-
-wd:Q16031530 rdfs:label "music theorist"@en .
+wd:Q2519376 rdfs:label "jewelry designer"@en .
 
 wd:Q1643514 rdfs:label "music arranger"@en .
+
+wd:Q182436 rdfs:label "librarian"@en .
 
 wd:Q193391 rdfs:label "diplomat"@en .
 
 wd:Q23436 rdfs:label "Edinburgh"@en ;
     wdt:P625 "Point(-3.189166666 55.953333333)"^^geo:wktLiteral .
+
+wd:Q487596 rdfs:label "dramaturge"@en .
+
+wd:Q16031530 rdfs:label "music theorist"@en .
 
 wd:Q183945 rdfs:label "record producer"@en .
 
@@ -86808,44 +87201,44 @@ wd:Q2516866 rdfs:label "publisher"@en .
 
 wd:Q10373653 rdfs:label "watercolorist"@en .
 
-wd:Q185351 rdfs:label "jurist"@en .
-
 wd:Q10774753 rdfs:label "performance artist"@en .
-
-wd:Q2055046 rdfs:label "physiologist"@en .
 
 wd:Q2259451 rdfs:label "stage actor"@en .
 
 wd:Q11900058 rdfs:label "explorer"@en .
 
-wd:Q520549 rdfs:label "geologist"@en .
+wd:Q185351 rdfs:label "jurist"@en .
 
 wd:Q855091 rdfs:label "guitarist"@en .
 
 wd:Q864380 rdfs:label "biographer"@en .
 
-wd:Q2707485 rdfs:label "scenographer"@en .
+wd:Q2055046 rdfs:label "physiologist"@en .
 
-wd:Q6430706 rdfs:label "critic"@en .
+wd:Q520549 rdfs:label "geologist"@en .
+
+wd:Q2707485 rdfs:label "scenographer"@en .
 
 wd:Q488205 rdfs:label "singer-songwriter"@en .
 
 wd:Q822146 rdfs:label "lyricist"@en .
 
-wd:Q1607826 rdfs:label "editor"@en .
+wd:Q6430706 rdfs:label "critic"@en .
+
+wd:Q18939491 rdfs:label "diarist"@en .
 
 wd:Q901 rdfs:label "scientist"@en .
 
-wd:Q18939491 rdfs:label "diarist"@en .
+wd:Q1607826 rdfs:label "editor"@en .
+
+wd:Q765778 rdfs:label "organist"@en .
+
+wd:Q3387717 rdfs:label "theatre director"@en .
 
 wd:Q11299 rdfs:label "Manhattan"@en ;
     wdt:P625 "Point(-73.994166666 40.728333333)"^^geo:wktLiteral .
 
-wd:Q765778 rdfs:label "organist"@en .
-
 wd:Q212980 rdfs:label "psychologist"@en .
-
-wd:Q3387717 rdfs:label "theatre director"@en .
 
 wd:Q864503 rdfs:label "biologist"@en .
 
@@ -86863,26 +87256,26 @@ wd:Q18844224 rdfs:label "science fiction writer"@en .
 
 wd:Q2083925 rdfs:label "botanical collector"@en .
 
-wd:Q2306091 rdfs:label "sociologist"@en .
-
 wd:Q2490358 rdfs:label "choreographer"@en .
+
+wd:Q2306091 rdfs:label "sociologist"@en .
 
 wd:Q55960555 rdfs:label "recording artist"@en .
 
 wd:Q649 rdfs:label "Moscow"@en ;
     wdt:P625 "Point(37.6175 55.750555555)"^^geo:wktLiteral .
 
-wd:Q4773904 rdfs:label "anthropologist"@en .
-
 wd:Q4853732 rdfs:label "children's writer"@en .
 
-wd:Q753110 rdfs:label "songwriter"@en .
+wd:Q4773904 rdfs:label "anthropologist"@en .
 
-wd:Q1792450 rdfs:label "art historian"@en .
+wd:Q753110 rdfs:label "songwriter"@en .
 
 wd:Q69423232 rdfs:label "film screenwriter"@en .
 
 wd:Q1414443 rdfs:label "filmmaker"@en .
+
+wd:Q1792450 rdfs:label "art historian"@en .
 
 wd:Q2079935 rdfs:label "architectural drafter"@en .
 
@@ -86890,26 +87283,26 @@ wd:Q14467526 rdfs:label "linguist"@en .
 
 wd:Q350979 rdfs:label "zoologist"@en .
 
-wd:Q6051619 rdfs:label "publicist"@en .
-
 wd:Q16947657 rdfs:label "lithographer"@en .
 
 wd:Q1741 rdfs:label "Vienna"@en ;
     wdt:P625 "Point(16.3725 48.208333333)"^^geo:wktLiteral .
 
+wd:Q6051619 rdfs:label "publicist"@en .
+
 wd:Q15981151 rdfs:label "jazz musician"@en .
 
 wd:Q16145150 rdfs:label "music educator"@en .
+
+wd:Q482980 rdfs:label "author"@en .
 
 wd:Q1231865 rdfs:label "pedagogue"@en .
 
 wd:Q121594 rdfs:label "professor"@en .
 
-wd:Q482980 rdfs:label "author"@en .
+wd:Q81096 rdfs:label "engineer"@en .
 
 wd:Q11063 rdfs:label "astronomer"@en .
-
-wd:Q81096 rdfs:label "engineer"@en .
 
 wd:Q14915627 rdfs:label "musicologist"@en .
 
@@ -86926,15 +87319,15 @@ wd:Q205375 rdfs:label "inventor"@en .
 
 wd:Q42973 rdfs:label "architect"@en .
 
-wd:Q18805 rdfs:label "naturalist"@en .
-
 wd:Q18814623 rdfs:label "autobiographer"@en .
+
+wd:Q18805 rdfs:label "naturalist"@en .
 
 wd:Q3282637 rdfs:label "film producer"@en .
 
-wd:Q201788 rdfs:label "historian"@en .
-
 wd:Q2374149 rdfs:label "botanist"@en .
+
+wd:Q201788 rdfs:label "historian"@en .
 
 wd:Q177220 rdfs:label "singer"@en .
 
@@ -86946,9 +87339,9 @@ wd:Q1925963 rdfs:label "graphic artist"@en .
 
 wd:Q158852 rdfs:label "conductor"@en .
 
-wd:Q5322166 rdfs:label "designer"@en .
-
 wd:Q593644 rdfs:label "chemist"@en .
+
+wd:Q5322166 rdfs:label "designer"@en .
 
 wd:Q39631 rdfs:label "physician"@en .
 
@@ -86956,10 +87349,10 @@ wd:Q486748 rdfs:label "pianist"@en .
 
 wd:Q8178443 rdfs:label "librettist"@en .
 
-wd:Q4263842 rdfs:label "literary critic"@en .
-
 wd:Q60 rdfs:label "New York City"@en ;
     wdt:P625 "Point(-74.006111111 40.712777777)"^^geo:wktLiteral .
+
+wd:Q4263842 rdfs:label "literary critic"@en .
 
 wd:Q11774202 rdfs:label "essayist"@en .
 
@@ -86967,9 +87360,9 @@ wd:Q1281618 rdfs:label "sculptor"@en .
 
 wd:Q3455803 rdfs:label "director"@en .
 
-wd:Q33999 rdfs:label "actor"@en .
-
 wd:Q644687 rdfs:label "illustrator"@en .
+
+wd:Q33999 rdfs:label "actor"@en .
 
 wd:Q170790 rdfs:label "mathematician"@en .
 
@@ -86985,14 +87378,14 @@ wd:Q33231 rdfs:label "photographer"@en .
 
 wd:Q639669 rdfs:label "musician"@en .
 
+wd:Q1930187 rdfs:label "journalist"@en .
+
+wd:Q15296811 rdfs:label "draftsperson"@en .
+
 wd:Q84 rdfs:label "London"@en ;
     wdt:P625 "Point(-0.1275 51.507222222)"^^geo:wktLiteral .
 
 wd:Q483501 rdfs:label "artist"@en .
-
-wd:Q15296811 rdfs:label "draftsperson"@en .
-
-wd:Q1930187 rdfs:label "journalist"@en .
 
 wd:Q90 rdfs:label "Paris"@en ;
     wdt:P625 "Point(2.352222222 48.856666666)"^^geo:wktLiteral .
