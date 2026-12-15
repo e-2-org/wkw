@@ -465,4 +465,4 @@ Desktop is unchanged. Not tested on a real phone, or in Safari or Firefox. Bigge
 
 **Pete:** log the session
 
-**Claude:** Added this part of the session to `summary.md` and `transcript.md` on the `mobile` branch, so it's merged with pull request #6.
+**Claude:** Added this part of the session to `summary.md` and `transcript.md` on a `session-notes` branch: pull request #6 had already been merged before they were pushed to `mobile`.

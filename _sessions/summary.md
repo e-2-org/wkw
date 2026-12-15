@@ -306,6 +306,6 @@ Desktop is unchanged: at 1280px the field still opens with the bio beside the gr
 
 ## Open items
 
-- Pull request #6 isn't merged. It hasn't been tried on a real phone, or in Safari or Firefox.
+- Pull request #6 was merged on 15 December. It hasn't been tried on a real phone, or in Safari or Firefox.
 - Bigger changes, if Nat wants them: a field layout made for small screens, rather than zooming out, and a touch alternative to pointing at people on the network.
 - A bullet-point summary of the December update was written for Pete to email to Nat.
