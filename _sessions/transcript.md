@@ -425,3 +425,44 @@ Committed as `e97e8c1`, after the corrected data in `267a351`.
 **Pete:** log the session
 
 **Claude:** Added this session to `summary.md` and `transcript.md`.
+
+# 15 December 2026, later: session notes branch, mobile fixes
+
+## Moving the session notes
+
+**Pete:** I've already merged december-updates and deleted the branch on github - can this be done in a different branch?
+
+**Claude:** Moved the session-notes commit onto a new `session-notes` branch from the updated `main`, checked that its changes were identical to the original commit, deleted the local `december-update`, pushed, and opened pull request #5.
+
+**Pete:** great! I've merged the session write-up and will contact Nat and let him know.
+
+## Mobile
+
+**Pete:** Nat did mention that the github site needs some work to make it mobile-friendly / responsive - are there any quick fixes which can be made to the jekyll site to make it work better on mobile?
+
+> *Bash: build the site, serve it locally and screenshot each page at 390×844*
+
+**Claude:** The pages from the WordPress theme were already responsive. The problems were in the field, network and query pages and the bio panel. On a new `mobile` branch:
+
+- **Field:** opens on the graph below 1024px, with the bio a tap away; starts zoomed out on phones.
+- **Network:** the controls and help text stay on screen.
+- **Bio panel:** smaller margins, sized to the visible screen.
+- **Query:** example titles wrap properly.
+
+Desktop is unchanged. Not tested on a real phone, or in Safari or Firefox. Bigger follow-ups: a small-screen layout for the field, and a touch alternative to hovering on the network.
+
+**Pete:** push it and open a pull request
+
+**Claude:** Pushed `mobile` and opened pull request #6, noting that it hasn't been tested on a real device.
+
+## Summary for Nat
+
+**Pete:** Can you do a bullet point summary of this session I can put in an email
+
+**Claude:** Wrote a summary for Nat: the new data (3,417 people, 12,397 connections, 3,219 Wikidata matches), the corrections made in WordPress, the hand-set Wikidata matches, the Vigée Le Brun redirect, the three old Tate links, the link check results (including the four domains taken over by spam sites), the mobile fixes waiting in pull request #6, and what's next.
+
+## Session notes
+
+**Pete:** log the session
+
+**Claude:** Added this part of the session to `summary.md` and `transcript.md` on a `session-notes` branch: pull request #6 had already been merged before they were pushed to `mobile`.

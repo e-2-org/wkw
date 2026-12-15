@@ -282,3 +282,30 @@ Before asking for a new dump, Claude compared the live site with the repo. The W
 - Rowland Hill's new bio still names Priestley and Paine, whose links Nat removed. This is probably deliberate.
 - Wikidata's vandalised labels for Fromm (Q57085) and Saul Bass (Q536884) could be reverted.
 - Still open from November: Nat's review of `wikidata-review.csv`. The Wikidata errors to report upstream are Kelvin's and Piazzi Smyth's birth years, Rosenquist's birth date and Louis Bretez's dates.
+
+# 15 December 2026, later: making the site work better on phones
+
+Nat had asked for the GitHub site to work better on phones. The session notes above were moved to their own branch (`session-notes`, pull request #5), as `december-update` had already been merged.
+
+## What was wrong
+
+The pages carried over from the WordPress theme (home, names, person pages, professions, about) were already responsive. The problems were all in the pages built for the new site, checked with headless Chrome at 390×844 (iPhone width):
+
+- **Field:** it opened with the bio panel covering the whole screen, so the graph couldn't be seen.
+- **Network:** the "Arrange" button ran off the right edge of the screen.
+- **Query:** long example titles broke onto their own line above the bullet.
+- **Bio panel** (field and network): wide margins, and sized to the full window, so a phone's address bar hid the bottom.
+
+## What was changed (branch `mobile`, pull request #6)
+
+- `docs/assets/js/field.js`: below the 1024px breakpoint the field opens on the graph, and tapping the name in the middle opens the bio, as the help text says. Below 600px it starts zoomed out to 0.7. The zoom setup was tidied so the starting zoom can be set.
+- `docs/assets/css/site.css`: the field and network controls and help text stay inside the screen, with smaller help text on phones; the bio panel has smaller margins and heading below 1024px, and is sized with `dvh`.
+- `docs/pages/query.html` and `docs/assets/js/query.js`: the examples are links styled as buttons, so their titles wrap properly.
+
+Desktop is unchanged: at 1280px the field still opens with the bio beside the graph. The network shows in headless Chrome only with software WebGL (`--use-angle=swiftshader --enable-unsafe-swiftshader`); without it the canvas is blank, which is the missing GPU, not the site.
+
+## Open items
+
+- Pull request #6 was merged on 15 December. It hasn't been tried on a real phone, or in Safari or Firefox.
+- Bigger changes, if Nat wants them: a field layout made for small screens, rather than zooming out, and a touch alternative to pointing at people on the network.
+- A bullet-point summary of the December update was written for Pete to email to Nat.
