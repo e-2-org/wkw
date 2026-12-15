@@ -293,3 +293,135 @@ Comparing screenshots with WordPress:
 **Pete:** I'll push the branch and do a PR in GitHub for it to merge into main. Can you update the sessions files for wkw?
 
 **Claude:** Added this session to `summary.md` and `transcript.md`.
+
+---
+
+# 15 December 2026: bringing in the WordPress changes, and checking the source links
+
+**Participants:** Pete (user), Claude (assistant)
+
+Pete's messages are quoted in full; Claude's replies and work are condensed. Earlier in the same session Pete and Claude worked on something unrelated to this repository, which is left out. The backup account's name and the server's details are left out too.
+
+## What had changed
+
+**Pete:** there have been some updates to the culturalcartography.net site (wordpress) which I'd like to incorporate into the wkw repository
+
+**Claude:** Read the README, the session notes and `tools/README.md`. The pipeline reads a database dump in `_dump/`, and there was no newer one. The WordPress REST API answers at `?rest_route=`. The names aren't in the standard API, but the theme's `/wkw/v1/names` endpoint lists them, so Claude fetched all 3,442 live names, 100 at a time, and compared them with `data/wkw.json`. After applying the export's own clean-up (`http`→`https`, non-breaking spaces), this showed:
+
+- **Pages and blog posts:** none changed.
+- **October's corrections:** Nat had applied nearly all of them in WordPress: the date fixes, the merges, the impossible links, and the two missing people (as "William Harvey, illustrator" and Antoine de Jussieu).
+- **Nat's own edits:**
+  - new people: Adrien-Henri de Jussieu, and a Lucio Fontana stub linked to Christo
+  - Rowland Hill's bio rewritten, and his links to Priestley and Paine removed
+  - Titian Peale's bio rewritten
+  - small edits to Tchaikovsky, Hooker and Barbara Guest
+  - Vigée Le Brun renamed, and some source links added
+
+The endpoint doesn't give record dates or the "disambiguation" field, so Claude asked for a fresh database dump.
+
+## Getting a dump from the Borg backup
+
+**Pete:** how do I get a dump using borg backup (either on the server or locally)?
+
+**Claude:** Read the borgmatic setup in `server-config`. Its `mariadb_databases` hook stores each database as a plain SQL file in the nightly archive, so one database can be extracted without restoring anything:
+
+```bash
+borgmatic list --archive latest --find '*ng_culturalcartography_net*'
+borgmatic extract --archive latest --path borgmatic/mariadb_databases/localhost/ng_culturalcartography_net
+```
+
+Then copy it here with `scp`, and delete the copy on the server, as it holds users' password hashes. Doing this locally would need a key of Pete's own on the backup account and the passphrase. A plain `mariadb-dump --single-transaction` on the server gives a fresher copy than last night's archive.
+
+## Loading the dump and checking the corrections
+
+**Pete:** The dump is in _dump now
+
+**Claude:** Created the `december-update` branch.
+
+- **Loading:** the dump is from MariaDB 11.8 and starts with a "sandbox mode" line that 10.11 can't load, so Claude used a `mariadb:11.8.6` container. It holds 3,490 name records: 1,295 published, 2,146 pending, 2 drafts and 47 in the trash.
+- **The first export stopped** at a correction whose record had gone (`natan-altman`). Claude checked every row of `corrections.csv` against the new database:
+  - 61 of the 62 were already in WordPress. Only the merge of "Carl Philipp **Emmanuel** Bach" was still needed.
+  - In three merges, WordPress kept the other spelling: Vigée Le Brun, Richard Buckminster Fuller and Silvius Leopold Weiss.
+- **What Claude changed:**
+  - Reduced `corrections.csv` to the Bach merge.
+  - Added a merge for Pierre-André Méchain, who was left with no links when Boscovich's link moved to Pierre Méchain.
+  - Moved the checked Wikidata matches to the new ids (`william-harvey-illustrator`, `william-harvey-physician`).
+- **Links:** comparing every link with October's showed that none had been lost. The only ones removed were Nat's deliberate removals (Hill–Priestley, Hill–Paine).
+
+**Pete** (while the Wikidata step ran): Are there any corrections I can make in the wordpress database (safely) to make sure errors you've found are corrected there?
+
+**Claude:** Suggested making them in the WordPress admin, where trashing can be undone, rather than in SQL:
+
+- **Trash two duplicates:** Carl Philipp Emmanuel Bach (5455) and Pierre-André Méchain (4879).
+- **Lucio Fontana (7631):** set to Pending, or remove the link from Christo. The record was still a 2021 draft.
+- **Delete empty source rows** for eight people.
+- **Fix mislabelled source rows** whose URL had been copied from the row beside it: Flamsteed, Levertov, Petit, Cruikshank and Parent.
+- **Repair URLs:** Swift's (`http://alumniwebhttps://…`), and the `&amp;` in Haydon's and Grosz's Tate links.
+
+The 17 links that still point at trashed records needed no action: the live site doesn't show them, and each had already been moved.
+
+**Claude:** When the Wikidata step finished, four well-known people had lost their matches: Fromm, Kenneth Clark, Saul Bass and Macaulay. Wikidata's English labels for two of them had been vandalised, to "Erick Fromm" and "Saul Basura". The other two now had namesakes. Claude pinned all four to their October matches in `wikidata-overrides.csv` and reran.
+
+- **The rebuild:** RDF and site rebuilt. Vigée Le Brun's page moved to `/names/elisabeth-vigee-le-brun/`.
+- **The redirect:** the GitHub Pages site turned out to be live, serving the old address, while WordPress now 404s it. So Claude added a redirect page in `docs/pages/moved/`, outside the folders `build_site.py` replaces.
+- **Docs:** updated `tools/README.md` for the new dump and MariaDB 11.8.
+- **Committed** as `27c3695`.
+
+## The corrected dump
+
+**Pete:** I've dumped the wordpress data after making the corrections can you check it?
+
+**Claude:** Loaded `…-2026-12-15-update.sql` and checked each fix:
+
+- both duplicates are in the trash
+- Fontana is Pending and linked to Christo
+- the empty and broken rows are gone, and the mislabelled rows point at the right sites
+- deleting rows left no stray rows past any record's row count
+
+Both merges were now in WordPress, so `corrections.csv` was emptied. The export added only Fontana, the Christo–Fontana link and the corrected source links. The Tate links now use the Tate's current addresses.
+
+## Tate links
+
+**Pete:** I noticed the tate links have changed format so the old links to the servelet break with a 404 - how many records link to the tate website using the querystrings?
+
+**Claude:** Three, all published: Albert Gleizes, Alexander Archipenko and John Marin. The new form is `tate.org.uk/art/artists/<name>-<artistid>`, and all three replacements open. The Tate's name part isn't always the plain name, though (`ben-nicholson-om`, `sir-john-everett-millais-bt`), so each needs checking. The other 15 Tate links all work, and no bios link to the Tate. Claude offered to check all the source links in the same way.
+
+## Checking every source link
+
+**Pete:** yes, check all the source links and make a note of any broken ones please
+
+**Claude:** Wrote `tools/check_links.py`.
+
+- **How it checks:**
+  - English and other Wikipedia links go through the API, 50 titles at a time.
+  - Every other link is fetched with a browser-like request, one at a time per website with a pause, 24 websites at once.
+- **A trial on 12 people** found Joseph Addison's link redirecting to a gambling site. So a "redirected to a different website" category was added, grouped by destination.
+- **Fixes during the runs:**
+  - Wikipedia rate-limited the first full run, so the checker now retries.
+  - IMDb's 202 and the Telegraph's 402 are bot protection, so they count as "check by hand".
+  - Internationalised domain names are compared in their encoded form.
+  - The Guardian's API test key now returns 401, so that idea was dropped.
+- **Results:** of 3,596 links, 2,281 work, 463 are broken, and 852 can't be checked, mostly Britannica (375), the Guardian (141) and AllMusic (108). None of the English Wikipedia links is broken.
+- **The largest groups:**
+  - St Andrews' old MacTutor addresses (about 70)
+  - Whonamedit (gone)
+  - 50 links that only work over `http://`, because the export upgrades every link to `https://`
+  - links now leading to a gambling site (Addison and Steele), an essay service (Mistral), a magnet shop (Ampère) and `culture.org` (Terry Gilliam)
+
+Committed as `e97e8c1`, after the corrected data in `267a351`.
+
+## Pull request
+
+**Pete:** push it and open a pull request
+
+**Claude:** The push was refused. Both the SSH key and `gh` logged in as an account that can only read `e-2-org`, and the account that pushes to `e-2-org` had no working key any more. Claude suggested three fixes: a new key for that account with an SSH host alias, logging `gh` in as that account, or giving the other account write access.
+
+**Pete:** OK I've done 1 and 2
+
+**Claude:** Confirmed the new key and `gh` login have push access. Pointed the local `e-2-org` repos' remotes at the new `github.com-bjorsq` alias, pushed `december-update`, and opened pull request #4.
+
+## Session notes
+
+**Pete:** log the session
+
+**Claude:** Added this session to `summary.md` and `transcript.md`.
