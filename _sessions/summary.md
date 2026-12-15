@@ -201,3 +201,84 @@ Pete made `wkw` a git repository (`e-2-org/wkw`, public). The data was committed
 - Wikidata errors that could be reported upstream: Kelvin's and Piazzi Smyth's birth years, Rosenquist's birth date, Louis Bretez's dates.
 - The field's centre gets crowded for well-connected people (the prototype's force settings were kept).
 - Not tested on a real phone, or in Safari or Firefox.
+
+---
+
+# 15 December 2026: bringing in the WordPress changes, and checking the source links
+
+**Branch:** `december-update` (pull request #4)
+**Commits:** `27c3695`, `267a351`, `e97e8c1`
+
+## What had changed on culturalcartography.net
+
+Before asking for a new dump, Claude compared the live site with the repo. The WordPress REST API is reached at `?rest_route=`, and the theme's `/wkw/v1/names` endpoint lists every name.
+
+- No pages or blog posts had changed. Every change was to names.
+- **October's corrections:** Nat had applied almost all of them in WordPress in November:
+  - the date fixes
+  - 35 of the 37 merged groups
+  - the five impossible links
+  - the two missing people, as "William Harvey, illustrator" and Antoine de Jussieu
+- **Nat's own edits:**
+  - new people: Adrien-Henri de Jussieu, and Lucio Fontana (then still a draft)
+  - rewritten bios: Rowland Hill (with his links to Priestley and Paine removed) and Titian Peale
+  - smaller edits: Tchaikovsky, Hooker and Barbara Guest
+  - Vigée Le Brun renamed, and a few source links added or changed
+
+## The new dumps
+
+- **The first dump** (`_dump/ng_culturalcartography_net-2026-12-15.sql`) came from the server's nightly Borg backup. borgmatic stores each database as an SQL file in the archive, so `borgmatic extract` can pull out just that one.
+- **MariaDB 11.8:** dumps from the current server start with a "sandbox mode" line that MariaDB 10.11 rejects, so the database container now uses `mariadb:11.8.6`.
+- **corrections.csv:** each row was checked against the new database. 61 of the 62 were already in WordPress. Two merges were left for the export: C. P. E. Bach, and Pierre-André Méchain (left with no links when Boscovich's link moved).
+- **Nat chose the other spelling** in three merges, so those ids changed: `elisabeth-vigee-le-brun`, `richard-buckminster-fuller` and `silvius-leopold-weiss`. The Harvey records are now `william-harvey-physician` and `william-harvey-illustrator`.
+- **No links were lost.** The 17 links that WordPress still points at deleted records had all been moved to the surviving ones.
+- **Wikidata:**
+  - The checked matches moved to the new ids.
+  - A fresh search lost Fromm, Kenneth Clark, Saul Bass and Macaulay. Two of these are because Wikidata's English labels have been vandalised ("Erick Fromm", "Saul Basura"). All four are pinned to their October matches in `wikidata-overrides.csv`.
+- **Vigée Le Brun's page** moved to `/names/elisabeth-vigee-le-brun/`. The GitHub Pages site had been live with the old address, so `docs/pages/moved/` redirects it.
+- **The last corrections in WordPress:** Claude listed the fixes still needed there. Pete made them and took a second dump (`…-2026-12-15-update.sql`):
+  - the two duplicates trashed
+  - Fontana made a pending stub
+  - empty, mislabelled and broken source links fixed
+
+  `corrections.csv` is now empty.
+- **Result:** 3,417 people, 12,397 links, and 3,219 matched to Wikidata (Fontana is Q312392).
+
+## The source link check (`tools/check_links.py`)
+
+- **How it works:**
+  - Wikipedia links are checked through the API, 50 at a time.
+  - Other links are fetched one at a time per website, with a one-second pause, 24 websites at once.
+  - If a link fails over `https://`, it is retried over `http://`.
+  - Redirects to the site's home page, or to a different website, are reported.
+- **Results:** of 3,596 links:
+
+  | Result | Links |
+  |---|---|
+  | Working | 2,281 |
+  | Missing | 167 |
+  | Moved to a home or search page | 17 |
+  | `http://` only | 50 |
+  | Site gone or erroring | 198 |
+  | Redirected to another website | 31 |
+  | Refused automated requests | 852 |
+
+- **Why so many can't be checked:** Britannica, AllMusic and the Guardian refuse scripted requests. The Guardian's public API test key no longer works either.
+- **Taken-over domains:** Addison and Steele's virginia-anthology.org now leads to a gambling site, Mistral's nobel-winners.com to an essay service, and Ampère's link to a magnet shop.
+- **Tate:** the Tate's old servlet URLs give 404s. Three remain: Gleizes, Archipenko and Marin, with replacements given. The other 15 Tate links work.
+
+## Decisions
+
+- Corrections that have been made in WordPress are removed from `corrections.csv`, and WordPress's spelling sets the id.
+- The old Vigée Le Brun address redirects, rather than breaking.
+- Sites that refuse scripted requests are reported as "check by hand", not as broken.
+
+## Open items
+
+- Merge pull request #4, which publishes the site.
+- Fix the broken source links in WordPress, using `data/reports/links-broken.csv`. Start with the taken-over domains and the three Tate servlet links.
+- MacTutor: about 70 links to St Andrews' old addresses could be moved to `mathshistory.st-andrews.ac.uk`, checking each page.
+- `http://`-only links (50): change the export so it doesn't upgrade links to sites without `https://`.
+- Rowland Hill's new bio still names Priestley and Paine, whose links Nat removed. This is probably deliberate.
+- Wikidata's vandalised labels for Fromm (Q57085) and Saul Bass (Q536884) could be reverted.
+- Still open from November: Nat's review of `wikidata-review.csv`. The Wikidata errors to report upstream are Kelvin's and Piazzi Smyth's birth years, Rosenquist's birth date and Louis Bretez's dates.
